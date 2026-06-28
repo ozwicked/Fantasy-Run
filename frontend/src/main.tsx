@@ -6,7 +6,7 @@ import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import './styles/app.css';
 import { api } from './services/api';
-import type { ActivityInput, RegionIndex, RegionMapData, RegionMeta, WorldState } from './types';
+import type { ActivityInput, RegionIndex, RegionMapData, RegionMeta, RegionNode, WorldState } from './types';
 
 type Toast = { title: string; body: string };
 
@@ -210,21 +210,144 @@ function RegionQuestCard({quest,progressKm}:{quest:any; progressKm:number}) { co
 function iconFor(type:string){ const map:Record<string,string>={village:'🏘️',bridge:'🌉',ruin:'🏚️',cave:'🕳️',temple:'🛕',lookout:'🔭',camp:'⛺',shrine:'✨',dungeon:'▣',boss:'🐉',Hafen:'⚓',Mine:'⛏️',Stadt:'🏙️'}; return map[type] ?? '📍'; }
 function eventIcon(kind:string){ return ({merchant:'🧳',wanderer:'🚶',monster:'👹',weather:'⛈️',treasure:'💰'} as Record<string,string>)[kind] ?? '✨'; }
 
+type RegionMarkerKind = 'hero' | 'quest' | 'event' | 'place' | 'npc' | 'collectible' | 'fog';
+type RegionMarker = {
+  id: string;
+  kind: RegionMarkerKind;
+  title: string;
+  description: string;
+  x: number;
+  y: number;
+  visibleAtKm: number;
+  icon: string;
+  meta?: string;
+};
+
 function RegionMap({region, progressKm}:{region:RegionMapData; progressKm:number}) {
-  const byId = useMemo(() => Object.fromEntries([...region.nodes, ...region.places].map(n => [n.id, n])), [region]);
+  const elRef = useRef<HTMLDivElement | null>(null);
+  const mapRef = useRef<L.Map | null>(null);
+  const [selected, setSelected] = useState<RegionMarker | null>(null);
   const localPct = Math.max(0, Math.min(1, (progressKm - region.startKm) / region.recommendedKm));
   const heroNode = region.nodes[Math.min(region.nodes.length - 1, Math.max(0, Math.floor(localPct * (region.nodes.length - 1))))];
-  return <div className="region-map-canvas">
-    <img src={region.mapImage} alt={`${region.name} Gebietskarte`} />
-    <svg viewBox="0 0 100 100" className="region-overlay" aria-label={`${region.name} Wege und Entdeckungen`}>
-      {region.connections.map((c, i) => { const a=byId[c.from], b=byId[c.to]; if(!a||!b) return null; const discovered = progressKm >= Math.min(a.visibleAtKm ?? a.km, b.visibleAtKm ?? b.km); return <line key={i} x1={a.x} y1={a.y} x2={b.x} y2={b.y} className={`map-line ${c.type} ${c.optional?'optional':''} ${c.secret?'secret':''} ${discovered?'discovered':'fogged'}`}/> })}
-      {[...region.nodes, ...region.places].map(n => <g key={n.id} className={progressKm >= n.visibleAtKm ? 'map-point discovered' : 'map-point fogged'}><circle cx={n.x} cy={n.y} r={region.places.some(p=>p.id===n.id)?1.8:0.8}/><title>{progressKm >= n.visibleAtKm ? n.name : 'Verborgen im Fog of War'}</title></g>)}
-      {region.collectibles.map(c => <g key={c.id} className={progressKm >= c.visibleAtKm ? 'map-collectible discovered' : 'map-collectible fogged'}><circle cx={c.x} cy={c.y} r="1.1"/><title>{progressKm >= c.visibleAtKm ? c.name : 'Verborgenes Sammelobjekt'}</title></g>)}
-      <circle className="hero-marker" cx={heroNode.x} cy={heroNode.y} r="2.4"/><text x={heroNode.x} y={heroNode.y - 3.2} textAnchor="middle" className="hero-label">Held</text>
-      <rect x={localPct*100} y="0" width={100-localPct*100} height="100" className="fog-rect" />
-    </svg>
-    <div className="map-legend"><span>━ Hauptstraße</span><span>┄ optionale/geheime Wege</span><span>● Orte</span><span>◆ Sammelobjekte</span><span>🌫 Fog of War</span></div>
+  const markers = useMemo(() => buildRegionMarkers(region, progressKm, heroNode), [region, progressKm, heroNode]);
+
+  useEffect(() => {
+    if (!elRef.current) return;
+    const width = 1200;
+    const height = 700;
+    const bounds: L.LatLngBoundsExpression = [[0, 0], [height, width]];
+    const map = L.map(elRef.current, {
+      crs: L.CRS.Simple,
+      minZoom: -1.5,
+      maxZoom: 3,
+      zoomSnap: 0.25,
+      attributionControl: false,
+      zoomControl: true,
+      maxBounds: [[-120, -120], [height + 120, width + 120]],
+      maxBoundsViscosity: 0.72,
+    });
+    mapRef.current = map;
+    L.imageOverlay(region.mapImage, bounds, { className: 'region-leaflet-image' }).addTo(map);
+
+    const byId = Object.fromEntries([...region.nodes, ...region.places].map(n => [n.id, n]));
+    const pathLayer = L.layerGroup().addTo(map);
+    for (const connection of region.connections) {
+      const a = byId[connection.from];
+      const b = byId[connection.to];
+      if (!a || !b) continue;
+      const discovered = progressKm >= Math.min(a.visibleAtKm ?? a.km, b.visibleAtKm ?? b.km);
+      L.polyline([toLatLng(a.x, a.y), toLatLng(b.x, b.y)], {
+        color: connection.secret ? '#ba8cff' : connection.optional ? '#bbef9d' : connection.type.includes('river') ? '#7ee2ff' : '#f5d27d',
+        weight: connection.type.includes('main') ? 5 : 3,
+        opacity: discovered ? 0.86 : 0.22,
+        dashArray: connection.secret ? '2 10' : connection.optional ? '8 8' : undefined,
+        className: `region-route-line ${connection.type} ${discovered ? 'discovered' : 'fogged'}`,
+      }).addTo(pathLayer);
+    }
+
+    const layerGroups: Record<RegionMarkerKind, L.LayerGroup> = {
+      hero: L.layerGroup().addTo(map),
+      quest: L.layerGroup().addTo(map),
+      event: L.layerGroup().addTo(map),
+      place: L.layerGroup().addTo(map),
+      npc: L.layerGroup().addTo(map),
+      collectible: L.layerGroup().addTo(map),
+      fog: L.layerGroup().addTo(map),
+    };
+
+    for (const marker of markers) {
+      const visible = progressKm >= marker.visibleAtKm || marker.kind === 'hero';
+      const displayMarker = visible ? marker : { ...marker, kind: 'fog' as const, title: 'Verborgen im Fog of War', description: 'Dieser Ort wird sichtbar, sobald du ihn auf deiner Laufreise erreichst.', icon: '🌫️' };
+      const leafletMarker = L.marker(toLatLng(marker.x, marker.y), {
+        icon: L.divIcon({
+          className: `region-div-marker ${displayMarker.kind} ${visible ? 'visible' : 'locked'}`,
+          html: `<span>${displayMarker.icon}</span>`,
+          iconSize: displayMarker.kind === 'hero' ? [42, 42] : [34, 34],
+          iconAnchor: displayMarker.kind === 'hero' ? [21, 21] : [17, 17],
+        }),
+      }).addTo(layerGroups[displayMarker.kind]);
+      leafletMarker.bindTooltip(`<b>${displayMarker.title}</b><br>${displayMarker.meta ?? displayMarker.description}`, { direction: 'top', className: 'world-map-tooltip' });
+      leafletMarker.on('click', () => setSelected(displayMarker));
+    }
+
+    const overlays: Record<string, L.Layer> = {
+      'Wege & Kreuzungen': pathLayer,
+      'Quests': layerGroups.quest,
+      'Events': layerGroups.event,
+      'Orte': layerGroups.place,
+      'NPCs': layerGroups.npc,
+      'Sammelobjekte': layerGroups.collectible,
+      'Fog of War': layerGroups.fog,
+      'Held': layerGroups.hero,
+    };
+    L.control.layers(undefined, overlays, { collapsed: false, position: 'topright' }).addTo(map);
+    map.fitBounds(bounds, { padding: [10, 10] });
+    if (heroNode) map.panTo(toLatLng(heroNode.x, heroNode.y), { animate: false });
+    setSelected(markers.find(m => m.kind === 'hero') ?? markers[0] ?? null);
+    return () => { map.remove(); mapRef.current = null; };
+  }, [region, progressKm, markers, heroNode]);
+
+  return <div className="region-map-shell">
+    <div className="region-leaflet" ref={elRef} role="application" aria-label={`${region.name} als zoombare Gebietskarte mit Quests, Events und Orten`} />
+    <aside className={`map-inspector ${selected ? selected.kind : ''}`}>
+      <b>{selected ? `${selected.icon} ${selected.title}` : 'Kartenpunkt wählen'}</b>
+      <p>{selected?.description ?? 'Klicke auf Quests, Events, Orte, NPCs oder Sammelobjekte in der Karte.'}</p>
+      {selected?.meta && <small>{selected.meta}</small>}
+    </aside>
+    <div className="map-legend"><span>🧭 Google-Maps-artig zoomen & ziehen</span><span>⚔️ Quests</span><span>✨ Events</span><span>🧑 NPCs</span><span>💎 Sammelobjekte</span><span>🌫 Fog of War</span></div>
   </div>
+}
+
+function toLatLng(x: number, y: number): [number, number] { return [y * 7, x * 12]; }
+
+function nearestRoutePoint(region: RegionMapData, absoluteKm: number) {
+  const all = [...region.nodes, ...region.places];
+  return all.reduce((best, item) => Math.abs(item.km - absoluteKm) < Math.abs(best.km - absoluteKm) ? item : best, all[0]);
+}
+
+function buildRegionMarkers(region: RegionMapData, progressKm: number, heroNode: RegionNode): RegionMarker[] {
+  const byId = Object.fromEntries([...region.nodes, ...region.places].map(n => [n.id, n]));
+  const markers: RegionMarker[] = [];
+  if (heroNode) markers.push({ id: 'hero', kind: 'hero', title: 'Held', description: `${region.name}: aktuelle Position anhand deines Lauf-Fortschritts.`, x: heroNode.x, y: heroNode.y, visibleAtKm: region.startKm, icon: '🧭', meta: `${progressKm.toFixed(2)} km Gesamtstrecke` });
+  for (const place of region.places) {
+    markers.push({ id: place.id, kind: 'place', title: place.name, description: place.description, x: place.x, y: place.y, visibleAtKm: place.visibleAtKm, icon: iconFor(place.type), meta: `${place.km} km · ${place.type}` });
+  }
+  for (const quest of region.quests) {
+    const target = byId[quest.targetPlaceId] ?? nearestRoutePoint(region, quest.targetKm);
+    markers.push({ id: quest.id, kind: 'quest', title: quest.title, description: quest.description, x: target.x + 1.6, y: target.y - 1.6, visibleAtKm: Math.min(quest.targetKm, target.visibleAtKm ?? quest.targetKm), icon: '⚔️', meta: `${quest.type} · Ziel ${quest.targetKm} km · ${quest.xpReward} XP` });
+  }
+  for (const npc of region.npcs) {
+    const place = byId[npc.placeId] ?? nearestRoutePoint(region, npc.visibleAtKm);
+    markers.push({ id: npc.id, kind: 'npc', title: npc.name, description: npc.role, x: place.x - 1.5, y: place.y + 1.4, visibleAtKm: npc.visibleAtKm, icon: '🧑', meta: `NPC · ${npc.role}` });
+  }
+  for (const item of region.collectibles) {
+    markers.push({ id: item.id, kind: 'collectible', title: item.name, description: `${item.type} in ${region.name}`, x: item.x, y: item.y, visibleAtKm: item.visibleAtKm, icon: '💎', meta: `Sammelobjekt · ${item.type}` });
+  }
+  region.dynamicEvents.forEach((event, idx) => {
+    const near = nearestRoutePoint(region, event.minKm);
+    markers.push({ id: event.id, kind: 'event', title: event.title, description: event.description, x: near.x + (idx % 2 ? -3 : 3), y: near.y + (idx % 3 - 1) * 2.2, visibleAtKm: event.minKm, icon: eventIcon(event.kind), meta: `${event.kind} · ab ${event.minKm} km` });
+  });
+  return markers;
 }
 
 createRoot(document.getElementById('root')!).render(<App />);
