@@ -13,91 +13,55 @@
   "nodes": [
     {
       "id": "steinhallen-wp-00",
-      "name": "Steinhallen Wegstein 1",
+      "name": "Steinhallen Route 1",
       "type": "waypoint",
-      "x": 6.7,
-      "y": 56.8,
+      "x": 22,
+      "y": 78,
       "km": 60,
       "visibleAtKm": 60
     },
     {
       "id": "steinhallen-wp-01",
-      "name": "Steinhallen Wegstein 2",
+      "name": "Steinhallen Route 2",
       "type": "waypoint",
-      "x": 15.3,
-      "y": 42.8,
-      "km": 66.67,
-      "visibleAtKm": 66.67
+      "x": 34,
+      "y": 72,
+      "km": 72,
+      "visibleAtKm": 72
     },
     {
       "id": "steinhallen-wp-02",
-      "name": "Steinhallen Wegstein 3",
+      "name": "Steinhallen Route 3",
       "type": "waypoint",
-      "x": 24.7,
-      "y": 34.5,
-      "km": 73.33,
-      "visibleAtKm": 73.33
+      "x": 45,
+      "y": 62,
+      "km": 84,
+      "visibleAtKm": 84
     },
     {
       "id": "steinhallen-wp-03",
-      "name": "Steinhallen Wegstein 4",
+      "name": "Steinhallen Route 4",
       "type": "waypoint",
-      "x": 37.1,
-      "y": 42.2,
-      "km": 80,
-      "visibleAtKm": 80
+      "x": 52,
+      "y": 50,
+      "km": 96,
+      "visibleAtKm": 96
     },
     {
       "id": "steinhallen-wp-04",
-      "name": "Steinhallen Wegstein 5",
+      "name": "Steinhallen Route 5",
       "type": "waypoint",
-      "x": 46.3,
-      "y": 62.1,
-      "km": 86.67,
-      "visibleAtKm": 86.67
+      "x": 51,
+      "y": 37,
+      "km": 108,
+      "visibleAtKm": 108
     },
     {
       "id": "steinhallen-wp-05",
-      "name": "Steinhallen Wegstein 6",
+      "name": "Steinhallen Route 6",
       "type": "waypoint",
-      "x": 53.2,
-      "y": 73.8,
-      "km": 93.33,
-      "visibleAtKm": 93.33
-    },
-    {
-      "id": "steinhallen-wp-06",
-      "name": "Steinhallen Wegstein 7",
-      "type": "waypoint",
-      "x": 62.4,
-      "y": 70,
-      "km": 100,
-      "visibleAtKm": 100
-    },
-    {
-      "id": "steinhallen-wp-07",
-      "name": "Steinhallen Wegstein 8",
-      "type": "waypoint",
-      "x": 73.5,
-      "y": 55.7,
-      "km": 106.67,
-      "visibleAtKm": 106.67
-    },
-    {
-      "id": "steinhallen-wp-08",
-      "name": "Steinhallen Wegstein 9",
-      "type": "waypoint",
-      "x": 82.4,
-      "y": 42.8,
-      "km": 113.33,
-      "visibleAtKm": 113.33
-    },
-    {
-      "id": "steinhallen-wp-09",
-      "name": "Steinhallen Wegstein 10",
-      "type": "waypoint",
-      "x": 86.6,
-      "y": 32.2,
+      "x": 61,
+      "y": 27,
       "km": 120,
       "visibleAtKm": 120
     }
@@ -107,8 +71,8 @@
       "id": "steinhallen-village-0",
       "name": "Steinhallen Grenzdorf",
       "type": "village",
-      "x": 6.2,
-      "y": 66.9,
+      "x": 23.5,
+      "y": 68.3,
       "km": 65.45,
       "visibleAtKm": 65.45,
       "description": "Grenzdorf in Steinhallen: Zwerge und Schmiede."
@@ -117,8 +81,8 @@
       "id": "steinhallen-bridge-1",
       "name": "Steinhallen Alte Brücke",
       "type": "bridge",
-      "x": 7.6,
-      "y": 46.5,
+      "x": 36.9,
+      "y": 77.5,
       "km": 70.91,
       "visibleAtKm": 70.91,
       "description": "Alte Brücke in Steinhallen: Zwerge und Schmiede."
@@ -127,8 +91,8 @@
       "id": "steinhallen-ruin-2",
       "name": "Steinhallen Verfallene Ruine",
       "type": "ruin",
-      "x": 21.5,
-      "y": 43.6,
+      "x": 33,
+      "y": 70.4,
       "km": 76.36,
       "visibleAtKm": 76.36,
       "description": "Verfallene Ruine in Steinhallen: Zwerge und Schmiede."
@@ -137,8 +101,8 @@
       "id": "steinhallen-cave-3",
       "name": "Steinhallen Versteckte Höhle",
       "type": "cave",
-      "x": 47.3,
-      "y": 50.6,
+      "x": 48,
+      "y": 57.8,
       "km": 81.82,
       "visibleAtKm": 81.82,
       "description": "Versteckte Höhle in Steinhallen: Zwerge und Schmiede."
@@ -147,8 +111,8 @@
       "id": "steinhallen-temple-4",
       "name": "Steinhallen Mondtempel",
       "type": "temple",
-      "x": 38.9,
-      "y": 70.4,
+      "x": 44.9,
+      "y": 48.7,
       "km": 87.27,
       "visibleAtKm": 87.27,
       "description": "Mondtempel in Steinhallen: Zwerge und Schmiede."
@@ -157,8 +121,8 @@
       "id": "steinhallen-lookout-5",
       "name": "Steinhallen Aussichtspunkt",
       "type": "lookout",
-      "x": 51.7,
-      "y": 84.6,
+      "x": 57.1,
+      "y": 54.3,
       "km": 92.73,
       "visibleAtKm": 92.73,
       "description": "Aussichtspunkt in Steinhallen: Zwerge und Schmiede."
@@ -167,8 +131,8 @@
       "id": "steinhallen-camp-6",
       "name": "Steinhallen Jägerlager",
       "type": "camp",
-      "x": 61.7,
-      "y": 83,
+      "x": 44.8,
+      "y": 54.6,
       "km": 98.18,
       "visibleAtKm": 98.18,
       "description": "Jägerlager in Steinhallen: Zwerge und Schmiede."
@@ -177,8 +141,8 @@
       "id": "steinhallen-shrine-7",
       "name": "Steinhallen Wegschrein",
       "type": "shrine",
-      "x": 85.2,
-      "y": 66.1,
+      "x": 55.4,
+      "y": 51.7,
       "km": 103.64,
       "visibleAtKm": 103.64,
       "description": "Wegschrein in Steinhallen: Zwerge und Schmiede."
@@ -187,8 +151,8 @@
       "id": "steinhallen-dungeon-8",
       "name": "Steinhallen Tiefer Dungeon",
       "type": "dungeon",
-      "x": 90.2,
-      "y": 53,
+      "x": 59.9,
+      "y": 32.1,
       "km": 109.09,
       "visibleAtKm": 109.09,
       "description": "Tiefer Dungeon in Steinhallen: Zwerge und Schmiede."
@@ -197,8 +161,8 @@
       "id": "steinhallen-boss-9",
       "name": "Steinhallen Gebietswächter",
       "type": "boss",
-      "x": 88.8,
-      "y": 21.8,
+      "x": 48.5,
+      "y": 29.5,
       "km": 114.55,
       "visibleAtKm": 114.55,
       "description": "Gebietswächter in Steinhallen: Zwerge und Schmiede."
@@ -208,157 +172,46 @@
     {
       "from": "steinhallen-wp-00",
       "to": "steinhallen-wp-01",
-      "type": "forest-path",
-      "distanceKm": 6.67
+      "type": "main-road",
+      "distanceKm": 12
     },
     {
       "from": "steinhallen-wp-01",
       "to": "steinhallen-wp-02",
       "type": "main-road",
-      "distanceKm": 6.67
+      "distanceKm": 12
     },
     {
       "from": "steinhallen-wp-02",
       "to": "steinhallen-wp-03",
       "type": "main-road",
-      "distanceKm": 6.67
+      "distanceKm": 12
     },
     {
       "from": "steinhallen-wp-03",
       "to": "steinhallen-wp-04",
-      "type": "forest-path",
-      "distanceKm": 6.67
+      "type": "main-road",
+      "distanceKm": 12
     },
     {
       "from": "steinhallen-wp-04",
       "to": "steinhallen-wp-05",
       "type": "main-road",
-      "distanceKm": 6.67
-    },
-    {
-      "from": "steinhallen-wp-05",
-      "to": "steinhallen-wp-06",
-      "type": "main-road",
-      "distanceKm": 6.67
-    },
-    {
-      "from": "steinhallen-wp-06",
-      "to": "steinhallen-wp-07",
-      "type": "forest-path",
-      "distanceKm": 6.67
-    },
-    {
-      "from": "steinhallen-wp-07",
-      "to": "steinhallen-wp-08",
-      "type": "main-road",
-      "distanceKm": 6.67
-    },
-    {
-      "from": "steinhallen-wp-08",
-      "to": "steinhallen-wp-09",
-      "type": "main-road",
-      "distanceKm": 6.67
-    },
-    {
-      "from": "steinhallen-wp-00",
-      "to": "steinhallen-village-0",
-      "type": "side-road",
-      "distanceKm": 3.76,
-      "optional": true,
-      "secret": false
+      "distanceKm": 12
     },
     {
       "from": "steinhallen-wp-01",
-      "to": "steinhallen-bridge-1",
-      "type": "hidden-path",
-      "distanceKm": 2.09,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "steinhallen-bridge-1",
       "to": "steinhallen-wp-03",
-      "type": "shortcut",
-      "distanceKm": 1.06,
+      "type": "optional-trail",
+      "distanceKm": 13.2,
       "optional": true
     },
     {
       "from": "steinhallen-wp-02",
-      "to": "steinhallen-ruin-2",
-      "type": "mountain-trail",
-      "distanceKm": 1.99,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "steinhallen-wp-03",
-      "to": "steinhallen-cave-3",
-      "type": "river-crossing",
-      "distanceKm": 1.93,
-      "optional": false,
-      "secret": true
-    },
-    {
-      "from": "steinhallen-wp-04",
-      "to": "steinhallen-temple-4",
-      "type": "side-road",
-      "distanceKm": 1.24,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "steinhallen-temple-4",
-      "to": "steinhallen-wp-06",
-      "type": "shortcut",
-      "distanceKm": 4.36,
-      "optional": true
-    },
-    {
-      "from": "steinhallen-wp-05",
-      "to": "steinhallen-lookout-5",
+      "to": "steinhallen-wp-04",
       "type": "hidden-path",
-      "distanceKm": 0.96,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "steinhallen-wp-06",
-      "to": "steinhallen-camp-6",
-      "type": "mountain-trail",
-      "distanceKm": 3.49,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "steinhallen-wp-07",
-      "to": "steinhallen-shrine-7",
-      "type": "river-crossing",
-      "distanceKm": 2.36,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "steinhallen-shrine-7",
-      "to": "steinhallen-wp-09",
-      "type": "shortcut",
-      "distanceKm": 1.63,
-      "optional": true
-    },
-    {
-      "from": "steinhallen-wp-08",
-      "to": "steinhallen-dungeon-8",
-      "type": "side-road",
-      "distanceKm": 1.75,
-      "optional": true,
+      "distanceKm": 10.8,
       "secret": true
-    },
-    {
-      "from": "steinhallen-wp-08",
-      "to": "steinhallen-boss-9",
-      "type": "hidden-path",
-      "distanceKm": 2.04,
-      "optional": false,
-      "secret": false
     }
   ],
   "quests": [
@@ -383,8 +236,8 @@
     {
       "id": "steinhallen-quest-3",
       "title": "Erkunde die Gegend um Steinhallen Mondtempel.",
-      "targetPlaceId": "steinhallen-temple-4",
-      "targetKm": 87.27,
+      "targetPlaceId": "steinhallen-cave-3",
+      "targetKm": 81.82,
       "xpReward": 205,
       "type": "npc",
       "description": "Regionsquest in Steinhallen: Zwerge und Schmiede."
@@ -392,8 +245,8 @@
     {
       "id": "steinhallen-quest-4",
       "title": "Suche den Einsiedler nahe Steinhallen Jägerlager.",
-      "targetPlaceId": "steinhallen-camp-6",
-      "targetKm": 98.18,
+      "targetPlaceId": "steinhallen-lookout-5",
+      "targetKm": 92.73,
       "xpReward": 220,
       "type": "boss",
       "description": "Regionsquest in Steinhallen: Zwerge und Schmiede."
@@ -401,8 +254,8 @@
     {
       "id": "steinhallen-quest-5",
       "title": "Besiege den Wächter bei Steinhallen Tiefer Dungeon.",
-      "targetPlaceId": "steinhallen-dungeon-8",
-      "targetKm": 109.09,
+      "targetPlaceId": "steinhallen-camp-6",
+      "targetKm": 98.18,
       "xpReward": 235,
       "type": "collect",
       "description": "Regionsquest in Steinhallen: Zwerge und Schmiede."
@@ -410,8 +263,8 @@
     {
       "id": "steinhallen-quest-6",
       "title": "Hole das Artefakt aus Steinhallen Grenzdorf.",
-      "targetPlaceId": "steinhallen-village-0",
-      "targetKm": 65.45,
+      "targetPlaceId": "steinhallen-dungeon-8",
+      "targetKm": 109.09,
       "xpReward": 250,
       "type": "travel",
       "description": "Regionsquest in Steinhallen: Zwerge und Schmiede."
@@ -422,29 +275,29 @@
       "id": "steinhallen-npc-1",
       "name": "Mira",
       "role": "Händlerin",
-      "placeId": "steinhallen-cave-3",
-      "visibleAtKm": 81.82
+      "placeId": "steinhallen-village-0",
+      "visibleAtKm": 65.45
     },
     {
       "id": "steinhallen-npc-2",
       "name": "Torven",
       "role": "Wanderer",
-      "placeId": "steinhallen-camp-6",
-      "visibleAtKm": 98.18
+      "placeId": "steinhallen-bridge-1",
+      "visibleAtKm": 70.91
     },
     {
       "id": "steinhallen-npc-3",
       "name": "Elyra",
       "role": "Questgeberin",
-      "placeId": "steinhallen-boss-9",
-      "visibleAtKm": 114.55
+      "placeId": "steinhallen-ruin-2",
+      "visibleAtKm": 76.36
     },
     {
       "id": "steinhallen-npc-4",
       "name": "Brann",
       "role": "Schmied",
-      "placeId": "steinhallen-ruin-2",
-      "visibleAtKm": 76.36
+      "placeId": "steinhallen-cave-3",
+      "visibleAtKm": 81.82
     }
   ],
   "collectibles": [
@@ -452,41 +305,41 @@
       "id": "steinhallen-collect-1",
       "name": "Kräuterbund",
       "type": "herb",
-      "x": 17.9,
-      "y": 68,
-      "visibleAtKm": 99.23
+      "x": 40,
+      "y": 80,
+      "visibleAtKm": 70
     },
     {
       "id": "steinhallen-collect-2",
       "name": "Alte Schriftrolle",
       "type": "scroll",
-      "x": 90.5,
-      "y": 73.1,
-      "visibleAtKm": 106.08
+      "x": 39,
+      "y": 71,
+      "visibleAtKm": 80
     },
     {
       "id": "steinhallen-collect-3",
       "name": "Kristallsplitter",
       "type": "crystal",
-      "x": 91.7,
-      "y": 80.8,
-      "visibleAtKm": 98.84
+      "x": 60,
+      "y": 42,
+      "visibleAtKm": 90
     },
     {
       "id": "steinhallen-collect-4",
       "name": "Reliktfragment",
       "type": "relic",
-      "x": 53.3,
-      "y": 49.8,
-      "visibleAtKm": 107.51
+      "x": 43,
+      "y": 30,
+      "visibleAtKm": 100
     },
     {
       "id": "steinhallen-collect-5",
       "name": "Goldversteck",
       "type": "gold",
-      "x": 85.7,
-      "y": 73.1,
-      "visibleAtKm": 108.8
+      "x": 67,
+      "y": 35,
+      "visibleAtKm": 110
     }
   ],
   "dynamicEvents": [

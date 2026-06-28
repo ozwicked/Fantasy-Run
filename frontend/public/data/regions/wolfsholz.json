@@ -13,91 +13,55 @@
   "nodes": [
     {
       "id": "wolfsholz-wp-00",
-      "name": "Wolfsholz Wegstein 1",
+      "name": "Wolfsholz Route 1",
       "type": "waypoint",
-      "x": 10.1,
-      "y": 64.6,
+      "x": 15,
+      "y": 80,
       "km": 420,
       "visibleAtKm": 420
     },
     {
       "id": "wolfsholz-wp-01",
-      "name": "Wolfsholz Wegstein 2",
+      "name": "Wolfsholz Route 2",
       "type": "waypoint",
-      "x": 18.4,
-      "y": 74.3,
-      "km": 436.67,
-      "visibleAtKm": 436.67
+      "x": 25,
+      "y": 69,
+      "km": 450,
+      "visibleAtKm": 450
     },
     {
       "id": "wolfsholz-wp-02",
-      "name": "Wolfsholz Wegstein 3",
+      "name": "Wolfsholz Route 3",
       "type": "waypoint",
-      "x": 28.4,
-      "y": 66.1,
-      "km": 453.33,
-      "visibleAtKm": 453.33
+      "x": 35,
+      "y": 62,
+      "km": 480,
+      "visibleAtKm": 480
     },
     {
       "id": "wolfsholz-wp-03",
-      "name": "Wolfsholz Wegstein 4",
+      "name": "Wolfsholz Route 4",
       "type": "waypoint",
-      "x": 34.7,
-      "y": 45.2,
-      "km": 470,
-      "visibleAtKm": 470
+      "x": 48,
+      "y": 55,
+      "km": 510,
+      "visibleAtKm": 510
     },
     {
       "id": "wolfsholz-wp-04",
-      "name": "Wolfsholz Wegstein 5",
+      "name": "Wolfsholz Route 5",
       "type": "waypoint",
-      "x": 43.6,
-      "y": 39.3,
-      "km": 486.67,
-      "visibleAtKm": 486.67
+      "x": 60,
+      "y": 48,
+      "km": 540,
+      "visibleAtKm": 540
     },
     {
       "id": "wolfsholz-wp-05",
-      "name": "Wolfsholz Wegstein 6",
+      "name": "Wolfsholz Route 6",
       "type": "waypoint",
-      "x": 55.5,
-      "y": 34.5,
-      "km": 503.33,
-      "visibleAtKm": 503.33
-    },
-    {
-      "id": "wolfsholz-wp-06",
-      "name": "Wolfsholz Wegstein 7",
-      "type": "waypoint",
-      "x": 63.6,
-      "y": 48.4,
-      "km": 520,
-      "visibleAtKm": 520
-    },
-    {
-      "id": "wolfsholz-wp-07",
-      "name": "Wolfsholz Wegstein 8",
-      "type": "waypoint",
-      "x": 71.4,
-      "y": 66.6,
-      "km": 536.67,
-      "visibleAtKm": 536.67
-    },
-    {
-      "id": "wolfsholz-wp-08",
-      "name": "Wolfsholz Wegstein 9",
-      "type": "waypoint",
-      "x": 78.8,
-      "y": 73.4,
-      "km": 553.33,
-      "visibleAtKm": 553.33
-    },
-    {
-      "id": "wolfsholz-wp-09",
-      "name": "Wolfsholz Wegstein 10",
-      "type": "waypoint",
-      "x": 90.2,
-      "y": 66.8,
+      "x": 68,
+      "y": 38,
       "km": 570,
       "visibleAtKm": 570
     }
@@ -107,8 +71,8 @@
       "id": "wolfsholz-village-0",
       "name": "Wolfsholz Grenzdorf",
       "type": "village",
-      "x": 6.2,
-      "y": 52.8,
+      "x": 15.5,
+      "y": 68,
       "km": 433.64,
       "visibleAtKm": 433.64,
       "description": "Grenzdorf in Wolfsholz: Geflüster im Dickicht."
@@ -117,8 +81,8 @@
       "id": "wolfsholz-bridge-1",
       "name": "Wolfsholz Alte Brücke",
       "type": "bridge",
-      "x": 6.7,
-      "y": 87.8,
+      "x": 28.1,
+      "y": 75,
       "km": 447.27,
       "visibleAtKm": 447.27,
       "description": "Alte Brücke in Wolfsholz: Geflüster im Dickicht."
@@ -127,8 +91,8 @@
       "id": "wolfsholz-ruin-2",
       "name": "Wolfsholz Verfallene Ruine",
       "type": "ruin",
-      "x": 28.9,
-      "y": 65.9,
+      "x": 23.6,
+      "y": 68.5,
       "km": 460.91,
       "visibleAtKm": 460.91,
       "description": "Verfallene Ruine in Wolfsholz: Geflüster im Dickicht."
@@ -137,8 +101,8 @@
       "id": "wolfsholz-cave-3",
       "name": "Wolfsholz Versteckte Höhle",
       "type": "cave",
-      "x": 32.7,
-      "y": 32.7,
+      "x": 38.2,
+      "y": 57.3,
       "km": 474.55,
       "visibleAtKm": 474.55,
       "description": "Versteckte Höhle in Wolfsholz: Geflüster im Dickicht."
@@ -147,8 +111,8 @@
       "id": "wolfsholz-temple-4",
       "name": "Wolfsholz Mondtempel",
       "type": "temple",
-      "x": 37.3,
-      "y": 54.4,
+      "x": 36.5,
+      "y": 50.1,
       "km": 488.18,
       "visibleAtKm": 488.18,
       "description": "Mondtempel in Wolfsholz: Geflüster im Dickicht."
@@ -157,8 +121,8 @@
       "id": "wolfsholz-lookout-5",
       "name": "Wolfsholz Aussichtspunkt",
       "type": "lookout",
-      "x": 52.7,
-      "y": 35.6,
+      "x": 51.5,
+      "y": 57.9,
       "km": 501.82,
       "visibleAtKm": 501.82,
       "description": "Aussichtspunkt in Wolfsholz: Geflüster im Dickicht."
@@ -167,8 +131,8 @@
       "id": "wolfsholz-camp-6",
       "name": "Wolfsholz Jägerlager",
       "type": "camp",
-      "x": 74.1,
-      "y": 51.6,
+      "x": 43.2,
+      "y": 60.7,
       "km": 515.45,
       "visibleAtKm": 515.45,
       "description": "Jägerlager in Wolfsholz: Geflüster im Dickicht."
@@ -177,8 +141,8 @@
       "id": "wolfsholz-shrine-7",
       "name": "Wolfsholz Wegschrein",
       "type": "shrine",
-      "x": 63.8,
-      "y": 52.6,
+      "x": 59.6,
+      "y": 60.5,
       "km": 529.09,
       "visibleAtKm": 529.09,
       "description": "Wegschrein in Wolfsholz: Geflüster im Dickicht."
@@ -187,8 +151,8 @@
       "id": "wolfsholz-dungeon-8",
       "name": "Wolfsholz Tiefer Dungeon",
       "type": "dungeon",
-      "x": 70.9,
-      "y": 60.9,
+      "x": 68.7,
+      "y": 43.1,
       "km": 542.73,
       "visibleAtKm": 542.73,
       "description": "Tiefer Dungeon in Wolfsholz: Geflüster im Dickicht."
@@ -197,8 +161,8 @@
       "id": "wolfsholz-boss-9",
       "name": "Wolfsholz Gebietswächter",
       "type": "boss",
-      "x": 82.5,
-      "y": 55.9,
+      "x": 56.4,
+      "y": 40.5,
       "km": 556.36,
       "visibleAtKm": 556.36,
       "description": "Gebietswächter in Wolfsholz: Geflüster im Dickicht."
@@ -208,157 +172,46 @@
     {
       "from": "wolfsholz-wp-00",
       "to": "wolfsholz-wp-01",
-      "type": "forest-path",
-      "distanceKm": 16.67
+      "type": "main-road",
+      "distanceKm": 30
     },
     {
       "from": "wolfsholz-wp-01",
       "to": "wolfsholz-wp-02",
       "type": "main-road",
-      "distanceKm": 16.67
+      "distanceKm": 30
     },
     {
       "from": "wolfsholz-wp-02",
       "to": "wolfsholz-wp-03",
       "type": "main-road",
-      "distanceKm": 16.67
+      "distanceKm": 30
     },
     {
       "from": "wolfsholz-wp-03",
       "to": "wolfsholz-wp-04",
-      "type": "forest-path",
-      "distanceKm": 16.67
+      "type": "main-road",
+      "distanceKm": 30
     },
     {
       "from": "wolfsholz-wp-04",
       "to": "wolfsholz-wp-05",
       "type": "main-road",
-      "distanceKm": 16.67
-    },
-    {
-      "from": "wolfsholz-wp-05",
-      "to": "wolfsholz-wp-06",
-      "type": "main-road",
-      "distanceKm": 16.67
-    },
-    {
-      "from": "wolfsholz-wp-06",
-      "to": "wolfsholz-wp-07",
-      "type": "forest-path",
-      "distanceKm": 16.67
-    },
-    {
-      "from": "wolfsholz-wp-07",
-      "to": "wolfsholz-wp-08",
-      "type": "main-road",
-      "distanceKm": 16.67
-    },
-    {
-      "from": "wolfsholz-wp-08",
-      "to": "wolfsholz-wp-09",
-      "type": "main-road",
-      "distanceKm": 16.67
-    },
-    {
-      "from": "wolfsholz-wp-00",
-      "to": "wolfsholz-village-0",
-      "type": "side-road",
-      "distanceKm": 1.65,
-      "optional": true,
-      "secret": false
+      "distanceKm": 30
     },
     {
       "from": "wolfsholz-wp-01",
-      "to": "wolfsholz-bridge-1",
-      "type": "hidden-path",
-      "distanceKm": 2.1,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "wolfsholz-bridge-1",
       "to": "wolfsholz-wp-03",
-      "type": "shortcut",
-      "distanceKm": 2.34,
+      "type": "optional-trail",
+      "distanceKm": 33,
       "optional": true
     },
     {
       "from": "wolfsholz-wp-02",
-      "to": "wolfsholz-ruin-2",
-      "type": "mountain-trail",
-      "distanceKm": 1.78,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "wolfsholz-wp-03",
-      "to": "wolfsholz-cave-3",
-      "type": "river-crossing",
-      "distanceKm": 2.26,
-      "optional": false,
-      "secret": true
-    },
-    {
-      "from": "wolfsholz-wp-04",
-      "to": "wolfsholz-temple-4",
-      "type": "side-road",
-      "distanceKm": 1.33,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "wolfsholz-temple-4",
-      "to": "wolfsholz-wp-06",
-      "type": "shortcut",
-      "distanceKm": 4.37,
-      "optional": true
-    },
-    {
-      "from": "wolfsholz-wp-05",
-      "to": "wolfsholz-lookout-5",
+      "to": "wolfsholz-wp-04",
       "type": "hidden-path",
-      "distanceKm": 1.36,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "wolfsholz-wp-06",
-      "to": "wolfsholz-camp-6",
-      "type": "mountain-trail",
-      "distanceKm": 2.63,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "wolfsholz-wp-07",
-      "to": "wolfsholz-shrine-7",
-      "type": "river-crossing",
-      "distanceKm": 1.85,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "wolfsholz-shrine-7",
-      "to": "wolfsholz-wp-09",
-      "type": "shortcut",
-      "distanceKm": 2.89,
-      "optional": true
-    },
-    {
-      "from": "wolfsholz-wp-08",
-      "to": "wolfsholz-dungeon-8",
-      "type": "side-road",
-      "distanceKm": 0.61,
-      "optional": true,
+      "distanceKm": 27,
       "secret": true
-    },
-    {
-      "from": "wolfsholz-wp-08",
-      "to": "wolfsholz-boss-9",
-      "type": "hidden-path",
-      "distanceKm": 3.77,
-      "optional": false,
-      "secret": false
     }
   ],
   "quests": [
@@ -383,8 +236,8 @@
     {
       "id": "wolfsholz-quest-3",
       "title": "Erkunde die Gegend um Wolfsholz Mondtempel.",
-      "targetPlaceId": "wolfsholz-temple-4",
-      "targetKm": 488.18,
+      "targetPlaceId": "wolfsholz-cave-3",
+      "targetKm": 474.55,
       "xpReward": 305,
       "type": "npc",
       "description": "Regionsquest in Wolfsholz: Geflüster im Dickicht."
@@ -392,8 +245,8 @@
     {
       "id": "wolfsholz-quest-4",
       "title": "Suche den Einsiedler nahe Wolfsholz Jägerlager.",
-      "targetPlaceId": "wolfsholz-camp-6",
-      "targetKm": 515.45,
+      "targetPlaceId": "wolfsholz-lookout-5",
+      "targetKm": 501.82,
       "xpReward": 320,
       "type": "boss",
       "description": "Regionsquest in Wolfsholz: Geflüster im Dickicht."
@@ -401,8 +254,8 @@
     {
       "id": "wolfsholz-quest-5",
       "title": "Besiege den Wächter bei Wolfsholz Tiefer Dungeon.",
-      "targetPlaceId": "wolfsholz-dungeon-8",
-      "targetKm": 542.73,
+      "targetPlaceId": "wolfsholz-camp-6",
+      "targetKm": 515.45,
       "xpReward": 335,
       "type": "collect",
       "description": "Regionsquest in Wolfsholz: Geflüster im Dickicht."
@@ -410,8 +263,8 @@
     {
       "id": "wolfsholz-quest-6",
       "title": "Hole das Artefakt aus Wolfsholz Grenzdorf.",
-      "targetPlaceId": "wolfsholz-village-0",
-      "targetKm": 433.64,
+      "targetPlaceId": "wolfsholz-dungeon-8",
+      "targetKm": 542.73,
       "xpReward": 350,
       "type": "travel",
       "description": "Regionsquest in Wolfsholz: Geflüster im Dickicht."
@@ -422,29 +275,29 @@
       "id": "wolfsholz-npc-1",
       "name": "Mira",
       "role": "Händlerin",
-      "placeId": "wolfsholz-cave-3",
-      "visibleAtKm": 474.55
+      "placeId": "wolfsholz-village-0",
+      "visibleAtKm": 433.64
     },
     {
       "id": "wolfsholz-npc-2",
       "name": "Torven",
       "role": "Wanderer",
-      "placeId": "wolfsholz-camp-6",
-      "visibleAtKm": 515.45
+      "placeId": "wolfsholz-bridge-1",
+      "visibleAtKm": 447.27
     },
     {
       "id": "wolfsholz-npc-3",
       "name": "Elyra",
       "role": "Questgeberin",
-      "placeId": "wolfsholz-boss-9",
-      "visibleAtKm": 556.36
+      "placeId": "wolfsholz-ruin-2",
+      "visibleAtKm": 460.91
     },
     {
       "id": "wolfsholz-npc-4",
       "name": "Brann",
       "role": "Schmied",
-      "placeId": "wolfsholz-ruin-2",
-      "visibleAtKm": 460.91
+      "placeId": "wolfsholz-cave-3",
+      "visibleAtKm": 474.55
     }
   ],
   "collectibles": [
@@ -452,41 +305,41 @@
       "id": "wolfsholz-collect-1",
       "name": "Kräuterbund",
       "type": "herb",
-      "x": 81.3,
-      "y": 12.1,
-      "visibleAtKm": 469.25
+      "x": 31,
+      "y": 77,
+      "visibleAtKm": 445
     },
     {
       "id": "wolfsholz-collect-2",
       "name": "Alte Schriftrolle",
       "type": "scroll",
-      "x": 85.5,
-      "y": 68.2,
-      "visibleAtKm": 507.24
+      "x": 29,
+      "y": 71,
+      "visibleAtKm": 470
     },
     {
       "id": "wolfsholz-collect-3",
       "name": "Kristallsplitter",
       "type": "crystal",
-      "x": 77.2,
-      "y": 18.8,
-      "visibleAtKm": 529.63
+      "x": 56,
+      "y": 47,
+      "visibleAtKm": 495
     },
     {
       "id": "wolfsholz-collect-4",
       "name": "Reliktfragment",
       "type": "relic",
-      "x": 22.1,
-      "y": 31.4,
-      "visibleAtKm": 555.25
+      "x": 52,
+      "y": 41,
+      "visibleAtKm": 520
     },
     {
       "id": "wolfsholz-collect-5",
       "name": "Goldversteck",
       "type": "gold",
-      "x": 37.3,
-      "y": 52,
-      "visibleAtKm": 517.92
+      "x": 74,
+      "y": 46,
+      "visibleAtKm": 545
     }
   ],
   "dynamicEvents": [

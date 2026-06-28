@@ -13,91 +13,46 @@
   "nodes": [
     {
       "id": "feuerzahn-wp-00",
-      "name": "Feuerzahn Wegstein 1",
+      "name": "Feuerzahn Route 1",
       "type": "waypoint",
-      "x": 5.8,
-      "y": 68.1,
+      "x": 22,
+      "y": 76,
       "km": 2930,
       "visibleAtKm": 2930
     },
     {
       "id": "feuerzahn-wp-01",
-      "name": "Feuerzahn Wegstein 2",
+      "name": "Feuerzahn Route 2",
       "type": "waypoint",
-      "x": 18.5,
-      "y": 46.6,
-      "km": 3041.11,
-      "visibleAtKm": 3041.11
+      "x": 34,
+      "y": 62,
+      "km": 3180,
+      "visibleAtKm": 3180
     },
     {
       "id": "feuerzahn-wp-02",
-      "name": "Feuerzahn Wegstein 3",
+      "name": "Feuerzahn Route 3",
       "type": "waypoint",
-      "x": 28.5,
-      "y": 37.1,
-      "km": 3152.22,
-      "visibleAtKm": 3152.22
+      "x": 46,
+      "y": 51,
+      "km": 3430,
+      "visibleAtKm": 3430
     },
     {
       "id": "feuerzahn-wp-03",
-      "name": "Feuerzahn Wegstein 4",
+      "name": "Feuerzahn Route 4",
       "type": "waypoint",
-      "x": 33.1,
-      "y": 37.2,
-      "km": 3263.33,
-      "visibleAtKm": 3263.33
+      "x": 55,
+      "y": 39,
+      "km": 3680,
+      "visibleAtKm": 3680
     },
     {
       "id": "feuerzahn-wp-04",
-      "name": "Feuerzahn Wegstein 5",
+      "name": "Feuerzahn Route 5",
       "type": "waypoint",
-      "x": 44.3,
-      "y": 48.1,
-      "km": 3374.44,
-      "visibleAtKm": 3374.44
-    },
-    {
-      "id": "feuerzahn-wp-05",
-      "name": "Feuerzahn Wegstein 6",
-      "type": "waypoint",
-      "x": 52,
-      "y": 65.7,
-      "km": 3485.56,
-      "visibleAtKm": 3485.56
-    },
-    {
-      "id": "feuerzahn-wp-06",
-      "name": "Feuerzahn Wegstein 7",
-      "type": "waypoint",
-      "x": 60.4,
-      "y": 74.8,
-      "km": 3596.67,
-      "visibleAtKm": 3596.67
-    },
-    {
-      "id": "feuerzahn-wp-07",
-      "name": "Feuerzahn Wegstein 8",
-      "type": "waypoint",
-      "x": 70.1,
-      "y": 69.6,
-      "km": 3707.78,
-      "visibleAtKm": 3707.78
-    },
-    {
-      "id": "feuerzahn-wp-08",
-      "name": "Feuerzahn Wegstein 9",
-      "type": "waypoint",
-      "x": 80.2,
-      "y": 48.7,
-      "km": 3818.89,
-      "visibleAtKm": 3818.89
-    },
-    {
-      "id": "feuerzahn-wp-09",
-      "name": "Feuerzahn Wegstein 10",
-      "type": "waypoint",
-      "x": 90.7,
-      "y": 39,
+      "x": 63,
+      "y": 28,
       "km": 3930,
       "visibleAtKm": 3930
     }
@@ -107,8 +62,8 @@
       "id": "feuerzahn-village-0",
       "name": "Feuerzahn Grenzdorf",
       "type": "village",
-      "x": 5,
-      "y": 68.8,
+      "x": 22.4,
+      "y": 63.9,
       "km": 3020.91,
       "visibleAtKm": 3020.91,
       "description": "Grenzdorf in Feuerzahn: Vulkane und Asche."
@@ -117,8 +72,8 @@
       "id": "feuerzahn-bridge-1",
       "name": "Feuerzahn Alte Brücke",
       "type": "bridge",
-      "x": 14.5,
-      "y": 53.5,
+      "x": 34.7,
+      "y": 70.8,
       "km": 3111.82,
       "visibleAtKm": 3111.82,
       "description": "Alte Brücke in Feuerzahn: Vulkane und Asche."
@@ -127,8 +82,8 @@
       "id": "feuerzahn-ruin-2",
       "name": "Feuerzahn Verfallene Ruine",
       "type": "ruin",
-      "x": 20,
-      "y": 27.9,
+      "x": 30.1,
+      "y": 63,
       "km": 3202.73,
       "visibleAtKm": 3202.73,
       "description": "Verfallene Ruine in Feuerzahn: Vulkane und Asche."
@@ -137,8 +92,8 @@
       "id": "feuerzahn-cave-3",
       "name": "Feuerzahn Versteckte Höhle",
       "type": "cave",
-      "x": 35.3,
-      "y": 33,
+      "x": 44.5,
+      "y": 51,
       "km": 3293.64,
       "visibleAtKm": 3293.64,
       "description": "Versteckte Höhle in Feuerzahn: Vulkane und Asche."
@@ -147,8 +102,8 @@
       "id": "feuerzahn-temple-4",
       "name": "Feuerzahn Mondtempel",
       "type": "temple",
-      "x": 37.5,
-      "y": 62.7,
+      "x": 41.8,
+      "y": 43,
       "km": 3384.55,
       "visibleAtKm": 3384.55,
       "description": "Mondtempel in Feuerzahn: Vulkane und Asche."
@@ -157,8 +112,8 @@
       "id": "feuerzahn-lookout-5",
       "name": "Feuerzahn Aussichtspunkt",
       "type": "lookout",
-      "x": 50.2,
-      "y": 57.4,
+      "x": 54.6,
+      "y": 49.8,
       "km": 3475.45,
       "visibleAtKm": 3475.45,
       "description": "Aussichtspunkt in Feuerzahn: Vulkane und Asche."
@@ -167,8 +122,8 @@
       "id": "feuerzahn-camp-6",
       "name": "Feuerzahn Jägerlager",
       "type": "camp",
-      "x": 49.9,
-      "y": 76.3,
+      "x": 43.9,
+      "y": 51.5,
       "km": 3566.36,
       "visibleAtKm": 3566.36,
       "description": "Jägerlager in Feuerzahn: Vulkane und Asche."
@@ -177,8 +132,8 @@
       "id": "feuerzahn-shrine-7",
       "name": "Feuerzahn Wegschrein",
       "type": "shrine",
-      "x": 73.5,
-      "y": 82.4,
+      "x": 58.2,
+      "y": 50.1,
       "km": 3657.27,
       "visibleAtKm": 3657.27,
       "description": "Wegschrein in Feuerzahn: Vulkane und Asche."
@@ -187,8 +142,8 @@
       "id": "feuerzahn-dungeon-8",
       "name": "Feuerzahn Tiefer Dungeon",
       "type": "dungeon",
-      "x": 70.9,
-      "y": 42.2,
+      "x": 65.2,
+      "y": 32,
       "km": 3748.18,
       "visibleAtKm": 3748.18,
       "description": "Tiefer Dungeon in Feuerzahn: Vulkane und Asche."
@@ -197,8 +152,8 @@
       "id": "feuerzahn-boss-9",
       "name": "Feuerzahn Gebietswächter",
       "type": "boss",
-      "x": 95,
-      "y": 35.6,
+      "x": 52.1,
+      "y": 30,
       "km": 3839.09,
       "visibleAtKm": 3839.09,
       "description": "Gebietswächter in Feuerzahn: Vulkane und Asche."
@@ -208,157 +163,40 @@
     {
       "from": "feuerzahn-wp-00",
       "to": "feuerzahn-wp-01",
-      "type": "forest-path",
-      "distanceKm": 111.11
+      "type": "main-road",
+      "distanceKm": 250
     },
     {
       "from": "feuerzahn-wp-01",
       "to": "feuerzahn-wp-02",
       "type": "main-road",
-      "distanceKm": 111.11
+      "distanceKm": 250
     },
     {
       "from": "feuerzahn-wp-02",
       "to": "feuerzahn-wp-03",
       "type": "main-road",
-      "distanceKm": 111.11
+      "distanceKm": 250
     },
     {
       "from": "feuerzahn-wp-03",
       "to": "feuerzahn-wp-04",
-      "type": "forest-path",
-      "distanceKm": 111.11
-    },
-    {
-      "from": "feuerzahn-wp-04",
-      "to": "feuerzahn-wp-05",
       "type": "main-road",
-      "distanceKm": 111.11
-    },
-    {
-      "from": "feuerzahn-wp-05",
-      "to": "feuerzahn-wp-06",
-      "type": "main-road",
-      "distanceKm": 111.11
-    },
-    {
-      "from": "feuerzahn-wp-06",
-      "to": "feuerzahn-wp-07",
-      "type": "forest-path",
-      "distanceKm": 111.11
-    },
-    {
-      "from": "feuerzahn-wp-07",
-      "to": "feuerzahn-wp-08",
-      "type": "main-road",
-      "distanceKm": 111.11
-    },
-    {
-      "from": "feuerzahn-wp-08",
-      "to": "feuerzahn-wp-09",
-      "type": "main-road",
-      "distanceKm": 111.11
-    },
-    {
-      "from": "feuerzahn-wp-00",
-      "to": "feuerzahn-village-0",
-      "type": "side-road",
-      "distanceKm": 1.25,
-      "optional": true,
-      "secret": false
+      "distanceKm": 250
     },
     {
       "from": "feuerzahn-wp-01",
-      "to": "feuerzahn-bridge-1",
-      "type": "hidden-path",
-      "distanceKm": 3.67,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "feuerzahn-bridge-1",
       "to": "feuerzahn-wp-03",
-      "type": "shortcut",
-      "distanceKm": 2.01,
+      "type": "optional-trail",
+      "distanceKm": 220,
       "optional": true
     },
     {
       "from": "feuerzahn-wp-02",
-      "to": "feuerzahn-ruin-2",
-      "type": "mountain-trail",
-      "distanceKm": 2.89,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "feuerzahn-wp-03",
-      "to": "feuerzahn-cave-3",
-      "type": "river-crossing",
-      "distanceKm": 2.38,
-      "optional": false,
-      "secret": true
-    },
-    {
-      "from": "feuerzahn-wp-04",
-      "to": "feuerzahn-temple-4",
-      "type": "side-road",
-      "distanceKm": 1.56,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "feuerzahn-temple-4",
-      "to": "feuerzahn-wp-06",
-      "type": "shortcut",
-      "distanceKm": 4.4,
-      "optional": true
-    },
-    {
-      "from": "feuerzahn-wp-05",
-      "to": "feuerzahn-lookout-5",
+      "to": "feuerzahn-wp-03",
       "type": "hidden-path",
-      "distanceKm": 2.41,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "feuerzahn-wp-06",
-      "to": "feuerzahn-camp-6",
-      "type": "mountain-trail",
-      "distanceKm": 2.42,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "feuerzahn-wp-07",
-      "to": "feuerzahn-shrine-7",
-      "type": "river-crossing",
-      "distanceKm": 2.83,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "feuerzahn-shrine-7",
-      "to": "feuerzahn-wp-09",
-      "type": "shortcut",
-      "distanceKm": 4.49,
-      "optional": true
-    },
-    {
-      "from": "feuerzahn-wp-08",
-      "to": "feuerzahn-dungeon-8",
-      "type": "side-road",
-      "distanceKm": 1.72,
-      "optional": true,
+      "distanceKm": 180,
       "secret": true
-    },
-    {
-      "from": "feuerzahn-wp-08",
-      "to": "feuerzahn-boss-9",
-      "type": "hidden-path",
-      "distanceKm": 3.14,
-      "optional": false,
-      "secret": false
     }
   ],
   "quests": [
@@ -383,8 +221,8 @@
     {
       "id": "feuerzahn-quest-3",
       "title": "Erkunde die Gegend um Feuerzahn Mondtempel.",
-      "targetPlaceId": "feuerzahn-temple-4",
-      "targetKm": 3384.55,
+      "targetPlaceId": "feuerzahn-cave-3",
+      "targetKm": 3293.64,
       "xpReward": 505,
       "type": "npc",
       "description": "Regionsquest in Feuerzahn: Vulkane und Asche."
@@ -392,8 +230,8 @@
     {
       "id": "feuerzahn-quest-4",
       "title": "Suche den Einsiedler nahe Feuerzahn Jägerlager.",
-      "targetPlaceId": "feuerzahn-camp-6",
-      "targetKm": 3566.36,
+      "targetPlaceId": "feuerzahn-lookout-5",
+      "targetKm": 3475.45,
       "xpReward": 520,
       "type": "boss",
       "description": "Regionsquest in Feuerzahn: Vulkane und Asche."
@@ -401,8 +239,8 @@
     {
       "id": "feuerzahn-quest-5",
       "title": "Besiege den Wächter bei Feuerzahn Tiefer Dungeon.",
-      "targetPlaceId": "feuerzahn-dungeon-8",
-      "targetKm": 3748.18,
+      "targetPlaceId": "feuerzahn-camp-6",
+      "targetKm": 3566.36,
       "xpReward": 535,
       "type": "collect",
       "description": "Regionsquest in Feuerzahn: Vulkane und Asche."
@@ -410,8 +248,8 @@
     {
       "id": "feuerzahn-quest-6",
       "title": "Hole das Artefakt aus Feuerzahn Grenzdorf.",
-      "targetPlaceId": "feuerzahn-village-0",
-      "targetKm": 3020.91,
+      "targetPlaceId": "feuerzahn-dungeon-8",
+      "targetKm": 3748.18,
       "xpReward": 550,
       "type": "travel",
       "description": "Regionsquest in Feuerzahn: Vulkane und Asche."
@@ -422,29 +260,29 @@
       "id": "feuerzahn-npc-1",
       "name": "Mira",
       "role": "Händlerin",
-      "placeId": "feuerzahn-cave-3",
-      "visibleAtKm": 3293.64
+      "placeId": "feuerzahn-village-0",
+      "visibleAtKm": 3020.91
     },
     {
       "id": "feuerzahn-npc-2",
       "name": "Torven",
       "role": "Wanderer",
-      "placeId": "feuerzahn-camp-6",
-      "visibleAtKm": 3566.36
+      "placeId": "feuerzahn-bridge-1",
+      "visibleAtKm": 3111.82
     },
     {
       "id": "feuerzahn-npc-3",
       "name": "Elyra",
       "role": "Questgeberin",
-      "placeId": "feuerzahn-boss-9",
-      "visibleAtKm": 3839.09
+      "placeId": "feuerzahn-ruin-2",
+      "visibleAtKm": 3202.73
     },
     {
       "id": "feuerzahn-npc-4",
       "name": "Brann",
       "role": "Schmied",
-      "placeId": "feuerzahn-ruin-2",
-      "visibleAtKm": 3202.73
+      "placeId": "feuerzahn-cave-3",
+      "visibleAtKm": 3293.64
     }
   ],
   "collectibles": [
@@ -452,41 +290,41 @@
       "id": "feuerzahn-collect-1",
       "name": "Kräuterbund",
       "type": "herb",
-      "x": 64.3,
-      "y": 80.2,
-      "visibleAtKm": 3535.56
+      "x": 40,
+      "y": 70,
+      "visibleAtKm": 3096.67
     },
     {
       "id": "feuerzahn-collect-2",
       "name": "Alte Schriftrolle",
       "type": "scroll",
-      "x": 90.9,
-      "y": 72.6,
-      "visibleAtKm": 3503.38
+      "x": 40,
+      "y": 60,
+      "visibleAtKm": 3263.33
     },
     {
       "id": "feuerzahn-collect-3",
       "name": "Kristallsplitter",
       "type": "crystal",
-      "x": 89.9,
-      "y": 13.6,
-      "visibleAtKm": 3385.43
+      "x": 63,
+      "y": 31,
+      "visibleAtKm": 3430
     },
     {
       "id": "feuerzahn-collect-4",
       "name": "Reliktfragment",
       "type": "relic",
-      "x": 15.9,
-      "y": 45.6,
-      "visibleAtKm": 3760.73
+      "x": 55,
+      "y": 21,
+      "visibleAtKm": 3596.67
     },
     {
       "id": "feuerzahn-collect-5",
       "name": "Goldversteck",
       "type": "gold",
-      "x": 75.9,
-      "y": 43.2,
-      "visibleAtKm": 3598.72
+      "x": 28,
+      "y": 84,
+      "visibleAtKm": 3763.33
     }
   ],
   "dynamicEvents": [

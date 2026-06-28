@@ -13,91 +13,55 @@
   "nodes": [
     {
       "id": "silberkueste-wp-00",
-      "name": "Silberküste Wegstein 1",
+      "name": "Silberküste Route 1",
       "type": "waypoint",
-      "x": 8.4,
-      "y": 74,
+      "x": 14,
+      "y": 79,
       "km": 570,
       "visibleAtKm": 570
     },
     {
       "id": "silberkueste-wp-01",
-      "name": "Silberküste Wegstein 2",
+      "name": "Silberküste Route 2",
       "type": "waypoint",
-      "x": 16.7,
-      "y": 66.1,
-      "km": 590,
-      "visibleAtKm": 590
+      "x": 28,
+      "y": 70,
+      "km": 606,
+      "visibleAtKm": 606
     },
     {
       "id": "silberkueste-wp-02",
-      "name": "Silberküste Wegstein 3",
+      "name": "Silberküste Route 3",
       "type": "waypoint",
-      "x": 25.6,
-      "y": 43.8,
-      "km": 610,
-      "visibleAtKm": 610
+      "x": 39,
+      "y": 61,
+      "km": 642,
+      "visibleAtKm": 642
     },
     {
       "id": "silberkueste-wp-03",
-      "name": "Silberküste Wegstein 4",
+      "name": "Silberküste Route 4",
       "type": "waypoint",
-      "x": 35.7,
-      "y": 31.2,
-      "km": 630,
-      "visibleAtKm": 630
+      "x": 49,
+      "y": 50,
+      "km": 678,
+      "visibleAtKm": 678
     },
     {
       "id": "silberkueste-wp-04",
-      "name": "Silberküste Wegstein 5",
+      "name": "Silberküste Route 5",
       "type": "waypoint",
-      "x": 46.5,
-      "y": 39.2,
-      "km": 650,
-      "visibleAtKm": 650
+      "x": 62,
+      "y": 47,
+      "km": 714,
+      "visibleAtKm": 714
     },
     {
       "id": "silberkueste-wp-05",
-      "name": "Silberküste Wegstein 6",
+      "name": "Silberküste Route 6",
       "type": "waypoint",
-      "x": 50.8,
-      "y": 50.2,
-      "km": 670,
-      "visibleAtKm": 670
-    },
-    {
-      "id": "silberkueste-wp-06",
-      "name": "Silberküste Wegstein 7",
-      "type": "waypoint",
-      "x": 64.3,
-      "y": 71.1,
-      "km": 690,
-      "visibleAtKm": 690
-    },
-    {
-      "id": "silberkueste-wp-07",
-      "name": "Silberküste Wegstein 8",
-      "type": "waypoint",
-      "x": 71.6,
-      "y": 73,
-      "km": 710,
-      "visibleAtKm": 710
-    },
-    {
-      "id": "silberkueste-wp-08",
-      "name": "Silberküste Wegstein 9",
-      "type": "waypoint",
-      "x": 81.6,
-      "y": 66,
-      "km": 730,
-      "visibleAtKm": 730
-    },
-    {
-      "id": "silberkueste-wp-09",
-      "name": "Silberküste Wegstein 10",
-      "type": "waypoint",
-      "x": 86.9,
-      "y": 48.5,
+      "x": 74,
+      "y": 39,
       "km": 750,
       "visibleAtKm": 750
     }
@@ -107,8 +71,8 @@
       "id": "silberkueste-village-0",
       "name": "Silberküste Grenzdorf",
       "type": "village",
-      "x": 5,
-      "y": 82.4,
+      "x": 16.4,
+      "y": 67.9,
       "km": 586.36,
       "visibleAtKm": 586.36,
       "description": "Grenzdorf in Silberküste: Handel und Wohlstand."
@@ -117,8 +81,8 @@
       "id": "silberkueste-bridge-1",
       "name": "Silberküste Alte Brücke",
       "type": "bridge",
-      "x": 5.4,
-      "y": 75.4,
+      "x": 30.7,
+      "y": 75.8,
       "km": 602.73,
       "visibleAtKm": 602.73,
       "description": "Alte Brücke in Silberküste: Handel und Wohlstand."
@@ -127,8 +91,8 @@
       "id": "silberkueste-ruin-2",
       "name": "Silberküste Verfallene Ruine",
       "type": "ruin",
-      "x": 17.9,
-      "y": 56.2,
+      "x": 27,
+      "y": 68.7,
       "km": 619.09,
       "visibleAtKm": 619.09,
       "description": "Verfallene Ruine in Silberküste: Handel und Wohlstand."
@@ -137,8 +101,8 @@
       "id": "silberkueste-cave-3",
       "name": "Silberküste Versteckte Höhle",
       "type": "cave",
-      "x": 46.6,
-      "y": 31.6,
+      "x": 42,
+      "y": 56.6,
       "km": 635.45,
       "visibleAtKm": 635.45,
       "description": "Versteckte Höhle in Silberküste: Handel und Wohlstand."
@@ -147,8 +111,8 @@
       "id": "silberkueste-temple-4",
       "name": "Silberküste Mondtempel",
       "type": "temple",
-      "x": 39.4,
-      "y": 31.4,
+      "x": 39.7,
+      "y": 48,
       "km": 651.82,
       "visibleAtKm": 651.82,
       "description": "Mondtempel in Silberküste: Handel und Wohlstand."
@@ -157,8 +121,8 @@
       "id": "silberkueste-lookout-5",
       "name": "Silberküste Aussichtspunkt",
       "type": "lookout",
-      "x": 59.8,
-      "y": 55.6,
+      "x": 53.3,
+      "y": 54,
       "km": 668.18,
       "visibleAtKm": 668.18,
       "description": "Aussichtspunkt in Silberküste: Handel und Wohlstand."
@@ -167,8 +131,8 @@
       "id": "silberkueste-camp-6",
       "name": "Silberküste Jägerlager",
       "type": "camp",
-      "x": 70.2,
-      "y": 81,
+      "x": 44.4,
+      "y": 56.5,
       "km": 684.55,
       "visibleAtKm": 684.55,
       "description": "Jägerlager in Silberküste: Handel und Wohlstand."
@@ -177,8 +141,8 @@
       "id": "silberkueste-shrine-7",
       "name": "Silberküste Wegschrein",
       "type": "shrine",
-      "x": 65.9,
-      "y": 77.5,
+      "x": 61.3,
+      "y": 58.1,
       "km": 700.91,
       "visibleAtKm": 700.91,
       "description": "Wegschrein in Silberküste: Handel und Wohlstand."
@@ -188,7 +152,7 @@
       "name": "Silberküste Tiefer Dungeon",
       "type": "dungeon",
       "x": 71.1,
-      "y": 67.1,
+      "y": 42.3,
       "km": 717.27,
       "visibleAtKm": 717.27,
       "description": "Tiefer Dungeon in Silberküste: Handel und Wohlstand."
@@ -197,8 +161,8 @@
       "id": "silberkueste-boss-9",
       "name": "Silberküste Gebietswächter",
       "type": "boss",
-      "x": 87.9,
-      "y": 33.3,
+      "x": 60.5,
+      "y": 40.6,
       "km": 733.64,
       "visibleAtKm": 733.64,
       "description": "Gebietswächter in Silberküste: Handel und Wohlstand."
@@ -208,157 +172,46 @@
     {
       "from": "silberkueste-wp-00",
       "to": "silberkueste-wp-01",
-      "type": "forest-path",
-      "distanceKm": 20
+      "type": "main-road",
+      "distanceKm": 36
     },
     {
       "from": "silberkueste-wp-01",
       "to": "silberkueste-wp-02",
       "type": "main-road",
-      "distanceKm": 20
+      "distanceKm": 36
     },
     {
       "from": "silberkueste-wp-02",
       "to": "silberkueste-wp-03",
       "type": "main-road",
-      "distanceKm": 20
+      "distanceKm": 36
     },
     {
       "from": "silberkueste-wp-03",
       "to": "silberkueste-wp-04",
-      "type": "forest-path",
-      "distanceKm": 20
+      "type": "main-road",
+      "distanceKm": 36
     },
     {
       "from": "silberkueste-wp-04",
       "to": "silberkueste-wp-05",
       "type": "main-road",
-      "distanceKm": 20
-    },
-    {
-      "from": "silberkueste-wp-05",
-      "to": "silberkueste-wp-06",
-      "type": "main-road",
-      "distanceKm": 20
-    },
-    {
-      "from": "silberkueste-wp-06",
-      "to": "silberkueste-wp-07",
-      "type": "forest-path",
-      "distanceKm": 20
-    },
-    {
-      "from": "silberkueste-wp-07",
-      "to": "silberkueste-wp-08",
-      "type": "main-road",
-      "distanceKm": 20
-    },
-    {
-      "from": "silberkueste-wp-08",
-      "to": "silberkueste-wp-09",
-      "type": "main-road",
-      "distanceKm": 20
-    },
-    {
-      "from": "silberkueste-wp-00",
-      "to": "silberkueste-village-0",
-      "type": "side-road",
-      "distanceKm": 2.29,
-      "optional": true,
-      "secret": false
+      "distanceKm": 36
     },
     {
       "from": "silberkueste-wp-01",
-      "to": "silberkueste-bridge-1",
-      "type": "hidden-path",
-      "distanceKm": 2.68,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "silberkueste-bridge-1",
       "to": "silberkueste-wp-03",
-      "type": "shortcut",
-      "distanceKm": 1.86,
+      "type": "optional-trail",
+      "distanceKm": 39.6,
       "optional": true
     },
     {
       "from": "silberkueste-wp-02",
-      "to": "silberkueste-ruin-2",
-      "type": "mountain-trail",
-      "distanceKm": 1.68,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "silberkueste-wp-03",
-      "to": "silberkueste-cave-3",
-      "type": "river-crossing",
-      "distanceKm": 2.94,
-      "optional": false,
-      "secret": true
-    },
-    {
-      "from": "silberkueste-wp-04",
-      "to": "silberkueste-temple-4",
-      "type": "side-road",
-      "distanceKm": 3.51,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "silberkueste-temple-4",
-      "to": "silberkueste-wp-06",
-      "type": "shortcut",
-      "distanceKm": 1.52,
-      "optional": true
-    },
-    {
-      "from": "silberkueste-wp-05",
-      "to": "silberkueste-lookout-5",
+      "to": "silberkueste-wp-04",
       "type": "hidden-path",
-      "distanceKm": 0.63,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "silberkueste-wp-06",
-      "to": "silberkueste-camp-6",
-      "type": "mountain-trail",
-      "distanceKm": 2.78,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "silberkueste-wp-07",
-      "to": "silberkueste-shrine-7",
-      "type": "river-crossing",
-      "distanceKm": 2.1,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "silberkueste-shrine-7",
-      "to": "silberkueste-wp-09",
-      "type": "shortcut",
-      "distanceKm": 1.31,
-      "optional": true
-    },
-    {
-      "from": "silberkueste-wp-08",
-      "to": "silberkueste-dungeon-8",
-      "type": "side-road",
-      "distanceKm": 3.69,
-      "optional": true,
+      "distanceKm": 32.4,
       "secret": true
-    },
-    {
-      "from": "silberkueste-wp-08",
-      "to": "silberkueste-boss-9",
-      "type": "hidden-path",
-      "distanceKm": 1.32,
-      "optional": false,
-      "secret": false
     }
   ],
   "quests": [
@@ -383,8 +236,8 @@
     {
       "id": "silberkueste-quest-3",
       "title": "Erkunde die Gegend um Silberküste Mondtempel.",
-      "targetPlaceId": "silberkueste-temple-4",
-      "targetKm": 651.82,
+      "targetPlaceId": "silberkueste-cave-3",
+      "targetKm": 635.45,
       "xpReward": 330,
       "type": "npc",
       "description": "Regionsquest in Silberküste: Handel und Wohlstand."
@@ -392,8 +245,8 @@
     {
       "id": "silberkueste-quest-4",
       "title": "Suche den Einsiedler nahe Silberküste Jägerlager.",
-      "targetPlaceId": "silberkueste-camp-6",
-      "targetKm": 684.55,
+      "targetPlaceId": "silberkueste-lookout-5",
+      "targetKm": 668.18,
       "xpReward": 345,
       "type": "boss",
       "description": "Regionsquest in Silberküste: Handel und Wohlstand."
@@ -401,8 +254,8 @@
     {
       "id": "silberkueste-quest-5",
       "title": "Besiege den Wächter bei Silberküste Tiefer Dungeon.",
-      "targetPlaceId": "silberkueste-dungeon-8",
-      "targetKm": 717.27,
+      "targetPlaceId": "silberkueste-camp-6",
+      "targetKm": 684.55,
       "xpReward": 360,
       "type": "collect",
       "description": "Regionsquest in Silberküste: Handel und Wohlstand."
@@ -410,8 +263,8 @@
     {
       "id": "silberkueste-quest-6",
       "title": "Hole das Artefakt aus Silberküste Grenzdorf.",
-      "targetPlaceId": "silberkueste-village-0",
-      "targetKm": 586.36,
+      "targetPlaceId": "silberkueste-dungeon-8",
+      "targetKm": 717.27,
       "xpReward": 375,
       "type": "travel",
       "description": "Regionsquest in Silberküste: Handel und Wohlstand."
@@ -422,29 +275,29 @@
       "id": "silberkueste-npc-1",
       "name": "Mira",
       "role": "Händlerin",
-      "placeId": "silberkueste-cave-3",
-      "visibleAtKm": 635.45
+      "placeId": "silberkueste-village-0",
+      "visibleAtKm": 586.36
     },
     {
       "id": "silberkueste-npc-2",
       "name": "Torven",
       "role": "Wanderer",
-      "placeId": "silberkueste-camp-6",
-      "visibleAtKm": 684.55
+      "placeId": "silberkueste-bridge-1",
+      "visibleAtKm": 602.73
     },
     {
       "id": "silberkueste-npc-3",
       "name": "Elyra",
       "role": "Questgeberin",
-      "placeId": "silberkueste-boss-9",
-      "visibleAtKm": 733.64
+      "placeId": "silberkueste-ruin-2",
+      "visibleAtKm": 619.09
     },
     {
       "id": "silberkueste-npc-4",
       "name": "Brann",
       "role": "Schmied",
-      "placeId": "silberkueste-ruin-2",
-      "visibleAtKm": 619.09
+      "placeId": "silberkueste-cave-3",
+      "visibleAtKm": 635.45
     }
   ],
   "collectibles": [
@@ -452,41 +305,41 @@
       "id": "silberkueste-collect-1",
       "name": "Kräuterbund",
       "type": "herb",
-      "x": 61,
-      "y": 24.8,
-      "visibleAtKm": 734.3
+      "x": 34,
+      "y": 78,
+      "visibleAtKm": 600
     },
     {
       "id": "silberkueste-collect-2",
       "name": "Alte Schriftrolle",
       "type": "scroll",
-      "x": 47.2,
-      "y": 28.2,
-      "visibleAtKm": 712.94
+      "x": 33,
+      "y": 70,
+      "visibleAtKm": 630
     },
     {
       "id": "silberkueste-collect-3",
       "name": "Kristallsplitter",
       "type": "crystal",
-      "x": 33.6,
-      "y": 20.1,
-      "visibleAtKm": 649.6
+      "x": 57,
+      "y": 42,
+      "visibleAtKm": 660
     },
     {
       "id": "silberkueste-collect-4",
       "name": "Reliktfragment",
       "type": "relic",
-      "x": 86.6,
-      "y": 21.1,
-      "visibleAtKm": 711.05
+      "x": 54,
+      "y": 40,
+      "visibleAtKm": 690
     },
     {
       "id": "silberkueste-collect-5",
       "name": "Goldversteck",
       "type": "gold",
-      "x": 47.6,
-      "y": 81.6,
-      "visibleAtKm": 663.39
+      "x": 80,
+      "y": 47,
+      "visibleAtKm": 720
     }
   ],
   "dynamicEvents": [
