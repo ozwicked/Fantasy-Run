@@ -1,7 +1,8 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { motion } from 'framer-motion';
 import { Activity, Castle, Compass, Footprints, Map, MapPinned, Play, RotateCcw, Route, ScrollText, Shield, Sparkles, Swords, Trophy, Users, WandSparkles } from 'lucide-react';
+import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import './styles/app.css';
 import { api } from './services/api';
@@ -118,7 +119,8 @@ function App() {
         </div>
         <div className="panel timeline">
           <h3>Eldria-Reise</h3>
-          <img className="world-thumb" src={regionIndex.mapImage} alt="Weltkarte von Eldria" />
+          <WorldLeafletMap index={regionIndex} activeSlug={activeRegion.slug} progressKm={state.progress.totalKm} onSelect={selectRegion} />
+          <p className="map-hint">Klicke/zoome wie bei OpenStreetMap: Marker wählen direkt die Gebietskarte aus. Gesperrte Gebiete bleiben im Fog of War sichtbar.</p>
           {regionIndex.regions.map(meta => <button key={meta.slug} onClick={() => selectRegion(meta)} className={`region-step region-button ${state.progress.totalKm >= meta.startKm ? 'seen' : 'fog'} ${activeRegion.slug === meta.slug ? 'current' : ''}`}>
             <span>{meta.icon}</span><div><b>{meta.order}. {meta.name}</b><small>{meta.startKm}–{meta.endKm} km · {meta.recommendedKm} km Gebiet</small><p>{state.progress.totalKm >= meta.startKm ? meta.subtitle : 'Liegt noch im Fog of War.'}</p></div>
           </button>)}
@@ -150,6 +152,57 @@ function App() {
 }
 
 function currentMeta(index: RegionIndex, km: number) { return index.regions.find(r => km >= r.startKm && km <= r.endKm) ?? index.regions.find(r => km < r.endKm) ?? index.regions[index.regions.length - 1]; }
+function WorldLeafletMap({ index, activeSlug, progressKm, onSelect }: { index: RegionIndex; activeSlug: string; progressKm: number; onSelect: (meta: RegionMeta) => void }) {
+  const elRef = useRef<HTMLDivElement | null>(null);
+  const mapRef = useRef<L.Map | null>(null);
+  const activeRef = useRef(activeSlug);
+  useEffect(() => { activeRef.current = activeSlug; }, [activeSlug]);
+  useEffect(() => {
+    if (!elRef.current || mapRef.current) return;
+    const width = 1280;
+    const height = 853;
+    const bounds: L.LatLngBoundsExpression = [[0, 0], [height, width]];
+    const map = L.map(elRef.current, {
+      crs: L.CRS.Simple,
+      minZoom: -2,
+      maxZoom: 2,
+      zoomSnap: 0.25,
+      attributionControl: false,
+      zoomControl: true,
+      maxBounds: [[-90, -90], [height + 90, width + 90]],
+      maxBoundsViscosity: 0.65,
+    });
+    mapRef.current = map;
+    L.imageOverlay(index.mapImage, bounds, { className: 'eldria-world-image' }).addTo(map);
+    const route = index.regions.map(r => [height * r.worldY / 100, width * r.worldX / 100] as [number, number]);
+    L.polyline(route, { color: '#ffd76a', weight: 3, opacity: 0.78, dashArray: '10 8', className: 'world-route-line' }).addTo(map);
+    for (const meta of index.regions) {
+      const reached = progressKm >= meta.startKm;
+      const active = meta.slug === activeRef.current;
+      const marker = L.circleMarker([height * meta.worldY / 100, width * meta.worldX / 100], {
+        radius: meta.hotspotRadius ?? 6,
+        color: active ? '#ffffff' : reached ? '#f7c948' : '#7b8191',
+        weight: active ? 4 : 2,
+        fillColor: reached ? '#f7c948' : '#1f2937',
+        fillOpacity: reached ? 0.92 : 0.62,
+        opacity: 0.95,
+        className: active ? 'world-hotspot active' : reached ? 'world-hotspot reached' : 'world-hotspot locked',
+      }).addTo(map);
+      marker.bindTooltip(`${meta.icon} ${meta.order}. ${meta.name}<br>${meta.startKm}–${meta.endKm} km`, { permanent: active, direction: 'top', className: 'world-map-tooltip' });
+      marker.on('click', () => onSelect(meta));
+    }
+    map.fitBounds(bounds, { padding: [8, 8] });
+    return () => { map.remove(); mapRef.current = null; };
+  }, [index, onSelect, progressKm]);
+  useEffect(() => {
+    const map = mapRef.current;
+    const active = index.regions.find(r => r.slug === activeSlug);
+    if (!map || !active) return;
+    const width = 1280, height = 853;
+    map.panTo([height * active.worldY / 100, width * active.worldX / 100], { animate: true, duration: 0.45 });
+  }, [activeSlug, index.regions]);
+  return <div className="world-leaflet" ref={elRef} role="application" aria-label="Klickbare Weltkarte von Eldria mit Gebietsauswahl" />;
+}
 function regionProgress(meta: RegionMeta, km: number) { return Math.max(0, Math.min(100, ((km - meta.startKm) / meta.recommendedKm) * 100)); }
 function HeroCard({state, region}:{state:WorldState; region:string}) { const xpPercent = state.hero.xp % 1000 / 10; return <motion.div className="hero-card" initial={{ opacity: 0, scale: .96 }} animate={{ opacity: 1, scale: 1 }}><div className="avatar">{state.hero.avatar}</div><div><h2>{state.hero.name}</h2><p>{state.hero.class} · Level {state.hero.level}</p><span>{state.hero.title}</span></div><div className="xp"><span style={{width:`${xpPercent}%`}}/></div><div className="hero-stats"><span>Ausdauer <b>{state.hero.endurance}</b></span><span>Gebiet <b>{region}</b></span><span>Serie <b>{state.hero.streakDays} Tage</b></span></div></motion.div> }
 function Metric({icon,label,value}:{icon:React.ReactNode; label:string; value:string}) { return <div className="metric">{icon}<small>{label}</small><b>{value}</b></div>; }
