@@ -1,0 +1,530 @@
+{
+  "slug": "verborgene-ruinen",
+  "name": "Verborgene Ruinen",
+  "subtitle": "Schätze der Alten",
+  "order": 10,
+  "biome": "ruins",
+  "icon": "🏛️",
+  "recommendedKm": 260,
+  "startKm": 970,
+  "endKm": 1230,
+  "mapImage": "/maps/regions/verborgene-ruinen.webp",
+  "description": "Verborgene Ruinen ist Gebiet 10 der Reise durch Eldria. Schätze der Alten. Es enthält verzweigte Wege, optionale Routen, geheime Pfade, Sackgassen und mehrere Entdeckungen.",
+  "nodes": [
+    {
+      "id": "verborgene-ruinen-wp-00",
+      "name": "Verborgene Ruinen Wegstein 1",
+      "type": "waypoint",
+      "x": 9.4,
+      "y": 46.4,
+      "km": 970.0,
+      "visibleAtKm": 970.0
+    },
+    {
+      "id": "verborgene-ruinen-wp-01",
+      "name": "Verborgene Ruinen Wegstein 2",
+      "type": "waypoint",
+      "x": 17.4,
+      "y": 32.6,
+      "km": 998.89,
+      "visibleAtKm": 998.89
+    },
+    {
+      "id": "verborgene-ruinen-wp-02",
+      "name": "Verborgene Ruinen Wegstein 3",
+      "type": "waypoint",
+      "x": 24.7,
+      "y": 38.3,
+      "km": 1027.78,
+      "visibleAtKm": 1027.78
+    },
+    {
+      "id": "verborgene-ruinen-wp-03",
+      "name": "Verborgene Ruinen Wegstein 4",
+      "type": "waypoint",
+      "x": 33.1,
+      "y": 59.0,
+      "km": 1056.67,
+      "visibleAtKm": 1056.67
+    },
+    {
+      "id": "verborgene-ruinen-wp-04",
+      "name": "Verborgene Ruinen Wegstein 5",
+      "type": "waypoint",
+      "x": 41.6,
+      "y": 74.4,
+      "km": 1085.56,
+      "visibleAtKm": 1085.56
+    },
+    {
+      "id": "verborgene-ruinen-wp-05",
+      "name": "Verborgene Ruinen Wegstein 6",
+      "type": "waypoint",
+      "x": 52.0,
+      "y": 72.7,
+      "km": 1114.44,
+      "visibleAtKm": 1114.44
+    },
+    {
+      "id": "verborgene-ruinen-wp-06",
+      "name": "Verborgene Ruinen Wegstein 7",
+      "type": "waypoint",
+      "x": 62.1,
+      "y": 60.7,
+      "km": 1143.33,
+      "visibleAtKm": 1143.33
+    },
+    {
+      "id": "verborgene-ruinen-wp-07",
+      "name": "Verborgene Ruinen Wegstein 8",
+      "type": "waypoint",
+      "x": 68.5,
+      "y": 45.4,
+      "km": 1172.22,
+      "visibleAtKm": 1172.22
+    },
+    {
+      "id": "verborgene-ruinen-wp-08",
+      "name": "Verborgene Ruinen Wegstein 9",
+      "type": "waypoint",
+      "x": 79.8,
+      "y": 31.5,
+      "km": 1201.11,
+      "visibleAtKm": 1201.11
+    },
+    {
+      "id": "verborgene-ruinen-wp-09",
+      "name": "Verborgene Ruinen Wegstein 10",
+      "type": "waypoint",
+      "x": 88.8,
+      "y": 37.8,
+      "km": 1230.0,
+      "visibleAtKm": 1230.0
+    }
+  ],
+  "places": [
+    {
+      "id": "verborgene-ruinen-village-0",
+      "name": "Verborgene Ruinen Grenzdorf",
+      "type": "village",
+      "x": 5,
+      "y": 30.5,
+      "km": 993.64,
+      "visibleAtKm": 993.64,
+      "description": "Grenzdorf in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-bridge-1",
+      "name": "Verborgene Ruinen Alte Brücke",
+      "type": "bridge",
+      "x": 16.0,
+      "y": 17.1,
+      "km": 1017.27,
+      "visibleAtKm": 1017.27,
+      "description": "Alte Brücke in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-ruin-2",
+      "name": "Verborgene Ruinen Verfallene Ruine",
+      "type": "ruin",
+      "x": 23.7,
+      "y": 39.7,
+      "km": 1040.91,
+      "visibleAtKm": 1040.91,
+      "description": "Verfallene Ruine in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-cave-3",
+      "name": "Verborgene Ruinen Versteckte Höhle",
+      "type": "cave",
+      "x": 34.9,
+      "y": 54.3,
+      "km": 1064.55,
+      "visibleAtKm": 1064.55,
+      "description": "Versteckte Höhle in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-temple-4",
+      "name": "Verborgene Ruinen Mondtempel",
+      "type": "temple",
+      "x": 30.5,
+      "y": 75.4,
+      "km": 1088.18,
+      "visibleAtKm": 1088.18,
+      "description": "Mondtempel in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-lookout-5",
+      "name": "Verborgene Ruinen Aussichtspunkt",
+      "type": "lookout",
+      "x": 40.4,
+      "y": 69.4,
+      "km": 1111.82,
+      "visibleAtKm": 1111.82,
+      "description": "Aussichtspunkt in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-camp-6",
+      "name": "Verborgene Ruinen Jägerlager",
+      "type": "camp",
+      "x": 51.7,
+      "y": 55.7,
+      "km": 1135.45,
+      "visibleAtKm": 1135.45,
+      "description": "Jägerlager in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-shrine-7",
+      "name": "Verborgene Ruinen Wegschrein",
+      "type": "shrine",
+      "x": 79.9,
+      "y": 32.0,
+      "km": 1159.09,
+      "visibleAtKm": 1159.09,
+      "description": "Wegschrein in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-dungeon-8",
+      "name": "Verborgene Ruinen Tiefer Dungeon",
+      "type": "dungeon",
+      "x": 84.6,
+      "y": 21.4,
+      "km": 1182.73,
+      "visibleAtKm": 1182.73,
+      "description": "Tiefer Dungeon in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-boss-9",
+      "name": "Verborgene Ruinen Gebietswächter",
+      "type": "boss",
+      "x": 84.3,
+      "y": 39.1,
+      "km": 1206.36,
+      "visibleAtKm": 1206.36,
+      "description": "Gebietswächter in Verborgene Ruinen: Schätze der Alten."
+    }
+  ],
+  "connections": [
+    {
+      "from": "verborgene-ruinen-wp-00",
+      "to": "verborgene-ruinen-wp-01",
+      "type": "forest-path",
+      "distanceKm": 28.89
+    },
+    {
+      "from": "verborgene-ruinen-wp-01",
+      "to": "verborgene-ruinen-wp-02",
+      "type": "main-road",
+      "distanceKm": 28.89
+    },
+    {
+      "from": "verborgene-ruinen-wp-02",
+      "to": "verborgene-ruinen-wp-03",
+      "type": "main-road",
+      "distanceKm": 28.89
+    },
+    {
+      "from": "verborgene-ruinen-wp-03",
+      "to": "verborgene-ruinen-wp-04",
+      "type": "forest-path",
+      "distanceKm": 28.89
+    },
+    {
+      "from": "verborgene-ruinen-wp-04",
+      "to": "verborgene-ruinen-wp-05",
+      "type": "main-road",
+      "distanceKm": 28.89
+    },
+    {
+      "from": "verborgene-ruinen-wp-05",
+      "to": "verborgene-ruinen-wp-06",
+      "type": "main-road",
+      "distanceKm": 28.89
+    },
+    {
+      "from": "verborgene-ruinen-wp-06",
+      "to": "verborgene-ruinen-wp-07",
+      "type": "forest-path",
+      "distanceKm": 28.89
+    },
+    {
+      "from": "verborgene-ruinen-wp-07",
+      "to": "verborgene-ruinen-wp-08",
+      "type": "main-road",
+      "distanceKm": 28.89
+    },
+    {
+      "from": "verborgene-ruinen-wp-08",
+      "to": "verborgene-ruinen-wp-09",
+      "type": "main-road",
+      "distanceKm": 28.89
+    },
+    {
+      "from": "verborgene-ruinen-wp-00",
+      "to": "verborgene-ruinen-village-0",
+      "type": "side-road",
+      "distanceKm": 1.06,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "verborgene-ruinen-wp-01",
+      "to": "verborgene-ruinen-bridge-1",
+      "type": "hidden-path",
+      "distanceKm": 1.67,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "verborgene-ruinen-bridge-1",
+      "to": "verborgene-ruinen-wp-03",
+      "type": "shortcut",
+      "distanceKm": 2.39,
+      "optional": true
+    },
+    {
+      "from": "verborgene-ruinen-wp-02",
+      "to": "verborgene-ruinen-ruin-2",
+      "type": "mountain-trail",
+      "distanceKm": 1.13,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "verborgene-ruinen-wp-03",
+      "to": "verborgene-ruinen-cave-3",
+      "type": "river-crossing",
+      "distanceKm": 3.5,
+      "optional": false,
+      "secret": true
+    },
+    {
+      "from": "verborgene-ruinen-wp-04",
+      "to": "verborgene-ruinen-temple-4",
+      "type": "side-road",
+      "distanceKm": 1.53,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "verborgene-ruinen-temple-4",
+      "to": "verborgene-ruinen-wp-06",
+      "type": "shortcut",
+      "distanceKm": 2.77,
+      "optional": true
+    },
+    {
+      "from": "verborgene-ruinen-wp-05",
+      "to": "verborgene-ruinen-lookout-5",
+      "type": "hidden-path",
+      "distanceKm": 2.47,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "verborgene-ruinen-wp-06",
+      "to": "verborgene-ruinen-camp-6",
+      "type": "mountain-trail",
+      "distanceKm": 3.11,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "verborgene-ruinen-wp-07",
+      "to": "verborgene-ruinen-shrine-7",
+      "type": "river-crossing",
+      "distanceKm": 2.4,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "verborgene-ruinen-shrine-7",
+      "to": "verborgene-ruinen-wp-09",
+      "type": "shortcut",
+      "distanceKm": 1.01,
+      "optional": true
+    },
+    {
+      "from": "verborgene-ruinen-wp-08",
+      "to": "verborgene-ruinen-dungeon-8",
+      "type": "side-road",
+      "distanceKm": 3.59,
+      "optional": true,
+      "secret": true
+    },
+    {
+      "from": "verborgene-ruinen-wp-08",
+      "to": "verborgene-ruinen-boss-9",
+      "type": "hidden-path",
+      "distanceKm": 3.57,
+      "optional": false,
+      "secret": false
+    }
+  ],
+  "quests": [
+    {
+      "id": "verborgene-ruinen-quest-1",
+      "title": "Laufe zu Verborgene Ruinen Grenzdorf.",
+      "targetPlaceId": "verborgene-ruinen-village-0",
+      "targetKm": 993.64,
+      "xpReward": 350,
+      "type": "travel",
+      "description": "Regionsquest in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-quest-2",
+      "title": "Erreiche Verborgene Ruinen Verfallene Ruine.",
+      "targetPlaceId": "verborgene-ruinen-ruin-2",
+      "targetKm": 1040.91,
+      "xpReward": 365,
+      "type": "explore",
+      "description": "Regionsquest in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-quest-3",
+      "title": "Erkunde die Gegend um Verborgene Ruinen Mondtempel.",
+      "targetPlaceId": "verborgene-ruinen-temple-4",
+      "targetKm": 1088.18,
+      "xpReward": 380,
+      "type": "npc",
+      "description": "Regionsquest in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-quest-4",
+      "title": "Suche den Einsiedler nahe Verborgene Ruinen Jägerlager.",
+      "targetPlaceId": "verborgene-ruinen-camp-6",
+      "targetKm": 1135.45,
+      "xpReward": 395,
+      "type": "boss",
+      "description": "Regionsquest in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-quest-5",
+      "title": "Besiege den Wächter bei Verborgene Ruinen Tiefer Dungeon.",
+      "targetPlaceId": "verborgene-ruinen-dungeon-8",
+      "targetKm": 1182.73,
+      "xpReward": 410,
+      "type": "collect",
+      "description": "Regionsquest in Verborgene Ruinen: Schätze der Alten."
+    },
+    {
+      "id": "verborgene-ruinen-quest-6",
+      "title": "Hole das Artefakt aus Verborgene Ruinen Grenzdorf.",
+      "targetPlaceId": "verborgene-ruinen-village-0",
+      "targetKm": 993.64,
+      "xpReward": 425,
+      "type": "travel",
+      "description": "Regionsquest in Verborgene Ruinen: Schätze der Alten."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "verborgene-ruinen-npc-1",
+      "name": "Mira",
+      "role": "Händlerin",
+      "placeId": "verborgene-ruinen-cave-3",
+      "visibleAtKm": 1064.55
+    },
+    {
+      "id": "verborgene-ruinen-npc-2",
+      "name": "Torven",
+      "role": "Wanderer",
+      "placeId": "verborgene-ruinen-camp-6",
+      "visibleAtKm": 1135.45
+    },
+    {
+      "id": "verborgene-ruinen-npc-3",
+      "name": "Elyra",
+      "role": "Questgeberin",
+      "placeId": "verborgene-ruinen-boss-9",
+      "visibleAtKm": 1206.36
+    },
+    {
+      "id": "verborgene-ruinen-npc-4",
+      "name": "Brann",
+      "role": "Schmied",
+      "placeId": "verborgene-ruinen-ruin-2",
+      "visibleAtKm": 1040.91
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "verborgene-ruinen-collect-1",
+      "name": "Kräuterbund",
+      "type": "herb",
+      "x": 68.0,
+      "y": 14.9,
+      "visibleAtKm": 1150.62
+    },
+    {
+      "id": "verborgene-ruinen-collect-2",
+      "name": "Alte Schriftrolle",
+      "type": "scroll",
+      "x": 17.9,
+      "y": 83.4,
+      "visibleAtKm": 1011.82
+    },
+    {
+      "id": "verborgene-ruinen-collect-3",
+      "name": "Kristallsplitter",
+      "type": "crystal",
+      "x": 29.7,
+      "y": 49.9,
+      "visibleAtKm": 1025.46
+    },
+    {
+      "id": "verborgene-ruinen-collect-4",
+      "name": "Reliktfragment",
+      "type": "relic",
+      "x": 58.7,
+      "y": 12.3,
+      "visibleAtKm": 1070.18
+    },
+    {
+      "id": "verborgene-ruinen-collect-5",
+      "name": "Goldversteck",
+      "type": "gold",
+      "x": 65.2,
+      "y": 18.0,
+      "visibleAtKm": 1044.15
+    }
+  ],
+  "dynamicEvents": [
+    {
+      "id": "verborgene-ruinen-event-1",
+      "kind": "merchant",
+      "title": "Ein Händler taucht auf",
+      "minKm": 1013.33,
+      "description": "Dynamisches Ereignis in Verborgene Ruinen."
+    },
+    {
+      "id": "verborgene-ruinen-event-2",
+      "kind": "wanderer",
+      "title": "Ein Wanderer bittet um Hilfe",
+      "minKm": 1056.67,
+      "description": "Dynamisches Ereignis in Verborgene Ruinen."
+    },
+    {
+      "id": "verborgene-ruinen-event-3",
+      "kind": "monster",
+      "title": "Ein Hinterhalt im Nebel",
+      "minKm": 1100.0,
+      "description": "Dynamisches Ereignis in Verborgene Ruinen."
+    },
+    {
+      "id": "verborgene-ruinen-event-4",
+      "kind": "weather",
+      "title": "Das Wetter schlägt um",
+      "minKm": 1143.33,
+      "description": "Dynamisches Ereignis in Verborgene Ruinen."
+    },
+    {
+      "id": "verborgene-ruinen-event-5",
+      "kind": "treasure",
+      "title": "Eine Schatztruhe funkelt",
+      "minKm": 1186.67,
+      "description": "Dynamisches Ereignis in Verborgene Ruinen."
+    }
+  ],
+  "nextRegion": "schattenmoor"
+}

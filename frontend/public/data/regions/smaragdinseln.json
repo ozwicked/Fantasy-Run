@@ -1,0 +1,530 @@
+{
+  "slug": "smaragdinseln",
+  "name": "Smaragdinseln",
+  "subtitle": "Tropen und Geheimnisse",
+  "order": 14,
+  "biome": "islands",
+  "icon": "🏝️",
+  "recommendedKm": 550,
+  "startKm": 2380,
+  "endKm": 2930,
+  "mapImage": "/maps/regions/smaragdinseln.webp",
+  "description": "Smaragdinseln ist Gebiet 14 der Reise durch Eldria. Tropen und Geheimnisse. Es enthält verzweigte Wege, optionale Routen, geheime Pfade, Sackgassen und mehrere Entdeckungen.",
+  "nodes": [
+    {
+      "id": "smaragdinseln-wp-00",
+      "name": "Smaragdinseln Wegstein 1",
+      "type": "waypoint",
+      "x": 9.5,
+      "y": 70.5,
+      "km": 2380.0,
+      "visibleAtKm": 2380.0
+    },
+    {
+      "id": "smaragdinseln-wp-01",
+      "name": "Smaragdinseln Wegstein 2",
+      "type": "waypoint",
+      "x": 18.1,
+      "y": 65.0,
+      "km": 2441.11,
+      "visibleAtKm": 2441.11
+    },
+    {
+      "id": "smaragdinseln-wp-02",
+      "name": "Smaragdinseln Wegstein 3",
+      "type": "waypoint",
+      "x": 24.2,
+      "y": 55.1,
+      "km": 2502.22,
+      "visibleAtKm": 2502.22
+    },
+    {
+      "id": "smaragdinseln-wp-03",
+      "name": "Smaragdinseln Wegstein 4",
+      "type": "waypoint",
+      "x": 33.3,
+      "y": 37.5,
+      "km": 2563.33,
+      "visibleAtKm": 2563.33
+    },
+    {
+      "id": "smaragdinseln-wp-04",
+      "name": "Smaragdinseln Wegstein 5",
+      "type": "waypoint",
+      "x": 44.3,
+      "y": 31.4,
+      "km": 2624.44,
+      "visibleAtKm": 2624.44
+    },
+    {
+      "id": "smaragdinseln-wp-05",
+      "name": "Smaragdinseln Wegstein 6",
+      "type": "waypoint",
+      "x": 51.3,
+      "y": 45.5,
+      "km": 2685.56,
+      "visibleAtKm": 2685.56
+    },
+    {
+      "id": "smaragdinseln-wp-06",
+      "name": "Smaragdinseln Wegstein 7",
+      "type": "waypoint",
+      "x": 59.6,
+      "y": 63.8,
+      "km": 2746.67,
+      "visibleAtKm": 2746.67
+    },
+    {
+      "id": "smaragdinseln-wp-07",
+      "name": "Smaragdinseln Wegstein 8",
+      "type": "waypoint",
+      "x": 73.1,
+      "y": 71.9,
+      "km": 2807.78,
+      "visibleAtKm": 2807.78
+    },
+    {
+      "id": "smaragdinseln-wp-08",
+      "name": "Smaragdinseln Wegstein 9",
+      "type": "waypoint",
+      "x": 78.2,
+      "y": 71.3,
+      "km": 2868.89,
+      "visibleAtKm": 2868.89
+    },
+    {
+      "id": "smaragdinseln-wp-09",
+      "name": "Smaragdinseln Wegstein 10",
+      "type": "waypoint",
+      "x": 88.6,
+      "y": 49.8,
+      "km": 2930.0,
+      "visibleAtKm": 2930.0
+    }
+  ],
+  "places": [
+    {
+      "id": "smaragdinseln-village-0",
+      "name": "Smaragdinseln Grenzdorf",
+      "type": "village",
+      "x": 20.0,
+      "y": 82.4,
+      "km": 2430.0,
+      "visibleAtKm": 2430.0,
+      "description": "Grenzdorf in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-bridge-1",
+      "name": "Smaragdinseln Alte Brücke",
+      "type": "bridge",
+      "x": 21.8,
+      "y": 70.3,
+      "km": 2480.0,
+      "visibleAtKm": 2480.0,
+      "description": "Alte Brücke in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-ruin-2",
+      "name": "Smaragdinseln Verfallene Ruine",
+      "type": "ruin",
+      "x": 32.5,
+      "y": 70.1,
+      "km": 2530.0,
+      "visibleAtKm": 2530.0,
+      "description": "Verfallene Ruine in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-cave-3",
+      "name": "Smaragdinseln Versteckte Höhle",
+      "type": "cave",
+      "x": 41.5,
+      "y": 44.0,
+      "km": 2580.0,
+      "visibleAtKm": 2580.0,
+      "description": "Versteckte Höhle in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-temple-4",
+      "name": "Smaragdinseln Mondtempel",
+      "type": "temple",
+      "x": 34.4,
+      "y": 26.7,
+      "km": 2630.0,
+      "visibleAtKm": 2630.0,
+      "description": "Mondtempel in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-lookout-5",
+      "name": "Smaragdinseln Aussichtspunkt",
+      "type": "lookout",
+      "x": 42.2,
+      "y": 41.2,
+      "km": 2680.0,
+      "visibleAtKm": 2680.0,
+      "description": "Aussichtspunkt in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-camp-6",
+      "name": "Smaragdinseln Jägerlager",
+      "type": "camp",
+      "x": 62.1,
+      "y": 55.9,
+      "km": 2730.0,
+      "visibleAtKm": 2730.0,
+      "description": "Jägerlager in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-shrine-7",
+      "name": "Smaragdinseln Wegschrein",
+      "type": "shrine",
+      "x": 79.8,
+      "y": 76.1,
+      "km": 2780.0,
+      "visibleAtKm": 2780.0,
+      "description": "Wegschrein in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-dungeon-8",
+      "name": "Smaragdinseln Tiefer Dungeon",
+      "type": "dungeon",
+      "x": 89.2,
+      "y": 64.1,
+      "km": 2830.0,
+      "visibleAtKm": 2830.0,
+      "description": "Tiefer Dungeon in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-boss-9",
+      "name": "Smaragdinseln Gebietswächter",
+      "type": "boss",
+      "x": 95,
+      "y": 39.1,
+      "km": 2880.0,
+      "visibleAtKm": 2880.0,
+      "description": "Gebietswächter in Smaragdinseln: Tropen und Geheimnisse."
+    }
+  ],
+  "connections": [
+    {
+      "from": "smaragdinseln-wp-00",
+      "to": "smaragdinseln-wp-01",
+      "type": "forest-path",
+      "distanceKm": 61.11
+    },
+    {
+      "from": "smaragdinseln-wp-01",
+      "to": "smaragdinseln-wp-02",
+      "type": "main-road",
+      "distanceKm": 61.11
+    },
+    {
+      "from": "smaragdinseln-wp-02",
+      "to": "smaragdinseln-wp-03",
+      "type": "main-road",
+      "distanceKm": 61.11
+    },
+    {
+      "from": "smaragdinseln-wp-03",
+      "to": "smaragdinseln-wp-04",
+      "type": "forest-path",
+      "distanceKm": 61.11
+    },
+    {
+      "from": "smaragdinseln-wp-04",
+      "to": "smaragdinseln-wp-05",
+      "type": "main-road",
+      "distanceKm": 61.11
+    },
+    {
+      "from": "smaragdinseln-wp-05",
+      "to": "smaragdinseln-wp-06",
+      "type": "main-road",
+      "distanceKm": 61.11
+    },
+    {
+      "from": "smaragdinseln-wp-06",
+      "to": "smaragdinseln-wp-07",
+      "type": "forest-path",
+      "distanceKm": 61.11
+    },
+    {
+      "from": "smaragdinseln-wp-07",
+      "to": "smaragdinseln-wp-08",
+      "type": "main-road",
+      "distanceKm": 61.11
+    },
+    {
+      "from": "smaragdinseln-wp-08",
+      "to": "smaragdinseln-wp-09",
+      "type": "main-road",
+      "distanceKm": 61.11
+    },
+    {
+      "from": "smaragdinseln-wp-00",
+      "to": "smaragdinseln-village-0",
+      "type": "side-road",
+      "distanceKm": 3.01,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "smaragdinseln-wp-01",
+      "to": "smaragdinseln-bridge-1",
+      "type": "hidden-path",
+      "distanceKm": 1.03,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "smaragdinseln-bridge-1",
+      "to": "smaragdinseln-wp-03",
+      "type": "shortcut",
+      "distanceKm": 2.67,
+      "optional": true
+    },
+    {
+      "from": "smaragdinseln-wp-02",
+      "to": "smaragdinseln-ruin-2",
+      "type": "mountain-trail",
+      "distanceKm": 2.97,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "smaragdinseln-wp-03",
+      "to": "smaragdinseln-cave-3",
+      "type": "river-crossing",
+      "distanceKm": 0.77,
+      "optional": false,
+      "secret": true
+    },
+    {
+      "from": "smaragdinseln-wp-04",
+      "to": "smaragdinseln-temple-4",
+      "type": "side-road",
+      "distanceKm": 3.32,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "smaragdinseln-temple-4",
+      "to": "smaragdinseln-wp-06",
+      "type": "shortcut",
+      "distanceKm": 2.01,
+      "optional": true
+    },
+    {
+      "from": "smaragdinseln-wp-05",
+      "to": "smaragdinseln-lookout-5",
+      "type": "hidden-path",
+      "distanceKm": 0.97,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "smaragdinseln-wp-06",
+      "to": "smaragdinseln-camp-6",
+      "type": "mountain-trail",
+      "distanceKm": 0.6,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "smaragdinseln-wp-07",
+      "to": "smaragdinseln-shrine-7",
+      "type": "river-crossing",
+      "distanceKm": 3.08,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "smaragdinseln-shrine-7",
+      "to": "smaragdinseln-wp-09",
+      "type": "shortcut",
+      "distanceKm": 2.18,
+      "optional": true
+    },
+    {
+      "from": "smaragdinseln-wp-08",
+      "to": "smaragdinseln-dungeon-8",
+      "type": "side-road",
+      "distanceKm": 1.13,
+      "optional": true,
+      "secret": true
+    },
+    {
+      "from": "smaragdinseln-wp-08",
+      "to": "smaragdinseln-boss-9",
+      "type": "hidden-path",
+      "distanceKm": 3.31,
+      "optional": false,
+      "secret": false
+    }
+  ],
+  "quests": [
+    {
+      "id": "smaragdinseln-quest-1",
+      "title": "Laufe zu Smaragdinseln Grenzdorf.",
+      "targetPlaceId": "smaragdinseln-village-0",
+      "targetKm": 2430.0,
+      "xpReward": 450,
+      "type": "travel",
+      "description": "Regionsquest in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-quest-2",
+      "title": "Erreiche Smaragdinseln Verfallene Ruine.",
+      "targetPlaceId": "smaragdinseln-ruin-2",
+      "targetKm": 2530.0,
+      "xpReward": 465,
+      "type": "explore",
+      "description": "Regionsquest in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-quest-3",
+      "title": "Erkunde die Gegend um Smaragdinseln Mondtempel.",
+      "targetPlaceId": "smaragdinseln-temple-4",
+      "targetKm": 2630.0,
+      "xpReward": 480,
+      "type": "npc",
+      "description": "Regionsquest in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-quest-4",
+      "title": "Suche den Einsiedler nahe Smaragdinseln Jägerlager.",
+      "targetPlaceId": "smaragdinseln-camp-6",
+      "targetKm": 2730.0,
+      "xpReward": 495,
+      "type": "boss",
+      "description": "Regionsquest in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-quest-5",
+      "title": "Besiege den Wächter bei Smaragdinseln Tiefer Dungeon.",
+      "targetPlaceId": "smaragdinseln-dungeon-8",
+      "targetKm": 2830.0,
+      "xpReward": 510,
+      "type": "collect",
+      "description": "Regionsquest in Smaragdinseln: Tropen und Geheimnisse."
+    },
+    {
+      "id": "smaragdinseln-quest-6",
+      "title": "Hole das Artefakt aus Smaragdinseln Grenzdorf.",
+      "targetPlaceId": "smaragdinseln-village-0",
+      "targetKm": 2430.0,
+      "xpReward": 525,
+      "type": "travel",
+      "description": "Regionsquest in Smaragdinseln: Tropen und Geheimnisse."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "smaragdinseln-npc-1",
+      "name": "Mira",
+      "role": "Händlerin",
+      "placeId": "smaragdinseln-cave-3",
+      "visibleAtKm": 2580.0
+    },
+    {
+      "id": "smaragdinseln-npc-2",
+      "name": "Torven",
+      "role": "Wanderer",
+      "placeId": "smaragdinseln-camp-6",
+      "visibleAtKm": 2730.0
+    },
+    {
+      "id": "smaragdinseln-npc-3",
+      "name": "Elyra",
+      "role": "Questgeberin",
+      "placeId": "smaragdinseln-boss-9",
+      "visibleAtKm": 2880.0
+    },
+    {
+      "id": "smaragdinseln-npc-4",
+      "name": "Brann",
+      "role": "Schmied",
+      "placeId": "smaragdinseln-ruin-2",
+      "visibleAtKm": 2530.0
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "smaragdinseln-collect-1",
+      "name": "Kräuterbund",
+      "type": "herb",
+      "x": 50.6,
+      "y": 29.6,
+      "visibleAtKm": 2720.13
+    },
+    {
+      "id": "smaragdinseln-collect-2",
+      "name": "Alte Schriftrolle",
+      "type": "scroll",
+      "x": 41.5,
+      "y": 79.1,
+      "visibleAtKm": 2580.88
+    },
+    {
+      "id": "smaragdinseln-collect-3",
+      "name": "Kristallsplitter",
+      "type": "crystal",
+      "x": 86.1,
+      "y": 32.7,
+      "visibleAtKm": 2882.45
+    },
+    {
+      "id": "smaragdinseln-collect-4",
+      "name": "Reliktfragment",
+      "type": "relic",
+      "x": 41.3,
+      "y": 34.9,
+      "visibleAtKm": 2529.86
+    },
+    {
+      "id": "smaragdinseln-collect-5",
+      "name": "Goldversteck",
+      "type": "gold",
+      "x": 21.2,
+      "y": 79.9,
+      "visibleAtKm": 2527.57
+    }
+  ],
+  "dynamicEvents": [
+    {
+      "id": "smaragdinseln-event-1",
+      "kind": "merchant",
+      "title": "Ein Händler taucht auf",
+      "minKm": 2471.67,
+      "description": "Dynamisches Ereignis in Smaragdinseln."
+    },
+    {
+      "id": "smaragdinseln-event-2",
+      "kind": "wanderer",
+      "title": "Ein Wanderer bittet um Hilfe",
+      "minKm": 2563.33,
+      "description": "Dynamisches Ereignis in Smaragdinseln."
+    },
+    {
+      "id": "smaragdinseln-event-3",
+      "kind": "monster",
+      "title": "Ein Hinterhalt im Nebel",
+      "minKm": 2655.0,
+      "description": "Dynamisches Ereignis in Smaragdinseln."
+    },
+    {
+      "id": "smaragdinseln-event-4",
+      "kind": "weather",
+      "title": "Das Wetter schlägt um",
+      "minKm": 2746.67,
+      "description": "Dynamisches Ereignis in Smaragdinseln."
+    },
+    {
+      "id": "smaragdinseln-event-5",
+      "kind": "treasure",
+      "title": "Eine Schatztruhe funkelt",
+      "minKm": 2838.33,
+      "description": "Dynamisches Ereignis in Smaragdinseln."
+    }
+  ],
+  "nextRegion": "feuerzahn"
+}

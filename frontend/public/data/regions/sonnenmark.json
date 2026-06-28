@@ -1,0 +1,530 @@
+{
+  "slug": "sonnenmark",
+  "name": "Sonnenmark",
+  "subtitle": "Fruchtbare Felder",
+  "order": 2,
+  "biome": "plains",
+  "icon": "🌾",
+  "recommendedKm": 40,
+  "startKm": 20,
+  "endKm": 60,
+  "mapImage": "/maps/regions/sonnenmark.webp",
+  "description": "Sonnenmark ist Gebiet 2 der Reise durch Eldria. Fruchtbare Felder. Es enthält verzweigte Wege, optionale Routen, geheime Pfade, Sackgassen und mehrere Entdeckungen.",
+  "nodes": [
+    {
+      "id": "sonnenmark-wp-00",
+      "name": "Sonnenmark Wegstein 1",
+      "type": "waypoint",
+      "x": 8.1,
+      "y": 72.9,
+      "km": 20.0,
+      "visibleAtKm": 20.0
+    },
+    {
+      "id": "sonnenmark-wp-01",
+      "name": "Sonnenmark Wegstein 2",
+      "type": "waypoint",
+      "x": 18.7,
+      "y": 62.0,
+      "km": 24.44,
+      "visibleAtKm": 24.44
+    },
+    {
+      "id": "sonnenmark-wp-02",
+      "name": "Sonnenmark Wegstein 3",
+      "type": "waypoint",
+      "x": 27.9,
+      "y": 40.7,
+      "km": 28.89,
+      "visibleAtKm": 28.89
+    },
+    {
+      "id": "sonnenmark-wp-03",
+      "name": "Sonnenmark Wegstein 4",
+      "type": "waypoint",
+      "x": 37.2,
+      "y": 33.4,
+      "km": 33.33,
+      "visibleAtKm": 33.33
+    },
+    {
+      "id": "sonnenmark-wp-04",
+      "name": "Sonnenmark Wegstein 5",
+      "type": "waypoint",
+      "x": 43.0,
+      "y": 38.1,
+      "km": 37.78,
+      "visibleAtKm": 37.78
+    },
+    {
+      "id": "sonnenmark-wp-05",
+      "name": "Sonnenmark Wegstein 6",
+      "type": "waypoint",
+      "x": 53.1,
+      "y": 55.5,
+      "km": 42.22,
+      "visibleAtKm": 42.22
+    },
+    {
+      "id": "sonnenmark-wp-06",
+      "name": "Sonnenmark Wegstein 7",
+      "type": "waypoint",
+      "x": 60.9,
+      "y": 72.9,
+      "km": 46.67,
+      "visibleAtKm": 46.67
+    },
+    {
+      "id": "sonnenmark-wp-07",
+      "name": "Sonnenmark Wegstein 8",
+      "type": "waypoint",
+      "x": 72.4,
+      "y": 74.1,
+      "km": 51.11,
+      "visibleAtKm": 51.11
+    },
+    {
+      "id": "sonnenmark-wp-08",
+      "name": "Sonnenmark Wegstein 9",
+      "type": "waypoint",
+      "x": 77.9,
+      "y": 54.9,
+      "km": 55.56,
+      "visibleAtKm": 55.56
+    },
+    {
+      "id": "sonnenmark-wp-09",
+      "name": "Sonnenmark Wegstein 10",
+      "type": "waypoint",
+      "x": 87.8,
+      "y": 41.9,
+      "km": 60.0,
+      "visibleAtKm": 60.0
+    }
+  ],
+  "places": [
+    {
+      "id": "sonnenmark-village-0",
+      "name": "Sonnenmark Grenzdorf",
+      "type": "village",
+      "x": 16.2,
+      "y": 82.5,
+      "km": 23.64,
+      "visibleAtKm": 23.64,
+      "description": "Grenzdorf in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-bridge-1",
+      "name": "Sonnenmark Alte Brücke",
+      "type": "bridge",
+      "x": 29.1,
+      "y": 64.8,
+      "km": 27.27,
+      "visibleAtKm": 27.27,
+      "description": "Alte Brücke in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-ruin-2",
+      "name": "Sonnenmark Verfallene Ruine",
+      "type": "ruin",
+      "x": 31.2,
+      "y": 34.0,
+      "km": 30.91,
+      "visibleAtKm": 30.91,
+      "description": "Verfallene Ruine in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-cave-3",
+      "name": "Sonnenmark Versteckte Höhle",
+      "type": "cave",
+      "x": 32.7,
+      "y": 24.0,
+      "km": 34.55,
+      "visibleAtKm": 34.55,
+      "description": "Versteckte Höhle in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-temple-4",
+      "name": "Sonnenmark Mondtempel",
+      "type": "temple",
+      "x": 43.8,
+      "y": 41.5,
+      "km": 38.18,
+      "visibleAtKm": 38.18,
+      "description": "Mondtempel in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-lookout-5",
+      "name": "Sonnenmark Aussichtspunkt",
+      "type": "lookout",
+      "x": 54.9,
+      "y": 52.0,
+      "km": 41.82,
+      "visibleAtKm": 41.82,
+      "description": "Aussichtspunkt in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-camp-6",
+      "name": "Sonnenmark Jägerlager",
+      "type": "camp",
+      "x": 59.1,
+      "y": 64.9,
+      "km": 45.45,
+      "visibleAtKm": 45.45,
+      "description": "Jägerlager in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-shrine-7",
+      "name": "Sonnenmark Wegschrein",
+      "type": "shrine",
+      "x": 80.0,
+      "y": 76.7,
+      "km": 49.09,
+      "visibleAtKm": 49.09,
+      "description": "Wegschrein in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-dungeon-8",
+      "name": "Sonnenmark Tiefer Dungeon",
+      "type": "dungeon",
+      "x": 83.9,
+      "y": 64.9,
+      "km": 52.73,
+      "visibleAtKm": 52.73,
+      "description": "Tiefer Dungeon in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-boss-9",
+      "name": "Sonnenmark Gebietswächter",
+      "type": "boss",
+      "x": 82.5,
+      "y": 29.6,
+      "km": 56.36,
+      "visibleAtKm": 56.36,
+      "description": "Gebietswächter in Sonnenmark: Fruchtbare Felder."
+    }
+  ],
+  "connections": [
+    {
+      "from": "sonnenmark-wp-00",
+      "to": "sonnenmark-wp-01",
+      "type": "forest-path",
+      "distanceKm": 4.44
+    },
+    {
+      "from": "sonnenmark-wp-01",
+      "to": "sonnenmark-wp-02",
+      "type": "main-road",
+      "distanceKm": 4.44
+    },
+    {
+      "from": "sonnenmark-wp-02",
+      "to": "sonnenmark-wp-03",
+      "type": "main-road",
+      "distanceKm": 4.44
+    },
+    {
+      "from": "sonnenmark-wp-03",
+      "to": "sonnenmark-wp-04",
+      "type": "forest-path",
+      "distanceKm": 4.44
+    },
+    {
+      "from": "sonnenmark-wp-04",
+      "to": "sonnenmark-wp-05",
+      "type": "main-road",
+      "distanceKm": 4.44
+    },
+    {
+      "from": "sonnenmark-wp-05",
+      "to": "sonnenmark-wp-06",
+      "type": "main-road",
+      "distanceKm": 4.44
+    },
+    {
+      "from": "sonnenmark-wp-06",
+      "to": "sonnenmark-wp-07",
+      "type": "forest-path",
+      "distanceKm": 4.44
+    },
+    {
+      "from": "sonnenmark-wp-07",
+      "to": "sonnenmark-wp-08",
+      "type": "main-road",
+      "distanceKm": 4.44
+    },
+    {
+      "from": "sonnenmark-wp-08",
+      "to": "sonnenmark-wp-09",
+      "type": "main-road",
+      "distanceKm": 4.44
+    },
+    {
+      "from": "sonnenmark-wp-00",
+      "to": "sonnenmark-village-0",
+      "type": "side-road",
+      "distanceKm": 1.51,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "sonnenmark-wp-01",
+      "to": "sonnenmark-bridge-1",
+      "type": "hidden-path",
+      "distanceKm": 3.5,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "sonnenmark-bridge-1",
+      "to": "sonnenmark-wp-03",
+      "type": "shortcut",
+      "distanceKm": 3.77,
+      "optional": true
+    },
+    {
+      "from": "sonnenmark-wp-02",
+      "to": "sonnenmark-ruin-2",
+      "type": "mountain-trail",
+      "distanceKm": 1.9,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "sonnenmark-wp-03",
+      "to": "sonnenmark-cave-3",
+      "type": "river-crossing",
+      "distanceKm": 3.09,
+      "optional": false,
+      "secret": true
+    },
+    {
+      "from": "sonnenmark-wp-04",
+      "to": "sonnenmark-temple-4",
+      "type": "side-road",
+      "distanceKm": 1.69,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "sonnenmark-temple-4",
+      "to": "sonnenmark-wp-06",
+      "type": "shortcut",
+      "distanceKm": 4.03,
+      "optional": true
+    },
+    {
+      "from": "sonnenmark-wp-05",
+      "to": "sonnenmark-lookout-5",
+      "type": "hidden-path",
+      "distanceKm": 0.89,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "sonnenmark-wp-06",
+      "to": "sonnenmark-camp-6",
+      "type": "mountain-trail",
+      "distanceKm": 2.97,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "sonnenmark-wp-07",
+      "to": "sonnenmark-shrine-7",
+      "type": "river-crossing",
+      "distanceKm": 3.74,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "sonnenmark-shrine-7",
+      "to": "sonnenmark-wp-09",
+      "type": "shortcut",
+      "distanceKm": 2.47,
+      "optional": true
+    },
+    {
+      "from": "sonnenmark-wp-08",
+      "to": "sonnenmark-dungeon-8",
+      "type": "side-road",
+      "distanceKm": 2.08,
+      "optional": true,
+      "secret": true
+    },
+    {
+      "from": "sonnenmark-wp-08",
+      "to": "sonnenmark-boss-9",
+      "type": "hidden-path",
+      "distanceKm": 1.02,
+      "optional": false,
+      "secret": false
+    }
+  ],
+  "quests": [
+    {
+      "id": "sonnenmark-quest-1",
+      "title": "Laufe zu Sonnenmark Grenzdorf.",
+      "targetPlaceId": "sonnenmark-village-0",
+      "targetKm": 23.64,
+      "xpReward": 150,
+      "type": "travel",
+      "description": "Regionsquest in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-quest-2",
+      "title": "Erreiche Sonnenmark Verfallene Ruine.",
+      "targetPlaceId": "sonnenmark-ruin-2",
+      "targetKm": 30.91,
+      "xpReward": 165,
+      "type": "explore",
+      "description": "Regionsquest in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-quest-3",
+      "title": "Erkunde die Gegend um Sonnenmark Mondtempel.",
+      "targetPlaceId": "sonnenmark-temple-4",
+      "targetKm": 38.18,
+      "xpReward": 180,
+      "type": "npc",
+      "description": "Regionsquest in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-quest-4",
+      "title": "Suche den Einsiedler nahe Sonnenmark Jägerlager.",
+      "targetPlaceId": "sonnenmark-camp-6",
+      "targetKm": 45.45,
+      "xpReward": 195,
+      "type": "boss",
+      "description": "Regionsquest in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-quest-5",
+      "title": "Besiege den Wächter bei Sonnenmark Tiefer Dungeon.",
+      "targetPlaceId": "sonnenmark-dungeon-8",
+      "targetKm": 52.73,
+      "xpReward": 210,
+      "type": "collect",
+      "description": "Regionsquest in Sonnenmark: Fruchtbare Felder."
+    },
+    {
+      "id": "sonnenmark-quest-6",
+      "title": "Hole das Artefakt aus Sonnenmark Grenzdorf.",
+      "targetPlaceId": "sonnenmark-village-0",
+      "targetKm": 23.64,
+      "xpReward": 225,
+      "type": "travel",
+      "description": "Regionsquest in Sonnenmark: Fruchtbare Felder."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "sonnenmark-npc-1",
+      "name": "Mira",
+      "role": "Händlerin",
+      "placeId": "sonnenmark-cave-3",
+      "visibleAtKm": 34.55
+    },
+    {
+      "id": "sonnenmark-npc-2",
+      "name": "Torven",
+      "role": "Wanderer",
+      "placeId": "sonnenmark-camp-6",
+      "visibleAtKm": 45.45
+    },
+    {
+      "id": "sonnenmark-npc-3",
+      "name": "Elyra",
+      "role": "Questgeberin",
+      "placeId": "sonnenmark-boss-9",
+      "visibleAtKm": 56.36
+    },
+    {
+      "id": "sonnenmark-npc-4",
+      "name": "Brann",
+      "role": "Schmied",
+      "placeId": "sonnenmark-ruin-2",
+      "visibleAtKm": 30.91
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "sonnenmark-collect-1",
+      "name": "Kräuterbund",
+      "type": "herb",
+      "x": 31.1,
+      "y": 27.8,
+      "visibleAtKm": 34.07
+    },
+    {
+      "id": "sonnenmark-collect-2",
+      "name": "Alte Schriftrolle",
+      "type": "scroll",
+      "x": 13.8,
+      "y": 32.8,
+      "visibleAtKm": 27.55
+    },
+    {
+      "id": "sonnenmark-collect-3",
+      "name": "Kristallsplitter",
+      "type": "crystal",
+      "x": 52.1,
+      "y": 40.9,
+      "visibleAtKm": 31.73
+    },
+    {
+      "id": "sonnenmark-collect-4",
+      "name": "Reliktfragment",
+      "type": "relic",
+      "x": 87.2,
+      "y": 33.5,
+      "visibleAtKm": 42.07
+    },
+    {
+      "id": "sonnenmark-collect-5",
+      "name": "Goldversteck",
+      "type": "gold",
+      "x": 83.2,
+      "y": 67.6,
+      "visibleAtKm": 56.83
+    }
+  ],
+  "dynamicEvents": [
+    {
+      "id": "sonnenmark-event-1",
+      "kind": "merchant",
+      "title": "Ein Händler taucht auf",
+      "minKm": 26.67,
+      "description": "Dynamisches Ereignis in Sonnenmark."
+    },
+    {
+      "id": "sonnenmark-event-2",
+      "kind": "wanderer",
+      "title": "Ein Wanderer bittet um Hilfe",
+      "minKm": 33.33,
+      "description": "Dynamisches Ereignis in Sonnenmark."
+    },
+    {
+      "id": "sonnenmark-event-3",
+      "kind": "monster",
+      "title": "Ein Hinterhalt im Nebel",
+      "minKm": 40.0,
+      "description": "Dynamisches Ereignis in Sonnenmark."
+    },
+    {
+      "id": "sonnenmark-event-4",
+      "kind": "weather",
+      "title": "Das Wetter schlägt um",
+      "minKm": 46.67,
+      "description": "Dynamisches Ereignis in Sonnenmark."
+    },
+    {
+      "id": "sonnenmark-event-5",
+      "kind": "treasure",
+      "title": "Eine Schatztruhe funkelt",
+      "minKm": 53.33,
+      "description": "Dynamisches Ereignis in Sonnenmark."
+    }
+  ],
+  "nextRegion": "steinhallen"
+}

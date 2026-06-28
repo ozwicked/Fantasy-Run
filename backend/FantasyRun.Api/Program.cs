@@ -130,38 +130,62 @@ CREATE TABLE IF NOT EXISTS achievements(id serial primary key, code text unique 
     private async Task SeedAsync(NpgsqlConnection c)
     {
         await Exec(c, "INSERT INTO hero(id,name,avatar,class,level,xp,endurance,title,world_meters,streak_days) VALUES(1,'Arin','🧭','Waldläufer',1,0,10,'Pfadfinder',0,0) ON CONFLICT (id) DO NOTHING");
+        if (await Count(c, "regions") != 15)
+        {
+            await Exec(c, "TRUNCATE regions, places, quests RESTART IDENTITY");
+        }
         if (await Count(c, "regions") == 0)
         {
             var regions = new[] {
-                ("Grünwacht", "Wald", 0, 25, "Ein alter Wald mit Mooswegen, Kräutern und verborgenen Schreinen.", "🌲", "ruhig", "forest"),
-                ("Silberkamm", "Gebirge", 25, 70, "Schneidende Pässe, Minen, Steinbrücken und Adlerhorste.", "⛰️", "episch", "mountain"),
-                ("Sonnenmark", "Wüste", 70, 120, "Goldene Dünen, Oasen und Karawanenstraßen.", "🏜️", "weit", "desert"),
-                ("Nebelbruch", "Sumpf", 120, 170, "Flüsternde Wasser, alte Holzstege und versunkene Tempel.", "🌫️", "mystisch", "swamp"),
-                ("Frostkamm", "Eis", 170, 240, "Gletscher, Eishöhlen und leuchtende Nordlichter.", "❄️", "einsam", "ice"),
-                ("Aschenkrone", "Vulkan", 240, 310, "Lavaschluchten, Ruinen und schwarze Türme.", "🌋", "gefährlich", "volcano"),
-                ("Saphirküste", "Küste", 310, 420, "Inseln, Häfen, Brücken und versunkene Städte.", "🌊", "abenteuerlich", "coast")
+                ("Sylvaris", "Wald", 0, 20, "Wälder der Uralten mit verzweigten Waldwegen, Brücken, Schreinen und ersten Geheimnissen.", "🌲", "mystisch", "forest"),
+                ("Sonnenmark", "Ebenen", 20, 60, "Fruchtbare Felder, Dörfer, alte Straßen und Händlerpfade.", "🌾", "warm", "plains"),
+                ("Steinhallen", "Gebirge", 60, 120, "Zwerge, Schmieden, Minen, Bergpfade und steinerne Kreuzungen.", "⛰️", "episch", "mountain"),
+                ("Die Schneeklaue", "Schnee", 120, 200, "Frostwinde, Gletscherpfade, Schreine und gefährliche Pässe.", "❄️", "einsam", "snow"),
+                ("Silberhügel", "Hügel", 200, 300, "Heilige Quellen, sanfte Höhen, Aussichtspunkte und versteckte Höhlen.", "💧", "friedlich", "hills"),
+                ("Grunward", "Waldreich", 300, 420, "Heimat der Menschen mit Burgen, Straßen, Dörfern und Nebenrouten.", "🏰", "heldenhaft", "woods"),
+                ("Wolfsholz", "Dunkelwald", 420, 570, "Geflüster im Dickicht, geheime Pfade, Hinterhalte und Jagdlager.", "🐺", "gefährlich", "darkforest"),
+                ("Silberküste", "Küste", 570, 750, "Handel, Häfen, Brücken, Seewege und Klippenpfade.", "⚓", "abenteuerlich", "coast"),
+                ("Goldwüste", "Wüste", 750, 970, "Sand, Wind, Oasen, Ruinen und Karawanenstraßen.", "🏜️", "weit", "desert"),
+                ("Verborgene Ruinen", "Ruinen", 970, 1230, "Schätze der Alten, Tempel, Dungeons und vergessene Städte.", "🏛️", "antik", "ruins"),
+                ("Schattenmoor", "Sumpf", 1230, 1550, "Sümpfe, Nebel, Holzstege, zerstörte Brücken und Geheimnisse.", "🌫️", "unheimlich", "swamp"),
+                ("Drachenpass", "Pass", 1550, 1930, "Gefährliche Wege, Klippen, Drachenzeichen und Bossrouten.", "🐉", "dramatisch", "pass"),
+                ("Luminda", "Stadt", 1930, 2380, "Stadt der Gelehrten mit Vierteln, Bibliotheken, Türmen und Quests.", "✨", "weise", "city"),
+                ("Smaragdinseln", "Inseln", 2380, 2930, "Tropen, Seewege, versteckte Buchten, Tempel und Piratenpfade.", "🏝️", "tropisch", "islands"),
+                ("Feuerzahn", "Vulkan", 2930, 3930, "Endgame-Gebiet mit Vulkanen, Asche, Lavaschluchten, Bossen und Dungeons.", "🌋", "endgame", "volcano")
             };
             foreach (var r in regions) await Exec(c, "INSERT INTO regions(name,biome,start_km,end_km,description,icon,mood,music_theme) VALUES($1,$2,$3,$4,$5,$6,$7,$8)", r.Item1,r.Item2,r.Item3,r.Item4,r.Item5,r.Item6,r.Item7,r.Item8);
         }
         if (await Count(c, "places") == 0)
         {
             var places = new[] {
-                ("Dorf Moosheim","Dorf",5,"Grünwacht","Erstes Dorf am Waldweg mit Brunnen und Händler."), ("Ruine der Eulen","Ruine",12,"Grünwacht","Ein überwucherter Turm voller alter Schriftrollen."), ("Nebelwald-Schrein","Tempel",22,"Grünwacht","Hier beginnt der tiefe Wald."),
-                ("Steinpass","Pass",31,"Silberkamm","Ein windiger Gebirgspass."), ("Mine Tiefenglanz","Mine",46,"Silberkamm","Kristalle und Goldadern warten."), ("Burg Graufels","Burg",62,"Silberkamm","Eine alte Festung über dem Tal."),
-                ("Oase Liora","Oase",88,"Sonnenmark","Karawanen ruhen unter Palmen."), ("Tempel der Sonne","Tempel",111,"Sonnenmark","Goldene Säulen im Sand."),
-                ("Sumpfdorf Nyr","Dorf",134,"Nebelbruch","Laternen spiegeln sich im dunklen Wasser."), ("Versunkene Treppe","Ruine",158,"Nebelbruch","Steine führen unter die Wasserlinie."),
-                ("Eishöhle Veyr","Höhle",196,"Frostkamm","Blaues Licht in tiefem Eis."), ("Feuerturm","Turm",268,"Aschenkrone","Ein schwarzer Turm am Lavafeld."), ("Hafen Auralis","Stadt",333,"Saphirküste","Schiffe, Möwen und Geschichten über Inseln.")
+                ("Sylvaris Grenzdorf","Dorf",5,"Sylvaris","Erstes Dorf am Waldweg mit Brunnen und Händler."), ("Sylvaris Alte Brücke","Brücke",12,"Sylvaris","Eine bemooste Brücke über einen Waldfluss."), ("Sylvaris Mondtempel","Tempel",18,"Sylvaris","Ein erster Schrein am Rand des alten Waldes."),
+                ("Sonnenmark Kornmarkt","Dorf",32,"Sonnenmark","Felder, Windmühlen und ein geschäftiger Marktplatz."), ("Sonnenmark Alter Turm","Turm",51,"Sonnenmark","Ein Beobachtungsturm über goldenen Feldern."),
+                ("Steinhallen Verlassene Mine","Mine",82,"Steinhallen","Kristalle und alte Zwergenzeichen in der Tiefe."), ("Steinhallen Schmiedetor","Stadt",111,"Steinhallen","Der Eingang in die Hallen der Schmiede."),
+                ("Schneeklaue Eisschrein","Schrein",151,"Die Schneeklaue","Ein Frostschrein auf einer windigen Höhe."), ("Schneeklaue Gletscherhöhle","Höhle",188,"Die Schneeklaue","Blaues Licht im Eis."),
+                ("Silberhügel Quellenhain","Aussichtspunkt",244,"Silberhügel","Heilige Quellen zwischen hellen Hügeln."), ("Grunward Königsstraße","Brücke",348,"Grunward","Eine breite Straße durch Menschenlande."),
+                ("Wolfsholz Jägerlager","Lager",480,"Wolfsholz","Ein verstecktes Lager unter dunklen Wipfeln."), ("Silberküste Hafen Auralis","Hafen",640,"Silberküste","Schiffe, Möwen und Karten der Seewege."),
+                ("Goldwüste Oase Liora","Oase",840,"Goldwüste","Karawanen ruhen unter Palmen."), ("Verborgene Ruinen Alte Stadt","Ruine",1080,"Verborgene Ruinen","Eine überwucherte Stadt der Alten."),
+                ("Schattenmoor Versunkene Treppe","Ruine",1370,"Schattenmoor","Steinstufen führen unter die Wasserlinie."), ("Drachenpass Klippenpfad","Pass",1700,"Drachenpass","Ein schmaler Pfad über dem Abgrund."),
+                ("Luminda Große Bibliothek","Stadt",2070,"Luminda","Die Stadt der Gelehrten öffnet ihre Archive."), ("Smaragdinseln Perlbucht","Hafen",2580,"Smaragdinseln","Eine tropische Bucht mit geheimen Pfaden."),
+                ("Feuerzahn Aschentor","Dungeon",3100,"Feuerzahn","Der Beginn des Endgames."), ("Feuerzahn Vulkanherz","Boss",3930,"Feuerzahn","Das finale Ziel der bekannten Reise.")
             };
             foreach (var p in places) await Exec(c, "INSERT INTO places(name,type,km,region,description) VALUES($1,$2,$3,$4,$5)", p.Item1,p.Item2,p.Item3,p.Item4,p.Item5);
         }
         if (await Count(c, "quests") == 0)
         {
             var quests = new[] {
-                ("Laufe 5 km bis Moosheim","Erreiche das erste Dorf und schalte Händlergeschichten frei.",5,"travel",150), ("Erkunde den Nebelwald","Reise 22 km bis zum Schrein im Wald.",22,"explore",300), ("Erreiche den Gebirgspass","Durchquere den ersten Anstieg in den Silberkamm.",31,"travel",350), ("Entdecke fünf Ruinen und Orte","Besuche mehrere Orte durch echte Kilometer.",62,"discover",500), ("Durchquere die Sonnenmark","Schaffe die lange Wüstenstraße bis zur Oase.",88,"travel",650), ("Reise in den Norden","Erreiche den Frostkamm und überstehe die Kälte.",170,"travel",900), ("Besteige die Aschenkrone","Arbeite dich bis zum Vulkan vor.",240,"epic",1200)
+                ("Laufe zur Sylvaris-Brücke","Erreiche die alte Brücke und lerne das Wegsystem kennen.",12,"travel",150),
+                ("Erkunde den Mondtempel","Schließe Sylvaris ab und öffne die Sonnenmark.",20,"explore",250),
+                ("Erreiche den alten Turm","Folge den Feldern der Sonnenmark bis zum Turm.",51,"travel",350),
+                ("Laufe zur verlassenen Mine","Betritt die Steinhallen und finde die Mine.",82,"discover",500),
+                ("Durchquere die Schneeklaue","Erreiche den Gletscherpfad im Schneegebiet.",188,"travel",700),
+                ("Suche den Einsiedler im Wolfsholz","Folge geheimen Pfaden bis in den Dunkelwald.",480,"npc",900),
+                ("Durchquere den Drachenpass","Überwinde das gefährliche Gebirge.",1700,"epic",1500),
+                ("Besiege den Wächter von Feuerzahn","Erreiche das Vulkanherz im Endgame.",3930,"boss",5000)
             };
             foreach (var q in quests) await Exec(c, "INSERT INTO quests(title,description,target_km,type,xp_reward) VALUES($1,$2,$3,$4,$5)", q.Item1,q.Item2,q.Item3,q.Item4,q.Item5);
         }
-        if (await Count(c, "achievements") == 0)
+
         {
             var a = new[] { ("first_km","Erster Kilometer","Die Reise beginnt."), ("five_km","Erste 5 km","Das erste Dorf ist nah."), ("hundred_km","Erste 100 km","Du bist ein echter Weltenwanderer."), ("first_indoor","Stepper-Held","Indoor zählt genauso episch."), ("level_5","Nebelbrecher","Erreiche Level 5."), ("streak_7","Sieben-Tage-Serie","Eine Woche aktiv.") };
             foreach (var x in a) await Exec(c, "INSERT INTO achievements(code,title,description) VALUES($1,$2,$3) ON CONFLICT(code) DO NOTHING", x.Item1,x.Item2,x.Item3);
@@ -222,7 +246,7 @@ CREATE TABLE IF NOT EXISTS achievements(id serial primary key, code text unique 
     public async Task<IReadOnlyList<GameEvent>> GetEventsAsync(){ await using var c=await OpenAsync(); await using var cmd=new NpgsqlCommand("SELECT id,kind,title,description,at_meter,created_at,resolved FROM events ORDER BY created_at DESC LIMIT 30",c); var list=new List<GameEvent>(); await using var r=await cmd.ExecuteReaderAsync(); while(await r.ReadAsync()) list.Add(new(r.GetInt32(0),r.GetString(1),r.GetString(2),r.GetString(3),r.GetDouble(4),r.GetDateTime(5),r.GetBoolean(6))); return list; }
     public async Task<IReadOnlyList<Achievement>> GetAchievementsAsync(){ await using var c=await OpenAsync(); await using var cmd=new NpgsqlCommand("SELECT id,code,title,description,unlocked,unlocked_at FROM achievements ORDER BY id",c); var list=new List<Achievement>(); await using var r=await cmd.ExecuteReaderAsync(); while(await r.ReadAsync()) list.Add(new(r.GetInt32(0),r.GetString(1),r.GetString(2),r.GetString(3),r.GetBoolean(4),r.IsDBNull(5)?null:r.GetDateTime(5))); return list; }
     public async Task<object> GetWorldAsync() => new { regions=await GetRegionsAsync(), places=await GetPlacesAsync(), quests=await GetQuestsAsync() };
-    public async Task<ProgressSummary> GetProgressAsync(){ var h=await GetHeroAsync(); var regions=await GetRegionsAsync(); var places=await GetPlacesAsync(); var quests=await GetQuestsAsync(); var ach=await GetAchievementsAsync(); var km=h.WorldMeters/1000.0; var current=regions.LastOrDefault(r=>km>=r.StartKm)?.Name ?? "Start"; var nextPlace=places.FirstOrDefault(p=>!p.Discovered); var nextQuest=quests.FirstOrDefault(q=>!q.Completed); return new(Math.Round(km,2), Math.Min(100, Math.Round(km/420.0*100,2)), places.Count(p=>p.Discovered), quests.Count(q=>q.Completed), ach.Count(a=>a.Unlocked), current, nextPlace?.Name ?? "Alle bekannten Orte entdeckt", Math.Max(0, ((nextQuest?.TargetKm ?? 420)-km)*1000)); }
+    public async Task<ProgressSummary> GetProgressAsync(){ var h=await GetHeroAsync(); var regions=await GetRegionsAsync(); var places=await GetPlacesAsync(); var quests=await GetQuestsAsync(); var ach=await GetAchievementsAsync(); var km=h.WorldMeters/1000.0; var totalKm=regions.Count == 0 ? 3930.0 : regions.Max(r=>r.EndKm); var current=regions.LastOrDefault(r=>km>=r.StartKm && km<=r.EndKm)?.Name ?? regions.LastOrDefault(r=>km>=r.StartKm)?.Name ?? "Start"; var nextPlace=places.FirstOrDefault(p=>!p.Discovered); var nextQuest=quests.FirstOrDefault(q=>!q.Completed); return new(Math.Round(km,2), Math.Min(100, Math.Round(km/totalKm*100,2)), places.Count(p=>p.Discovered), quests.Count(q=>q.Completed), ach.Count(a=>a.Unlocked), current, nextPlace?.Name ?? "Alle bekannten Orte entdeckt", Math.Max(0, ((nextQuest?.TargetKm ?? totalKm)-km)*1000)); }
     public async Task<WorldState> GetStateAsync() => new(await GetHeroAsync(), await GetRegionsAsync(), await GetPlacesAsync(), await GetQuestsAsync(), await GetActivitiesAsync(), await GetEventsAsync(), await GetAchievementsAsync(), FantasyWeather.Current(), await GetProgressAsync());
     public async Task ResetDemoAsync(){ await using var c=await OpenAsync(); await Exec(c,"TRUNCATE activities, events RESTART IDENTITY"); await Exec(c,"UPDATE quests SET completed=false"); await Exec(c,"UPDATE achievements SET unlocked=false, unlocked_at=null"); await Exec(c,"UPDATE hero SET level=1,xp=0,endurance=10,title='Pfadfinder',world_meters=0,streak_days=0 WHERE id=1"); }
 }

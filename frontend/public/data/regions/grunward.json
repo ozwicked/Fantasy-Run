@@ -1,0 +1,530 @@
+{
+  "slug": "grunward",
+  "name": "Grunward",
+  "subtitle": "Heimat der Menschen",
+  "order": 6,
+  "biome": "woods",
+  "icon": "🏰",
+  "recommendedKm": 120,
+  "startKm": 300,
+  "endKm": 420,
+  "mapImage": "/maps/regions/grunward.webp",
+  "description": "Grunward ist Gebiet 6 der Reise durch Eldria. Heimat der Menschen. Es enthält verzweigte Wege, optionale Routen, geheime Pfade, Sackgassen und mehrere Entdeckungen.",
+  "nodes": [
+    {
+      "id": "grunward-wp-00",
+      "name": "Grunward Wegstein 1",
+      "type": "waypoint",
+      "x": 6.2,
+      "y": 49.3,
+      "km": 300.0,
+      "visibleAtKm": 300.0
+    },
+    {
+      "id": "grunward-wp-01",
+      "name": "Grunward Wegstein 2",
+      "type": "waypoint",
+      "x": 15.3,
+      "y": 67.3,
+      "km": 313.33,
+      "visibleAtKm": 313.33
+    },
+    {
+      "id": "grunward-wp-02",
+      "name": "Grunward Wegstein 3",
+      "type": "waypoint",
+      "x": 26.5,
+      "y": 73.0,
+      "km": 326.67,
+      "visibleAtKm": 326.67
+    },
+    {
+      "id": "grunward-wp-03",
+      "name": "Grunward Wegstein 4",
+      "type": "waypoint",
+      "x": 35.6,
+      "y": 67.8,
+      "km": 340.0,
+      "visibleAtKm": 340.0
+    },
+    {
+      "id": "grunward-wp-04",
+      "name": "Grunward Wegstein 5",
+      "type": "waypoint",
+      "x": 41.7,
+      "y": 50.8,
+      "km": 353.33,
+      "visibleAtKm": 353.33
+    },
+    {
+      "id": "grunward-wp-05",
+      "name": "Grunward Wegstein 6",
+      "type": "waypoint",
+      "x": 53.6,
+      "y": 36.6,
+      "km": 366.67,
+      "visibleAtKm": 366.67
+    },
+    {
+      "id": "grunward-wp-06",
+      "name": "Grunward Wegstein 7",
+      "type": "waypoint",
+      "x": 63.9,
+      "y": 37.5,
+      "km": 380.0,
+      "visibleAtKm": 380.0
+    },
+    {
+      "id": "grunward-wp-07",
+      "name": "Grunward Wegstein 8",
+      "type": "waypoint",
+      "x": 70.4,
+      "y": 46.6,
+      "km": 393.33,
+      "visibleAtKm": 393.33
+    },
+    {
+      "id": "grunward-wp-08",
+      "name": "Grunward Wegstein 9",
+      "type": "waypoint",
+      "x": 78.1,
+      "y": 68.3,
+      "km": 406.67,
+      "visibleAtKm": 406.67
+    },
+    {
+      "id": "grunward-wp-09",
+      "name": "Grunward Wegstein 10",
+      "type": "waypoint",
+      "x": 89.9,
+      "y": 74.9,
+      "km": 420.0,
+      "visibleAtKm": 420.0
+    }
+  ],
+  "places": [
+    {
+      "id": "grunward-village-0",
+      "name": "Grunward Grenzdorf",
+      "type": "village",
+      "x": 5,
+      "y": 49.3,
+      "km": 310.91,
+      "visibleAtKm": 310.91,
+      "description": "Grenzdorf in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-bridge-1",
+      "name": "Grunward Alte Brücke",
+      "type": "bridge",
+      "x": 8.6,
+      "y": 68.3,
+      "km": 321.82,
+      "visibleAtKm": 321.82,
+      "description": "Alte Brücke in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-ruin-2",
+      "name": "Grunward Verfallene Ruine",
+      "type": "ruin",
+      "x": 18.0,
+      "y": 76.9,
+      "km": 332.73,
+      "visibleAtKm": 332.73,
+      "description": "Verfallene Ruine in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-cave-3",
+      "name": "Grunward Versteckte Höhle",
+      "type": "cave",
+      "x": 38.7,
+      "y": 73.2,
+      "km": 343.64,
+      "visibleAtKm": 343.64,
+      "description": "Versteckte Höhle in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-temple-4",
+      "name": "Grunward Mondtempel",
+      "type": "temple",
+      "x": 35.6,
+      "y": 37.7,
+      "km": 354.55,
+      "visibleAtKm": 354.55,
+      "description": "Mondtempel in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-lookout-5",
+      "name": "Grunward Aussichtspunkt",
+      "type": "lookout",
+      "x": 49.6,
+      "y": 42.6,
+      "km": 365.45,
+      "visibleAtKm": 365.45,
+      "description": "Aussichtspunkt in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-camp-6",
+      "name": "Grunward Jägerlager",
+      "type": "camp",
+      "x": 64.1,
+      "y": 45.4,
+      "km": 376.36,
+      "visibleAtKm": 376.36,
+      "description": "Jägerlager in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-shrine-7",
+      "name": "Grunward Wegschrein",
+      "type": "shrine",
+      "x": 68.7,
+      "y": 43.3,
+      "km": 387.27,
+      "visibleAtKm": 387.27,
+      "description": "Wegschrein in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-dungeon-8",
+      "name": "Grunward Tiefer Dungeon",
+      "type": "dungeon",
+      "x": 87.9,
+      "y": 57.6,
+      "km": 398.18,
+      "visibleAtKm": 398.18,
+      "description": "Tiefer Dungeon in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-boss-9",
+      "name": "Grunward Gebietswächter",
+      "type": "boss",
+      "x": 82.9,
+      "y": 77.7,
+      "km": 409.09,
+      "visibleAtKm": 409.09,
+      "description": "Gebietswächter in Grunward: Heimat der Menschen."
+    }
+  ],
+  "connections": [
+    {
+      "from": "grunward-wp-00",
+      "to": "grunward-wp-01",
+      "type": "forest-path",
+      "distanceKm": 13.33
+    },
+    {
+      "from": "grunward-wp-01",
+      "to": "grunward-wp-02",
+      "type": "main-road",
+      "distanceKm": 13.33
+    },
+    {
+      "from": "grunward-wp-02",
+      "to": "grunward-wp-03",
+      "type": "main-road",
+      "distanceKm": 13.33
+    },
+    {
+      "from": "grunward-wp-03",
+      "to": "grunward-wp-04",
+      "type": "forest-path",
+      "distanceKm": 13.33
+    },
+    {
+      "from": "grunward-wp-04",
+      "to": "grunward-wp-05",
+      "type": "main-road",
+      "distanceKm": 13.33
+    },
+    {
+      "from": "grunward-wp-05",
+      "to": "grunward-wp-06",
+      "type": "main-road",
+      "distanceKm": 13.33
+    },
+    {
+      "from": "grunward-wp-06",
+      "to": "grunward-wp-07",
+      "type": "forest-path",
+      "distanceKm": 13.33
+    },
+    {
+      "from": "grunward-wp-07",
+      "to": "grunward-wp-08",
+      "type": "main-road",
+      "distanceKm": 13.33
+    },
+    {
+      "from": "grunward-wp-08",
+      "to": "grunward-wp-09",
+      "type": "main-road",
+      "distanceKm": 13.33
+    },
+    {
+      "from": "grunward-wp-00",
+      "to": "grunward-village-0",
+      "type": "side-road",
+      "distanceKm": 2.62,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "grunward-wp-01",
+      "to": "grunward-bridge-1",
+      "type": "hidden-path",
+      "distanceKm": 1.99,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "grunward-bridge-1",
+      "to": "grunward-wp-03",
+      "type": "shortcut",
+      "distanceKm": 2.95,
+      "optional": true
+    },
+    {
+      "from": "grunward-wp-02",
+      "to": "grunward-ruin-2",
+      "type": "mountain-trail",
+      "distanceKm": 2.01,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "grunward-wp-03",
+      "to": "grunward-cave-3",
+      "type": "river-crossing",
+      "distanceKm": 2.74,
+      "optional": false,
+      "secret": true
+    },
+    {
+      "from": "grunward-wp-04",
+      "to": "grunward-temple-4",
+      "type": "side-road",
+      "distanceKm": 3.44,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "grunward-temple-4",
+      "to": "grunward-wp-06",
+      "type": "shortcut",
+      "distanceKm": 3.89,
+      "optional": true
+    },
+    {
+      "from": "grunward-wp-05",
+      "to": "grunward-lookout-5",
+      "type": "hidden-path",
+      "distanceKm": 2.65,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "grunward-wp-06",
+      "to": "grunward-camp-6",
+      "type": "mountain-trail",
+      "distanceKm": 2.1,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "grunward-wp-07",
+      "to": "grunward-shrine-7",
+      "type": "river-crossing",
+      "distanceKm": 3.63,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "grunward-shrine-7",
+      "to": "grunward-wp-09",
+      "type": "shortcut",
+      "distanceKm": 2.56,
+      "optional": true
+    },
+    {
+      "from": "grunward-wp-08",
+      "to": "grunward-dungeon-8",
+      "type": "side-road",
+      "distanceKm": 2.6,
+      "optional": true,
+      "secret": true
+    },
+    {
+      "from": "grunward-wp-08",
+      "to": "grunward-boss-9",
+      "type": "hidden-path",
+      "distanceKm": 3.38,
+      "optional": false,
+      "secret": false
+    }
+  ],
+  "quests": [
+    {
+      "id": "grunward-quest-1",
+      "title": "Laufe zu Grunward Grenzdorf.",
+      "targetPlaceId": "grunward-village-0",
+      "targetKm": 310.91,
+      "xpReward": 250,
+      "type": "travel",
+      "description": "Regionsquest in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-quest-2",
+      "title": "Erreiche Grunward Verfallene Ruine.",
+      "targetPlaceId": "grunward-ruin-2",
+      "targetKm": 332.73,
+      "xpReward": 265,
+      "type": "explore",
+      "description": "Regionsquest in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-quest-3",
+      "title": "Erkunde die Gegend um Grunward Mondtempel.",
+      "targetPlaceId": "grunward-temple-4",
+      "targetKm": 354.55,
+      "xpReward": 280,
+      "type": "npc",
+      "description": "Regionsquest in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-quest-4",
+      "title": "Suche den Einsiedler nahe Grunward Jägerlager.",
+      "targetPlaceId": "grunward-camp-6",
+      "targetKm": 376.36,
+      "xpReward": 295,
+      "type": "boss",
+      "description": "Regionsquest in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-quest-5",
+      "title": "Besiege den Wächter bei Grunward Tiefer Dungeon.",
+      "targetPlaceId": "grunward-dungeon-8",
+      "targetKm": 398.18,
+      "xpReward": 310,
+      "type": "collect",
+      "description": "Regionsquest in Grunward: Heimat der Menschen."
+    },
+    {
+      "id": "grunward-quest-6",
+      "title": "Hole das Artefakt aus Grunward Grenzdorf.",
+      "targetPlaceId": "grunward-village-0",
+      "targetKm": 310.91,
+      "xpReward": 325,
+      "type": "travel",
+      "description": "Regionsquest in Grunward: Heimat der Menschen."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "grunward-npc-1",
+      "name": "Mira",
+      "role": "Händlerin",
+      "placeId": "grunward-cave-3",
+      "visibleAtKm": 343.64
+    },
+    {
+      "id": "grunward-npc-2",
+      "name": "Torven",
+      "role": "Wanderer",
+      "placeId": "grunward-camp-6",
+      "visibleAtKm": 376.36
+    },
+    {
+      "id": "grunward-npc-3",
+      "name": "Elyra",
+      "role": "Questgeberin",
+      "placeId": "grunward-boss-9",
+      "visibleAtKm": 409.09
+    },
+    {
+      "id": "grunward-npc-4",
+      "name": "Brann",
+      "role": "Schmied",
+      "placeId": "grunward-ruin-2",
+      "visibleAtKm": 332.73
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "grunward-collect-1",
+      "name": "Kräuterbund",
+      "type": "herb",
+      "x": 65.4,
+      "y": 39.7,
+      "visibleAtKm": 387.79
+    },
+    {
+      "id": "grunward-collect-2",
+      "name": "Alte Schriftrolle",
+      "type": "scroll",
+      "x": 58.4,
+      "y": 79.5,
+      "visibleAtKm": 375.55
+    },
+    {
+      "id": "grunward-collect-3",
+      "name": "Kristallsplitter",
+      "type": "crystal",
+      "x": 52.8,
+      "y": 84.0,
+      "visibleAtKm": 365.82
+    },
+    {
+      "id": "grunward-collect-4",
+      "name": "Reliktfragment",
+      "type": "relic",
+      "x": 41.5,
+      "y": 81.3,
+      "visibleAtKm": 408.3
+    },
+    {
+      "id": "grunward-collect-5",
+      "name": "Goldversteck",
+      "type": "gold",
+      "x": 22.4,
+      "y": 15.5,
+      "visibleAtKm": 399.52
+    }
+  ],
+  "dynamicEvents": [
+    {
+      "id": "grunward-event-1",
+      "kind": "merchant",
+      "title": "Ein Händler taucht auf",
+      "minKm": 320.0,
+      "description": "Dynamisches Ereignis in Grunward."
+    },
+    {
+      "id": "grunward-event-2",
+      "kind": "wanderer",
+      "title": "Ein Wanderer bittet um Hilfe",
+      "minKm": 340.0,
+      "description": "Dynamisches Ereignis in Grunward."
+    },
+    {
+      "id": "grunward-event-3",
+      "kind": "monster",
+      "title": "Ein Hinterhalt im Nebel",
+      "minKm": 360.0,
+      "description": "Dynamisches Ereignis in Grunward."
+    },
+    {
+      "id": "grunward-event-4",
+      "kind": "weather",
+      "title": "Das Wetter schlägt um",
+      "minKm": 380.0,
+      "description": "Dynamisches Ereignis in Grunward."
+    },
+    {
+      "id": "grunward-event-5",
+      "kind": "treasure",
+      "title": "Eine Schatztruhe funkelt",
+      "minKm": 400.0,
+      "description": "Dynamisches Ereignis in Grunward."
+    }
+  ],
+  "nextRegion": "wolfsholz"
+}

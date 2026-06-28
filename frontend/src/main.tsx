@@ -1,16 +1,20 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { motion } from 'framer-motion';
-import { Activity, Castle, Footprints, Map, Mountain, Play, RotateCcw, ScrollText, Shield, Sparkles, Swords, Trophy, Users, WandSparkles } from 'lucide-react';
+import { Activity, Castle, Compass, Footprints, Map, MapPinned, Play, RotateCcw, Route, ScrollText, Shield, Sparkles, Swords, Trophy, Users, WandSparkles } from 'lucide-react';
 import 'leaflet/dist/leaflet.css';
 import './styles/app.css';
 import { api } from './services/api';
-import type { ActivityInput, WorldState } from './types';
+import type { ActivityInput, RegionIndex, RegionMapData, RegionMeta, WorldState } from './types';
 
 type Toast = { title: string; body: string };
 
+const DATA_INDEX = '/data/regions/index.json';
+
 function App() {
   const [state, setState] = useState<WorldState | null>(null);
+  const [regionIndex, setRegionIndex] = useState<RegionIndex | null>(null);
+  const [activeRegion, setActiveRegion] = useState<RegionMapData | null>(null);
   const [loading, setLoading] = useState(true);
   const [toast, setToast] = useState<Toast | null>(null);
   const [mode, setMode] = useState<ActivityInput['mode']>('indoor');
@@ -22,12 +26,22 @@ function App() {
 
   async function load() {
     setLoading(true);
-    try { setState(await api.state()); } finally { setLoading(false); }
+    try {
+      const [fresh, index] = await Promise.all([api.state(), fetch(DATA_INDEX).then(r => r.json() as Promise<RegionIndex>)]);
+      setState(fresh);
+      setRegionIndex(index);
+      const meta = currentMeta(index, fresh.progress.totalKm);
+      setActiveRegion(await fetch(meta.dataUrl).then(r => r.json() as Promise<RegionMapData>));
+    } finally { setLoading(false); }
   }
   useEffect(() => { load(); }, []);
   useEffect(() => {
     if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => undefined);
   }, []);
+
+  async function selectRegion(meta: RegionMeta) {
+    setActiveRegion(await fetch(meta.dataUrl).then(r => r.json() as Promise<RegionMapData>));
+  }
 
   async function record() {
     const payload: ActivityInput = mode === 'indoor'
@@ -36,43 +50,47 @@ function App() {
     const result = await api.recordActivity(payload);
     const fresh = await api.state();
     setState(fresh);
+    if (regionIndex) {
+      const meta = currentMeta(regionIndex, fresh.progress.totalKm);
+      setActiveRegion(await fetch(meta.dataUrl).then(r => r.json() as Promise<RegionMapData>));
+    }
     const event = result.newEvents[0];
     setToast({ title: event?.title ?? 'Etappe gespeichert', body: event?.description ?? `+${Math.round(result.activity.xpEarned)} XP · ${Math.round(result.activity.distanceMeters)} m` });
   }
 
-  async function resetDemo() { setState(await api.resetDemo()); setToast({ title: 'Demo zurückgesetzt', body: 'Held, Quests, Events und Erfolge starten wieder am Anfang.' }); }
+  async function resetDemo() { await api.resetDemo(); await load(); setToast({ title: 'Demo zurückgesetzt', body: 'Held, Quests, Events und Erfolge starten wieder in Sylvaris.' }); }
 
-  if (loading || !state) return <main className="loading"><Sparkles /> Lade die Fantasywelt …</main>;
+  if (loading || !state || !regionIndex || !activeRegion) return <main className="loading"><Sparkles /> Lade die Fantasywelt …</main>;
   const nextQuest = state.quests.find(q => !q.completed);
-  const currentRegion = state.regions.find(r => state.progress.totalKm >= r.startKm && state.progress.totalKm <= r.endKm) ?? state.regions.find(r => r.discovered) ?? state.regions[0];
+  const activeMeta = currentMeta(regionIndex, state.progress.totalKm);
 
   return <>
     <header className="hero-shell">
       <nav className="topbar">
         <div className="brand"><span className="brand-rune">ᚠ</span><div><b>Fantasy Run</b><small>Die Welt erlaufen</small></div></div>
-        <div className="nav-pills"><a href="#training">Training</a><a href="#map">Weltkarte</a><a href="#quests">Quests</a><a href="#stats">Stats</a></div>
+        <div className="nav-pills"><a href="#training">Training</a><a href="#map">Gebietskarte</a><a href="#quests">Quests</a><a href="#stats">Stats</a></div>
       </nav>
       <section className="hero-grid">
         <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="hero-copy">
           <span className="eyebrow"><Sparkles size={16}/> PWA · GPS · Indoor-Stepper · Fantasy-RPG</span>
           <h1>Jeder Meter wird zu einem Kapitel deiner epischen Reise.</h1>
-          <p>Joggen, Wandern, Spazierengehen oder Indoor-Training bewegen deinen Helden 1:1 durch eine riesige handgezeichnet wirkende Fantasywelt mit Fog of War, Quests, Orten, Events und Ressourcen.</p>
-          <div className="hero-actions"><a className="primary" href="#training"><Play size={18}/> Etappe starten</a><a className="secondary" href="#map"><Map size={18}/> Welt ansehen</a></div>
+          <p>Die globale Weltkarte von Eldria führt dich von Sylvaris bis Feuerzahn. Beim Betreten eines Gebietes wechselt die App automatisch in die detaillierte Gebietskarte mit Wegen, Kreuzungen, Sackgassen, Quests, NPCs und Sammelobjekten.</p>
+          <div className="hero-actions"><a className="primary" href="#training"><Play size={18}/> Etappe starten</a><a className="secondary" href="#map"><Map size={18}/> Gebiet ansehen</a></div>
         </motion.div>
-        <HeroCard state={state} region={currentRegion?.name ?? 'Start'} />
+        <HeroCard state={state} region={activeMeta.name} />
       </section>
     </header>
 
     <main className="page">
       <section className="metrics-grid">
         <Metric icon={<Footprints/>} label="Gesamtstrecke" value={`${state.progress.totalKm.toFixed(2)} km`} />
-        <Metric icon={<Map/>} label="Welt erkundet" value={`${state.progress.exploredPercent.toFixed(2)} %`} />
-        <Metric icon={<Castle/>} label="Orte entdeckt" value={`${state.progress.placesDiscovered}/${state.places.length}`} />
-        <Metric icon={<Trophy/>} label="Erfolge" value={`${state.progress.achievementsUnlocked}/${state.achievements.length}`} />
+        <Metric icon={<Map/>} label="Eldria erkundet" value={`${state.progress.exploredPercent.toFixed(2)} %`} />
+        <Metric icon={<MapPinned/>} label="Aktives Gebiet" value={`${activeMeta.order}. ${activeMeta.name}`} />
+        <Metric icon={<Route/>} label="Gebietsfortschritt" value={`${regionProgress(activeMeta, state.progress.totalKm).toFixed(0)} %`} />
       </section>
 
       <section id="training" className="panel training-panel">
-        <div className="section-title"><Activity/><div><h2>Training erfassen</h2><p>Outdoor per GPS, Indoor per Schrittzähler oder manuell nachtragen – der Spielfortschritt ist gleichwertig.</p></div></div>
+        <div className="section-title"><Activity/><div><h2>Training erfassen</h2><p>Outdoor per GPS, Indoor per Schrittzähler oder manuell nachtragen – jeder Meter bewegt dich durch die aktuelle Gebietskarte.</p></div></div>
         <div className="mode-tabs">{(['outdoor','indoor','manual'] as const).map(m => <button key={m} className={mode===m?'active':''} onClick={() => setMode(m)}>{m === 'outdoor' ? 'Outdoor GPS' : m === 'indoor' ? 'Indoor Schrittzähler' : 'Nachtragen'}</button>)}</div>
         <div className="form-grid">
           {mode === 'indoor' ? <>
@@ -93,71 +111,67 @@ function App() {
         <div className="weather-card"><b>{state.weather.condition}</b><span>{state.weather.temperature}°C · {state.weather.wind} · {state.weather.timeOfDay}</span><p>{state.weather.recommendation}</p></div>
       </section>
 
-      <section id="map" className="map-layout">
-        <div className="panel fantasy-map">
-          <div className="section-title"><Map/><div><h2>Handgezeichnete Weltkarte</h2><p>Fog of War: unerkundete Regionen bleiben verschleiert, bereiste Wege bleiben sichtbar.</p></div></div>
-          <FantasyMap state={state}/>
+      <section id="map" className="map-layout wide-map-layout">
+        <div className="panel fantasy-map region-map-panel">
+          <div className="section-title"><Compass/><div><h2>{activeRegion.name}: Gebietskarte</h2><p>{activeRegion.description}</p></div></div>
+          <RegionMap region={activeRegion} progressKm={state.progress.totalKm}/>
         </div>
         <div className="panel timeline">
-          <h3>Reisepfad</h3>
-          {state.regions.map(region => <div key={region.id} className={`region-step ${region.discovered?'seen':'fog'}`}>
-            <span>{region.icon}</span><div><b>{region.name}</b><small>{region.startKm}–{region.endKm} km · {region.biome}</small><p>{region.discovered ? region.description : 'Liegt noch im Nebel.'}</p></div>
-          </div>)}
+          <h3>Eldria-Reise</h3>
+          <img className="world-thumb" src={regionIndex.mapImage} alt="Weltkarte von Eldria" />
+          {regionIndex.regions.map(meta => <button key={meta.slug} onClick={() => selectRegion(meta)} className={`region-step region-button ${state.progress.totalKm >= meta.startKm ? 'seen' : 'fog'} ${activeRegion.slug === meta.slug ? 'current' : ''}`}>
+            <span>{meta.icon}</span><div><b>{meta.order}. {meta.name}</b><small>{meta.startKm}–{meta.endKm} km · {meta.recommendedKm} km Gebiet</small><p>{state.progress.totalKm >= meta.startKm ? meta.subtitle : 'Liegt noch im Fog of War.'}</p></div>
+          </button>)}
         </div>
       </section>
 
       <section id="quests" className="content-grid">
-        <div className="panel"><div className="section-title"><ScrollText/><div><h2>Quests</h2><p>Nächste Aufgabe: {nextQuest?.title ?? 'Alle bekannten Quests abgeschlossen'}</p></div></div><div className="cards">{state.quests.map(q => <QuestCard key={q.id} quest={q} currentKm={state.progress.totalKm}/>)}</div></div>
-        <div className="panel"><div className="section-title"><Sparkles/><div><h2>Dynamische Ereignisse</h2><p>Zufällige Begegnungen machen jede Etappe besonders.</p></div></div>{state.events.length ? state.events.map(e => <article className="event" key={e.id}><b>{e.title}</b><p>{e.description}</p><small>bei {(e.atMeter/1000).toFixed(2)} km</small></article>) : <p className="empty">Noch kein Ereignis entdeckt. Starte eine Etappe.</p>}</div>
+        <div className="panel"><div className="section-title"><ScrollText/><div><h2>Regionale Quests</h2><p>Nächste Hauptaufgabe: {nextQuest?.title ?? 'Alle bekannten Quests abgeschlossen'}</p></div></div><div className="cards">{activeRegion.quests.map(q => <RegionQuestCard key={q.id} quest={q} progressKm={state.progress.totalKm}/>)}</div></div>
+        <div className="panel"><div className="section-title"><Sparkles/><div><h2>Dynamische Ereignisse</h2><p>Die JSON-Daten enthalten regionsspezifische Händler, Wanderer, Monster, Wetterwechsel und Schatzereignisse.</p></div></div>{activeRegion.dynamicEvents.map(e => <article className="event" key={e.id}><b>{eventIcon(e.kind)} {e.title}</b><p>{e.description}</p><small>ab {e.minKm} km</small></article>)}</div>
       </section>
 
       <section className="content-grid">
-        <div className="panel"><div className="section-title"><Castle/><div><h2>Orte & Geheimnisse</h2><p>Dörfer, Burgen, Ruinen, Tempel, Höhlen und Minen.</p></div></div><div className="place-list">{state.places.map(p => <div key={p.id} className={`place ${p.discovered?'':'locked'}`}><span>{p.discovered ? iconFor(p.type) : '🌫️'}</span><div><b>{p.discovered ? p.name : 'Unbekannter Ort'}</b><small>{p.km} km · {p.type}</small><p>{p.discovered ? p.description : 'Noch verborgen im Fog of War.'}</p></div></div>)}</div></div>
-        <div className="panel"><div className="section-title"><Trophy/><div><h2>Erfolge</h2><p>Langzeitmotivation über Monate und Jahre.</p></div></div>{state.achievements.map(a => <div className={`achievement ${a.unlocked?'unlocked':''}`} key={a.code}><Shield size={18}/><div><b>{a.title}</b><small>{a.description}</small></div></div>)}</div>
+        <div className="panel"><div className="section-title"><Castle/><div><h2>Orte, NPCs & Sammelobjekte</h2><p>Neue Orte werden erst sichtbar, wenn du sie über die Karte erreichst.</p></div></div><div className="place-list">{activeRegion.places.map(p => <div key={p.id} className={`place ${state.progress.totalKm >= p.visibleAtKm ? '' : 'locked'}`}><span>{state.progress.totalKm >= p.visibleAtKm ? iconFor(p.type) : '🌫️'}</span><div><b>{state.progress.totalKm >= p.visibleAtKm ? p.name : 'Unbekannter Ort'}</b><small>{p.km} km · {p.type}</small><p>{state.progress.totalKm >= p.visibleAtKm ? p.description : 'Noch verborgen im Fog of War.'}</p></div></div>)}</div></div>
+        <div className="panel"><div className="section-title"><Users/><div><h2>NPCs & Ressourcen</h2><p>Datengetrieben für spätere tägliche Quests, saisonale Events und Community-Inhalte.</p></div></div><div className="chips">{activeRegion.npcs.map(n => <span className={state.progress.totalKm >= n.visibleAtKm ? '' : 'locked-chip'} key={n.id}>🧑 {state.progress.totalKm >= n.visibleAtKm ? `${n.name} · ${n.role}` : 'Verborgen'}</span>)}</div><div className="chips">{activeRegion.collectibles.map(c => <span className={state.progress.totalKm >= c.visibleAtKm ? '' : 'locked-chip'} key={c.id}>💎 {state.progress.totalKm >= c.visibleAtKm ? c.name : '???'}</span>)}</div></div>
       </section>
 
       <section id="stats" className="panel">
-        <div className="section-title"><Users/><div><h2>Statistiken & langfristige Vision</h2><p>Bereit für spätere Integrationen: Apple Health, Google Fit, Garmin, Strava, Fitbit, Multiplayer und Gilden.</p></div></div>
+        <div className="section-title"><Trophy/><div><h2>Fortschritt & Endgame</h2><p>Feuerzahn ist das letzte Gebiet und umfasst allein 1.000 km.</p></div></div>
         <div className="stats-grid">
           {state.activities.slice(0,6).map(a => <div className="stat-row" key={a.id}><b>{a.mode.toUpperCase()}</b><span>{(a.distanceMeters/1000).toFixed(2)} km</span><span>{Math.round(a.durationSeconds/60)} min</span><span>+{a.xpEarned} XP</span></div>)}
           {!state.activities.length && <p className="empty">Noch keine Aktivität gespeichert.</p>}
         </div>
       </section>
-      <section className="roadmap panel"><h2>Roadmap</h2><div className="roadmap-grid"><span>✅ PWA</span><span>✅ Indoor ohne GPS</span><span>✅ Manuelles Nachtragen</span><span>✅ Fantasykarte/Fog</span><span>✅ Quests/Events/XP</span><span>🔜 Echte GPS-Live-Route</span><span>🔜 Health/Strava Import</span><span>🔜 Multiplayer-Gilden</span></div></section>
+      <section className="roadmap panel"><h2>Datengetriebene Roadmap</h2><div className="roadmap-grid"><span>✅ /public/maps/world.webp</span><span>✅ /public/maps/regions/*.webp</span><span>✅ /public/data/regions/*.json</span><span>✅ automatische Gebietsauswahl</span><span>✅ Wegpunkte & Verbindungen</span><span>✅ Fog of War</span><span>🔜 echte GPS-Live-Route</span><span>🔜 Community-Regionen</span></div></section>
       <button className="reset" onClick={resetDemo}><RotateCcw size={16}/> Demo zurücksetzen</button>
     </main>
     {toast && <motion.div className="toast" initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} onClick={() => setToast(null)}><b>{toast.title}</b><p>{toast.body}</p></motion.div>}
   </>;
 }
 
-function HeroCard({state, region}:{state:WorldState; region:string}) {
-  const xpPercent = state.hero.xp % 1000 / 10;
-  return <motion.div className="hero-card" initial={{ opacity: 0, scale: .96 }} animate={{ opacity: 1, scale: 1 }}>
-    <div className="avatar">{state.hero.avatar}</div><div><h2>{state.hero.name}</h2><p>{state.hero.class} · Level {state.hero.level}</p><span>{state.hero.title}</span></div>
-    <div className="xp"><span style={{width:`${xpPercent}%`}}/></div>
-    <div className="hero-stats"><span>Ausdauer <b>{state.hero.endurance}</b></span><span>Region <b>{region}</b></span><span>Serie <b>{state.hero.streakDays} Tage</b></span></div>
-  </motion.div>
-}
+function currentMeta(index: RegionIndex, km: number) { return index.regions.find(r => km >= r.startKm && km <= r.endKm) ?? index.regions.find(r => km < r.endKm) ?? index.regions[index.regions.length - 1]; }
+function regionProgress(meta: RegionMeta, km: number) { return Math.max(0, Math.min(100, ((km - meta.startKm) / meta.recommendedKm) * 100)); }
+function HeroCard({state, region}:{state:WorldState; region:string}) { const xpPercent = state.hero.xp % 1000 / 10; return <motion.div className="hero-card" initial={{ opacity: 0, scale: .96 }} animate={{ opacity: 1, scale: 1 }}><div className="avatar">{state.hero.avatar}</div><div><h2>{state.hero.name}</h2><p>{state.hero.class} · Level {state.hero.level}</p><span>{state.hero.title}</span></div><div className="xp"><span style={{width:`${xpPercent}%`}}/></div><div className="hero-stats"><span>Ausdauer <b>{state.hero.endurance}</b></span><span>Gebiet <b>{region}</b></span><span>Serie <b>{state.hero.streakDays} Tage</b></span></div></motion.div> }
 function Metric({icon,label,value}:{icon:React.ReactNode; label:string; value:string}) { return <div className="metric">{icon}<small>{label}</small><b>{value}</b></div>; }
-function QuestCard({quest,currentKm}:{quest:any; currentKm:number}) { const pct=Math.min(100,currentKm/quest.targetKm*100); return <article className={`quest ${quest.completed?'done':''}`}><div><b>{quest.completed?'✅ ':''}{quest.title}</b><p>{quest.description}</p><small>{quest.xpReward} XP · Ziel {quest.targetKm} km</small></div><div className="questbar"><span style={{width:`${pct}%`}}/></div></article>; }
-function iconFor(type:string){ return type.includes('Burg')?'🏰':type.includes('Mine')?'⛏️':type.includes('Tempel')?'🛕':type.includes('Höhle')?'🕳️':type.includes('Stadt')?'🏙️':type.includes('Ruine')?'🏚️':'📍'; }
+function RegionQuestCard({quest,progressKm}:{quest:any; progressKm:number}) { const pct=Math.min(100,progressKm/quest.targetKm*100); return <article className={`quest ${progressKm>=quest.targetKm?'done':''}`}><div><b>{progressKm>=quest.targetKm?'✅ ':''}{quest.title}</b><p>{quest.description}</p><small>{quest.xpReward} XP · Ziel {quest.targetKm} km · {quest.type}</small></div><div className="questbar"><span style={{width:`${pct}%`}}/></div></article>; }
+function iconFor(type:string){ const map:Record<string,string>={village:'🏘️',bridge:'🌉',ruin:'🏚️',cave:'🕳️',temple:'🛕',lookout:'🔭',camp:'⛺',shrine:'✨',dungeon:'▣',boss:'🐉',Hafen:'⚓',Mine:'⛏️',Stadt:'🏙️'}; return map[type] ?? '📍'; }
+function eventIcon(kind:string){ return ({merchant:'🧳',wanderer:'🚶',monster:'👹',weather:'⛈️',treasure:'💰'} as Record<string,string>)[kind] ?? '✨'; }
 
-function FantasyMap({state}:{state:WorldState}) {
-  const width=1000, height=440;
-  const heroX = Math.min(width-30, 30 + state.progress.totalKm/420*(width-60));
-  const path = useMemo(()=> state.regions.map((r,i)=>`${i?'L':'M'} ${30 + r.startKm/420*(width-60)} ${220 + Math.sin(i*1.4)*80}`).join(' ') + ` L ${heroX} ${220 + Math.sin(state.progress.totalKm/420*7)*70}`,[state, heroX]);
-  return <div className="map-canvas"><svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label="Fantasyweltkarte">
-    <defs><linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#203342"/><stop offset="1" stopColor="#0e1720"/></linearGradient><filter id="paper"><feTurbulence baseFrequency="0.018" numOctaves="3"/><feColorMatrix type="saturate" values="0.25"/><feBlend in="SourceGraphic" mode="multiply"/></filter></defs>
-    <rect width="1000" height="440" rx="28" fill="url(#sea)"/>
-    <path d="M70 115 C180 35 315 80 420 70 C570 55 705 95 895 70 C945 155 900 315 805 350 C650 420 530 348 390 380 C220 410 95 320 70 115Z" fill="#c8a96a" filter="url(#paper)" opacity=".96"/>
-    <path d="M120 250 C220 200 270 290 360 230 C455 170 520 260 610 200 C720 130 785 230 900 180" stroke="#3e7f85" strokeWidth="18" opacity=".45" fill="none"/>
-    <path d="M180 145 l35 -65 l35 65 M250 160 l30 -58 l30 58 M690 145 l38 -75 l42 75" stroke="#55422f" strokeWidth="11" fill="none" strokeLinecap="round"/>
-    <path d="M118 310 C260 350 375 300 520 330 S760 385 880 310" stroke="#2b6f9f" strokeWidth="12" fill="none" opacity=".65"/>
-    <path d={path} stroke="#5b351b" strokeWidth="9" strokeLinecap="round" strokeDasharray="18 12" fill="none"/>
-    {state.places.map(p => { const x=30+p.km/420*(width-60), y=220+Math.sin(p.km/420*7)*70 + (p.id%2? -55:55); return <g key={p.id} opacity={p.discovered?1:.28}><circle cx={x} cy={y} r="15" fill={p.discovered?'#f9d16b':'#1f2937'} stroke="#3a2414" strokeWidth="4"/><text x={x} y={y+5} textAnchor="middle" fontSize="16">{p.discovered?'✦':'?'}</text><text x={x} y={y+34} textAnchor="middle" fontSize="18" fill="#20150d">{p.discovered?p.name:''}</text></g> })}
-    <circle cx={heroX} cy={220 + Math.sin(state.progress.totalKm/420*7)*70} r="20" fill="#f7c948" stroke="#23140b" strokeWidth="5"/><text x={heroX} y={228 + Math.sin(state.progress.totalKm/420*7)*70} textAnchor="middle" fontSize="22">🧍</text>
-    <rect x={30+state.progress.totalKm/420*(width-60)} y="0" width={width} height={height} fill="#05070b" opacity=".48"/><text x="820" y="390" fill="#e8d7aa" fontSize="24">Fog of War</text>
-  </svg></div>
+function RegionMap({region, progressKm}:{region:RegionMapData; progressKm:number}) {
+  const byId = useMemo(() => Object.fromEntries([...region.nodes, ...region.places].map(n => [n.id, n])), [region]);
+  const localPct = Math.max(0, Math.min(1, (progressKm - region.startKm) / region.recommendedKm));
+  const heroNode = region.nodes[Math.min(region.nodes.length - 1, Math.max(0, Math.floor(localPct * (region.nodes.length - 1))))];
+  return <div className="region-map-canvas">
+    <img src={region.mapImage} alt={`${region.name} Gebietskarte`} />
+    <svg viewBox="0 0 100 100" className="region-overlay" aria-label={`${region.name} Wege und Entdeckungen`}>
+      {region.connections.map((c, i) => { const a=byId[c.from], b=byId[c.to]; if(!a||!b) return null; const discovered = progressKm >= Math.min(a.visibleAtKm ?? a.km, b.visibleAtKm ?? b.km); return <line key={i} x1={a.x} y1={a.y} x2={b.x} y2={b.y} className={`map-line ${c.type} ${c.optional?'optional':''} ${c.secret?'secret':''} ${discovered?'discovered':'fogged'}`}/> })}
+      {[...region.nodes, ...region.places].map(n => <g key={n.id} className={progressKm >= n.visibleAtKm ? 'map-point discovered' : 'map-point fogged'}><circle cx={n.x} cy={n.y} r={region.places.some(p=>p.id===n.id)?1.8:0.8}/><title>{progressKm >= n.visibleAtKm ? n.name : 'Verborgen im Fog of War'}</title></g>)}
+      {region.collectibles.map(c => <g key={c.id} className={progressKm >= c.visibleAtKm ? 'map-collectible discovered' : 'map-collectible fogged'}><circle cx={c.x} cy={c.y} r="1.1"/><title>{progressKm >= c.visibleAtKm ? c.name : 'Verborgenes Sammelobjekt'}</title></g>)}
+      <circle className="hero-marker" cx={heroNode.x} cy={heroNode.y} r="2.4"/><text x={heroNode.x} y={heroNode.y - 3.2} textAnchor="middle" className="hero-label">Held</text>
+      <rect x={localPct*100} y="0" width={100-localPct*100} height="100" className="fog-rect" />
+    </svg>
+    <div className="map-legend"><span>━ Hauptstraße</span><span>┄ optionale/geheime Wege</span><span>● Orte</span><span>◆ Sammelobjekte</span><span>🌫 Fog of War</span></div>
+  </div>
 }
 
 createRoot(document.getElementById('root')!).render(<App />);
