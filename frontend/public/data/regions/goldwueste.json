@@ -13,91 +13,46 @@
   "nodes": [
     {
       "id": "goldwueste-wp-00",
-      "name": "Goldwüste Wegstein 1",
+      "name": "Goldwüste Route 1",
       "type": "waypoint",
-      "x": 10.5,
-      "y": 58.8,
+      "x": 43,
+      "y": 68,
       "km": 750,
       "visibleAtKm": 750
     },
     {
       "id": "goldwueste-wp-01",
-      "name": "Goldwüste Wegstein 2",
+      "name": "Goldwüste Route 2",
       "type": "waypoint",
-      "x": 15.8,
-      "y": 47.7,
-      "km": 774.44,
-      "visibleAtKm": 774.44
+      "x": 42,
+      "y": 55,
+      "km": 805,
+      "visibleAtKm": 805
     },
     {
       "id": "goldwueste-wp-02",
-      "name": "Goldwüste Wegstein 3",
+      "name": "Goldwüste Route 3",
       "type": "waypoint",
-      "x": 28,
-      "y": 34.9,
-      "km": 798.89,
-      "visibleAtKm": 798.89
+      "x": 49,
+      "y": 43,
+      "km": 860,
+      "visibleAtKm": 860
     },
     {
       "id": "goldwueste-wp-03",
-      "name": "Goldwüste Wegstein 4",
+      "name": "Goldwüste Route 4",
       "type": "waypoint",
-      "x": 35.5,
-      "y": 41.5,
-      "km": 823.33,
-      "visibleAtKm": 823.33
+      "x": 58,
+      "y": 34,
+      "km": 915,
+      "visibleAtKm": 915
     },
     {
       "id": "goldwueste-wp-04",
-      "name": "Goldwüste Wegstein 5",
+      "name": "Goldwüste Route 5",
       "type": "waypoint",
-      "x": 46.4,
-      "y": 57.8,
-      "km": 847.78,
-      "visibleAtKm": 847.78
-    },
-    {
-      "id": "goldwueste-wp-05",
-      "name": "Goldwüste Wegstein 6",
-      "type": "waypoint",
-      "x": 54.6,
-      "y": 70.2,
-      "km": 872.22,
-      "visibleAtKm": 872.22
-    },
-    {
-      "id": "goldwueste-wp-06",
-      "name": "Goldwüste Wegstein 7",
-      "type": "waypoint",
-      "x": 61.1,
-      "y": 74.6,
-      "km": 896.67,
-      "visibleAtKm": 896.67
-    },
-    {
-      "id": "goldwueste-wp-07",
-      "name": "Goldwüste Wegstein 8",
-      "type": "waypoint",
-      "x": 73,
-      "y": 64.1,
-      "km": 921.11,
-      "visibleAtKm": 921.11
-    },
-    {
-      "id": "goldwueste-wp-08",
-      "name": "Goldwüste Wegstein 9",
-      "type": "waypoint",
-      "x": 81.7,
-      "y": 47,
-      "km": 945.56,
-      "visibleAtKm": 945.56
-    },
-    {
-      "id": "goldwueste-wp-09",
-      "name": "Goldwüste Wegstein 10",
-      "type": "waypoint",
-      "x": 88.6,
-      "y": 35.6,
+      "x": 66,
+      "y": 27,
       "km": 970,
       "visibleAtKm": 970
     }
@@ -107,8 +62,8 @@
       "id": "goldwueste-village-0",
       "name": "Goldwüste Grenzdorf",
       "type": "village",
-      "x": 12.1,
-      "y": 63.8,
+      "x": 38.6,
+      "y": 56.3,
       "km": 770,
       "visibleAtKm": 770,
       "description": "Grenzdorf in Goldwüste: Sand, Wind und Ruinen."
@@ -117,8 +72,8 @@
       "id": "goldwueste-bridge-1",
       "name": "Goldwüste Alte Brücke",
       "type": "bridge",
-      "x": 9.8,
-      "y": 38.6,
+      "x": 46.3,
+      "y": 63.5,
       "km": 790,
       "visibleAtKm": 790,
       "description": "Alte Brücke in Goldwüste: Sand, Wind und Ruinen."
@@ -127,8 +82,8 @@
       "id": "goldwueste-ruin-2",
       "name": "Goldwüste Verfallene Ruine",
       "type": "ruin",
-      "x": 24.3,
-      "y": 45.7,
+      "x": 37.6,
+      "y": 55.9,
       "km": 810,
       "visibleAtKm": 810,
       "description": "Verfallene Ruine in Goldwüste: Sand, Wind und Ruinen."
@@ -137,8 +92,8 @@
       "id": "goldwueste-cave-3",
       "name": "Goldwüste Versteckte Höhle",
       "type": "cave",
-      "x": 30.6,
-      "y": 37,
+      "x": 50.2,
+      "y": 43.5,
       "km": 830,
       "visibleAtKm": 830,
       "description": "Versteckte Höhle in Goldwüste: Sand, Wind und Ruinen."
@@ -147,8 +102,8 @@
       "id": "goldwueste-temple-4",
       "name": "Goldwüste Mondtempel",
       "type": "temple",
-      "x": 57.9,
-      "y": 55,
+      "x": 45.7,
+      "y": 35.2,
       "km": 850,
       "visibleAtKm": 850,
       "description": "Mondtempel in Goldwüste: Sand, Wind und Ruinen."
@@ -157,8 +112,8 @@
       "id": "goldwueste-lookout-5",
       "name": "Goldwüste Aussichtspunkt",
       "type": "lookout",
-      "x": 58.4,
-      "y": 74.2,
+      "x": 57.6,
+      "y": 42.4,
       "km": 870,
       "visibleAtKm": 870,
       "description": "Aussichtspunkt in Goldwüste: Sand, Wind und Ruinen."
@@ -167,8 +122,8 @@
       "id": "goldwueste-camp-6",
       "name": "Goldwüste Jägerlager",
       "type": "camp",
-      "x": 53.1,
-      "y": 76.8,
+      "x": 46.9,
+      "y": 45.1,
       "km": 890,
       "visibleAtKm": 890,
       "description": "Jägerlager in Goldwüste: Sand, Wind und Ruinen."
@@ -177,8 +132,8 @@
       "id": "goldwueste-shrine-7",
       "name": "Goldwüste Wegschrein",
       "type": "shrine",
-      "x": 74.9,
-      "y": 68.8,
+      "x": 61.2,
+      "y": 44.8,
       "km": 910,
       "visibleAtKm": 910,
       "description": "Wegschrein in Goldwüste: Sand, Wind und Ruinen."
@@ -187,8 +142,8 @@
       "id": "goldwueste-dungeon-8",
       "name": "Goldwüste Tiefer Dungeon",
       "type": "dungeon",
-      "x": 80.5,
-      "y": 51.2,
+      "x": 68.2,
+      "y": 28.1,
       "km": 930,
       "visibleAtKm": 930,
       "description": "Tiefer Dungeon in Goldwüste: Sand, Wind und Ruinen."
@@ -197,8 +152,8 @@
       "id": "goldwueste-boss-9",
       "name": "Goldwüste Gebietswächter",
       "type": "boss",
-      "x": 80.6,
-      "y": 47,
+      "x": 55.1,
+      "y": 27.5,
       "km": 950,
       "visibleAtKm": 950,
       "description": "Gebietswächter in Goldwüste: Sand, Wind und Ruinen."
@@ -208,157 +163,40 @@
     {
       "from": "goldwueste-wp-00",
       "to": "goldwueste-wp-01",
-      "type": "forest-path",
-      "distanceKm": 24.44
+      "type": "main-road",
+      "distanceKm": 55
     },
     {
       "from": "goldwueste-wp-01",
       "to": "goldwueste-wp-02",
       "type": "main-road",
-      "distanceKm": 24.44
+      "distanceKm": 55
     },
     {
       "from": "goldwueste-wp-02",
       "to": "goldwueste-wp-03",
       "type": "main-road",
-      "distanceKm": 24.44
+      "distanceKm": 55
     },
     {
       "from": "goldwueste-wp-03",
       "to": "goldwueste-wp-04",
-      "type": "forest-path",
-      "distanceKm": 24.44
-    },
-    {
-      "from": "goldwueste-wp-04",
-      "to": "goldwueste-wp-05",
       "type": "main-road",
-      "distanceKm": 24.44
-    },
-    {
-      "from": "goldwueste-wp-05",
-      "to": "goldwueste-wp-06",
-      "type": "main-road",
-      "distanceKm": 24.44
-    },
-    {
-      "from": "goldwueste-wp-06",
-      "to": "goldwueste-wp-07",
-      "type": "forest-path",
-      "distanceKm": 24.44
-    },
-    {
-      "from": "goldwueste-wp-07",
-      "to": "goldwueste-wp-08",
-      "type": "main-road",
-      "distanceKm": 24.44
-    },
-    {
-      "from": "goldwueste-wp-08",
-      "to": "goldwueste-wp-09",
-      "type": "main-road",
-      "distanceKm": 24.44
-    },
-    {
-      "from": "goldwueste-wp-00",
-      "to": "goldwueste-village-0",
-      "type": "side-road",
-      "distanceKm": 1.16,
-      "optional": true,
-      "secret": false
+      "distanceKm": 55
     },
     {
       "from": "goldwueste-wp-01",
-      "to": "goldwueste-bridge-1",
-      "type": "hidden-path",
-      "distanceKm": 2.47,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "goldwueste-bridge-1",
       "to": "goldwueste-wp-03",
-      "type": "shortcut",
-      "distanceKm": 3.59,
+      "type": "optional-trail",
+      "distanceKm": 48.4,
       "optional": true
     },
     {
       "from": "goldwueste-wp-02",
-      "to": "goldwueste-ruin-2",
-      "type": "mountain-trail",
-      "distanceKm": 2.36,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "goldwueste-wp-03",
-      "to": "goldwueste-cave-3",
-      "type": "river-crossing",
-      "distanceKm": 3.7,
-      "optional": false,
-      "secret": true
-    },
-    {
-      "from": "goldwueste-wp-04",
-      "to": "goldwueste-temple-4",
-      "type": "side-road",
-      "distanceKm": 0.97,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "goldwueste-temple-4",
-      "to": "goldwueste-wp-06",
-      "type": "shortcut",
-      "distanceKm": 3.5,
-      "optional": true
-    },
-    {
-      "from": "goldwueste-wp-05",
-      "to": "goldwueste-lookout-5",
+      "to": "goldwueste-wp-03",
       "type": "hidden-path",
-      "distanceKm": 2.08,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "goldwueste-wp-06",
-      "to": "goldwueste-camp-6",
-      "type": "mountain-trail",
-      "distanceKm": 1.95,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "goldwueste-wp-07",
-      "to": "goldwueste-shrine-7",
-      "type": "river-crossing",
-      "distanceKm": 2.19,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "goldwueste-shrine-7",
-      "to": "goldwueste-wp-09",
-      "type": "shortcut",
-      "distanceKm": 4.16,
-      "optional": true
-    },
-    {
-      "from": "goldwueste-wp-08",
-      "to": "goldwueste-dungeon-8",
-      "type": "side-road",
-      "distanceKm": 0.89,
-      "optional": true,
+      "distanceKm": 39.6,
       "secret": true
-    },
-    {
-      "from": "goldwueste-wp-08",
-      "to": "goldwueste-boss-9",
-      "type": "hidden-path",
-      "distanceKm": 2,
-      "optional": false,
-      "secret": false
     }
   ],
   "quests": [
@@ -383,8 +221,8 @@
     {
       "id": "goldwueste-quest-3",
       "title": "Erkunde die Gegend um Goldwüste Mondtempel.",
-      "targetPlaceId": "goldwueste-temple-4",
-      "targetKm": 850,
+      "targetPlaceId": "goldwueste-cave-3",
+      "targetKm": 830,
       "xpReward": 355,
       "type": "npc",
       "description": "Regionsquest in Goldwüste: Sand, Wind und Ruinen."
@@ -392,8 +230,8 @@
     {
       "id": "goldwueste-quest-4",
       "title": "Suche den Einsiedler nahe Goldwüste Jägerlager.",
-      "targetPlaceId": "goldwueste-camp-6",
-      "targetKm": 890,
+      "targetPlaceId": "goldwueste-lookout-5",
+      "targetKm": 870,
       "xpReward": 370,
       "type": "boss",
       "description": "Regionsquest in Goldwüste: Sand, Wind und Ruinen."
@@ -401,8 +239,8 @@
     {
       "id": "goldwueste-quest-5",
       "title": "Besiege den Wächter bei Goldwüste Tiefer Dungeon.",
-      "targetPlaceId": "goldwueste-dungeon-8",
-      "targetKm": 930,
+      "targetPlaceId": "goldwueste-camp-6",
+      "targetKm": 890,
       "xpReward": 385,
       "type": "collect",
       "description": "Regionsquest in Goldwüste: Sand, Wind und Ruinen."
@@ -410,8 +248,8 @@
     {
       "id": "goldwueste-quest-6",
       "title": "Hole das Artefakt aus Goldwüste Grenzdorf.",
-      "targetPlaceId": "goldwueste-village-0",
-      "targetKm": 770,
+      "targetPlaceId": "goldwueste-dungeon-8",
+      "targetKm": 930,
       "xpReward": 400,
       "type": "travel",
       "description": "Regionsquest in Goldwüste: Sand, Wind und Ruinen."
@@ -422,29 +260,29 @@
       "id": "goldwueste-npc-1",
       "name": "Mira",
       "role": "Händlerin",
-      "placeId": "goldwueste-cave-3",
-      "visibleAtKm": 830
+      "placeId": "goldwueste-village-0",
+      "visibleAtKm": 770
     },
     {
       "id": "goldwueste-npc-2",
       "name": "Torven",
       "role": "Wanderer",
-      "placeId": "goldwueste-camp-6",
-      "visibleAtKm": 890
+      "placeId": "goldwueste-bridge-1",
+      "visibleAtKm": 790
     },
     {
       "id": "goldwueste-npc-3",
       "name": "Elyra",
       "role": "Questgeberin",
-      "placeId": "goldwueste-boss-9",
-      "visibleAtKm": 950
+      "placeId": "goldwueste-ruin-2",
+      "visibleAtKm": 810
     },
     {
       "id": "goldwueste-npc-4",
       "name": "Brann",
       "role": "Schmied",
-      "placeId": "goldwueste-ruin-2",
-      "visibleAtKm": 810
+      "placeId": "goldwueste-cave-3",
+      "visibleAtKm": 830
     }
   ],
   "collectibles": [
@@ -452,41 +290,41 @@
       "id": "goldwueste-collect-1",
       "name": "Kräuterbund",
       "type": "herb",
-      "x": 48.2,
-      "y": 28.4,
-      "visibleAtKm": 930.29
+      "x": 48,
+      "y": 63,
+      "visibleAtKm": 786.67
     },
     {
       "id": "goldwueste-collect-2",
       "name": "Alte Schriftrolle",
       "type": "scroll",
-      "x": 64.4,
-      "y": 30.1,
-      "visibleAtKm": 870.51
+      "x": 43,
+      "y": 52,
+      "visibleAtKm": 823.33
     },
     {
       "id": "goldwueste-collect-3",
       "name": "Kristallsplitter",
       "type": "crystal",
-      "x": 68.3,
-      "y": 20.2,
-      "visibleAtKm": 831.31
+      "x": 66,
+      "y": 26,
+      "visibleAtKm": 860
     },
     {
       "id": "goldwueste-collect-4",
       "name": "Reliktfragment",
       "type": "relic",
-      "x": 59.3,
-      "y": 69,
-      "visibleAtKm": 794.24
+      "x": 58,
+      "y": 20,
+      "visibleAtKm": 896.67
     },
     {
       "id": "goldwueste-collect-5",
       "name": "Goldversteck",
       "type": "gold",
-      "x": 12.3,
-      "y": 41.9,
-      "visibleAtKm": 885.52
+      "x": 49,
+      "y": 76,
+      "visibleAtKm": 933.33
     }
   ],
   "dynamicEvents": [

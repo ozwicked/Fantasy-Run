@@ -6,7 +6,7 @@ import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import './styles/app.css';
 import { api } from './services/api';
-import type { ActivityInput, RegionIndex, RegionMapData, RegionMeta, RegionNode, WorldState } from './types';
+import type { ActivityInput, RegionCollectible, RegionDynamicEvent, RegionIndex, RegionMapData, RegionMeta, RegionNode, RegionPlace, RegionQuest, WorldState } from './types';
 
 type Toast = { title: string; body: string };
 
@@ -16,6 +16,8 @@ function App() {
   const [state, setState] = useState<WorldState | null>(null);
   const [regionIndex, setRegionIndex] = useState<RegionIndex | null>(null);
   const [activeRegion, setActiveRegion] = useState<RegionMapData | null>(null);
+  const [editorEnabled, setEditorEnabled] = useState(false);
+  const [editorPoint, setEditorPoint] = useState<{x:number;y:number} | null>(null);
   const [loading, setLoading] = useState(true);
   const [toast, setToast] = useState<Toast | null>(null);
   const [mode, setMode] = useState<ActivityInput['mode']>('indoor');
@@ -114,8 +116,9 @@ function App() {
 
       <section id="map" className="map-layout wide-map-layout">
         <div className="panel fantasy-map region-map-panel">
-          <div className="section-title"><Compass/><div><h2>{activeRegion.name}: Gebietskarte</h2><p>{activeRegion.description}</p></div></div>
-          <RegionMap region={activeRegion} progressKm={state.progress.totalKm}/>
+          <div className="section-title map-title-row"><Compass/><div><h2>{activeRegion.name}: Gebietskarte</h2><p>{activeRegion.description}</p></div><button className={`editor-toggle ${editorEnabled ? 'active' : ''}`} onClick={() => setEditorEnabled(v => !v)}>{editorEnabled ? 'Editor aktiv' : 'Editor öffnen'}</button></div>
+          <RegionMap region={activeRegion} progressKm={state.progress.totalKm} editorMode={editorEnabled} onRegionChange={setActiveRegion} onEditorPoint={setEditorPoint}/>
+          {editorEnabled && <RegionEditorPanel region={activeRegion} clickPoint={editorPoint} onChange={setActiveRegion}/>} 
         </div>
         <div className="panel timeline">
           <h3>Eldria-Reise</h3>
@@ -210,7 +213,7 @@ function RegionQuestCard({quest,progressKm}:{quest:any; progressKm:number}) { co
 function iconFor(type:string){ const map:Record<string,string>={village:'🏘️',bridge:'🌉',ruin:'🏚️',cave:'🕳️',temple:'🛕',lookout:'🔭',camp:'⛺',shrine:'✨',dungeon:'▣',boss:'🐉',Hafen:'⚓',Mine:'⛏️',Stadt:'🏙️'}; return map[type] ?? '📍'; }
 function eventIcon(kind:string){ return ({merchant:'🧳',wanderer:'🚶',monster:'👹',weather:'⛈️',treasure:'💰'} as Record<string,string>)[kind] ?? '✨'; }
 
-type RegionMarkerKind = 'hero' | 'quest' | 'event' | 'place' | 'npc' | 'collectible' | 'fog';
+type RegionMarkerKind = 'hero' | 'quest' | 'event' | 'place' | 'npc' | 'collectible' | 'route-node' | 'fog';
 type RegionMarker = {
   id: string;
   kind: RegionMarkerKind;
@@ -223,7 +226,7 @@ type RegionMarker = {
   meta?: string;
 };
 
-function RegionMap({region, progressKm}:{region:RegionMapData; progressKm:number}) {
+function RegionMap({region, progressKm, editorMode = false, onRegionChange, onEditorPoint}:{region:RegionMapData; progressKm:number; editorMode?: boolean; onRegionChange?: (region: RegionMapData) => void; onEditorPoint?: (point:{x:number;y:number}) => void}) {
   const elRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<L.Map | null>(null);
   const [selected, setSelected] = useState<RegionMarker | null>(null);
@@ -272,6 +275,7 @@ function RegionMap({region, progressKm}:{region:RegionMapData; progressKm:number
       place: L.layerGroup().addTo(map),
       npc: L.layerGroup().addTo(map),
       collectible: L.layerGroup().addTo(map),
+      'route-node': L.layerGroup().addTo(map),
       fog: L.layerGroup().addTo(map),
     };
 
@@ -290,6 +294,35 @@ function RegionMap({region, progressKm}:{region:RegionMapData; progressKm:number
       leafletMarker.on('click', () => setSelected(displayMarker));
     }
 
+
+    if (editorMode) {
+      map.on('click', (event: L.LeafletMouseEvent) => {
+        const point = fromLatLng(event.latlng, width, height);
+        onEditorPoint?.(point);
+        setSelected({ id: 'editor-click', kind: 'route-node', title: 'Editor-Position', description: `x ${point.x.toFixed(1)} %, y ${point.y.toFixed(1)} %. Nutze das Editor-Panel zum Hinzufügen.`, x: point.x, y: point.y, visibleAtKm: region.startKm, icon: '✚', meta: 'Klickposition' });
+      });
+      const addHandle = (item: RegionNode | RegionPlace | RegionCollectible, kind: 'route-node' | 'place' | 'collectible', index?: number) => {
+        const handle = L.marker(toLatLng(item.x, item.y, width, height), {
+          draggable: true,
+          icon: L.divIcon({
+            className: `region-div-marker editor-handle ${kind}`,
+            html: `<span>${kind === 'route-node' ? String((index ?? 0) + 1) : kind === 'place' ? '📍' : '💎'}</span>`,
+            iconSize: [30, 30],
+            iconAnchor: [15, 15],
+          }),
+        }).addTo(layerGroups[kind]);
+        handle.bindTooltip(`${kind === 'route-node' ? 'Wegpunkt' : kind === 'place' ? 'Ort' : 'Sammelobjekt'}: ${item.name}<br>Ziehen zum Anpassen`, { direction: 'top', className: 'world-map-tooltip' });
+        handle.on('dragend', () => {
+          const nextPoint = fromLatLng(handle.getLatLng(), width, height);
+          onEditorPoint?.(nextPoint);
+          onRegionChange?.(moveEditorItem(region, kind, item.id, nextPoint));
+        });
+      };
+      region.nodes.forEach((node, idx) => addHandle(node, 'route-node', idx));
+      region.places.forEach(place => addHandle(place, 'place'));
+      region.collectibles.forEach(item => addHandle(item, 'collectible'));
+    }
+
     const overlays: Record<string, L.Layer> = {
       'Wege & Kreuzungen': pathLayer,
       'Quests': layerGroups.quest,
@@ -297,6 +330,7 @@ function RegionMap({region, progressKm}:{region:RegionMapData; progressKm:number
       'Orte': layerGroups.place,
       'NPCs': layerGroups.npc,
       'Sammelobjekte': layerGroups.collectible,
+      'Editor-Wegpunkte': layerGroups['route-node'],
       'Fog of War': layerGroups.fog,
       'Held': layerGroups.hero,
     };
@@ -305,7 +339,7 @@ function RegionMap({region, progressKm}:{region:RegionMapData; progressKm:number
     if (heroNode) map.panTo(toLatLng(heroNode.x, heroNode.y, width, height), { animate: false });
     setSelected(markers.find(m => m.kind === 'hero') ?? markers[0] ?? null);
     return () => { map.remove(); mapRef.current = null; };
-  }, [region, progressKm, markers, heroNode]);
+  }, [region, progressKm, markers, heroNode, editorMode, onRegionChange, onEditorPoint]);
 
   return <div className="region-map-shell">
     <div className="region-leaflet" ref={elRef} role="application" aria-label={`${region.name} als zoombare Gebietskarte mit Quests, Events und Orten`} />
@@ -314,11 +348,12 @@ function RegionMap({region, progressKm}:{region:RegionMapData; progressKm:number
       <p>{selected?.description ?? 'Klicke auf Quests, Events, Orte, NPCs oder Sammelobjekte in der Karte.'}</p>
       {selected?.meta && <small>{selected.meta}</small>}
     </aside>
-    <div className="map-legend"><span>🧭 Google-Maps-artig zoomen & ziehen</span><span>⚔️ Quests</span><span>✨ Events</span><span>🧑 NPCs</span><span>💎 Sammelobjekte</span><span>🌫 Fog of War</span></div>
+    <div className="map-legend"><span>🧭 Google-Maps-artig zoomen & ziehen</span><span>⚔️ Quests</span><span>✨ Events</span><span>🧑 NPCs</span><span>💎 Sammelobjekte</span><span>🌫 Fog of War</span>{editorMode && <span>✚ Editor: Karte klicken, Marker ziehen</span>}</div>
   </div>
 }
 
 function toLatLng(x: number, y: number, width = 1200, height = 700): [number, number] { return [height * y / 100, width * x / 100]; }
+function fromLatLng(latlng: L.LatLng, width = 1200, height = 700): {x:number;y:number} { return { x: Math.max(0, Math.min(100, latlng.lng / width * 100)), y: Math.max(0, Math.min(100, latlng.lat / height * 100)) }; }
 
 function nearestRoutePoint(region: RegionMapData, absoluteKm: number) {
   const all = [...region.nodes, ...region.places];
@@ -348,6 +383,67 @@ function buildRegionMarkers(region: RegionMapData, progressKm: number, heroNode:
     markers.push({ id: event.id, kind: 'event', title: event.title, description: event.description, x: near.x + (idx % 2 ? -3 : 3), y: near.y + (idx % 3 - 1) * 2.2, visibleAtKm: event.minKm, icon: eventIcon(event.kind), meta: `${event.kind} · ab ${event.minKm} km` });
   });
   return markers;
+}
+
+
+function moveEditorItem(region: RegionMapData, kind: 'route-node' | 'place' | 'collectible', id: string, point: {x:number;y:number}): RegionMapData {
+  const update = <T extends {id:string;x:number;y:number}>(items:T[]) => items.map(item => item.id === id ? { ...item, x: round1(point.x), y: round1(point.y) } : item);
+  if (kind === 'route-node') return { ...region, nodes: update(region.nodes) };
+  if (kind === 'place') return { ...region, places: update(region.places) };
+  return { ...region, collectibles: update(region.collectibles) };
+}
+function round1(value:number){ return Math.round(value * 10) / 10; }
+function nextRegionKm(region: RegionMapData, index: number, total: number) { return round1(region.startKm + (region.recommendedKm * index / Math.max(1, total))); }
+function makeId(prefix:string, existing:{id:string}[]) { let i = existing.length + 1; let id = `${prefix}-${String(i).padStart(2,'0')}`; const used = new Set(existing.map(x => x.id)); while (used.has(id)) id = `${prefix}-${String(++i).padStart(2,'0')}`; return id; }
+function downloadRegionJson(region: RegionMapData) {
+  const blob = new Blob([`${JSON.stringify(region, null, 2)}\n`], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `${region.slug}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+function RegionEditorPanel({ region, clickPoint, onChange }: { region: RegionMapData; clickPoint: {x:number;y:number} | null; onChange: (region: RegionMapData) => void }) {
+  const point = clickPoint ?? region.nodes.at(-1) ?? { x: 50, y: 50 };
+  const [jsonDraft, setJsonDraft] = useState('');
+  useEffect(() => { setJsonDraft(JSON.stringify(region, null, 2)); }, [region]);
+  const addRouteNode = () => {
+    const id = makeId(`${region.slug}-wp`, region.nodes);
+    const km = nextRegionKm(region, region.nodes.length, Math.max(1, region.nodes.length));
+    const node: RegionNode = { id, name: `${region.name} Wegpunkt ${region.nodes.length + 1}`, type: 'waypoint', x: round1(point.x), y: round1(point.y), km, visibleAtKm: km };
+    const previous = region.nodes.at(-1);
+    const connections = previous ? [...region.connections, { from: previous.id, to: id, type: 'main-road', distanceKm: round1(region.recommendedKm / Math.max(1, region.nodes.length)) }] : region.connections;
+    onChange({ ...region, nodes: [...region.nodes, node], connections });
+  };
+  const addPlace = () => {
+    const id = makeId(`${region.slug}-place`, region.places);
+    const km = nearestRoutePoint(region, region.startKm + region.recommendedKm / 2)?.km ?? region.startKm;
+    const place: RegionPlace = { id, name: `${region.name} Neuer Ort`, type: 'camp', x: round1(point.x), y: round1(point.y), km, visibleAtKm: km, description: 'Im Editor hinzugefügter Ort. Namen, Typ und Beschreibung später im JSON verfeinern.' };
+    onChange({ ...region, places: [...region.places, place] });
+  };
+  const addQuest = () => {
+    const target = region.places.at(-1) ?? region.places[0];
+    const id = makeId(`${region.slug}-quest`, region.quests);
+    const quest: RegionQuest = { id, title: `${region.name}: Neue Quest`, targetPlaceId: target?.id ?? region.nodes.at(-1)?.id ?? '', targetKm: target?.km ?? region.endKm, xpReward: 125, type: 'side', description: 'Im Editor hinzugefügte Quest. Zielort kann im JSON angepasst werden.' };
+    onChange({ ...region, quests: [...region.quests, quest] });
+  };
+  const addEvent = () => {
+    const id = makeId(`${region.slug}-event`, region.dynamicEvents);
+    const event: RegionDynamicEvent = { id, kind: 'wanderer', title: `${region.name}: Neues Ereignis`, minKm: nearestRoutePoint(region, region.startKm + region.recommendedKm / 2)?.km ?? region.startKm, description: 'Im Editor hinzugefügtes dynamisches Ereignis.' };
+    onChange({ ...region, dynamicEvents: [...region.dynamicEvents, event] });
+  };
+  const applyJson = () => {
+    try { onChange(JSON.parse(jsonDraft) as RegionMapData); }
+    catch (error) { alert(`JSON konnte nicht übernommen werden: ${error instanceof Error ? error.message : String(error)}`); }
+  };
+  return <aside className="region-editor-panel">
+    <div className="editor-head"><div><b>🛠 Karten-Editor</b><p>Klicke in die Karte für eine Position. Ziehe nummerierte Wegpunkte/POIs direkt auf der Karte.</p></div><button onClick={() => downloadRegionJson(region)}>JSON herunterladen</button></div>
+    <div className="editor-stats"><span>Position: x {round1(point.x)} %, y {round1(point.y)} %</span><span>{region.nodes.length} Wegpunkte</span><span>{region.places.length} Orte</span><span>{region.quests.length} Quests</span><span>{region.dynamicEvents.length} Events</span></div>
+    <div className="editor-actions"><button onClick={addRouteNode}>+ Streckenpunkt</button><button onClick={addPlace}>+ Ort/POI</button><button onClick={addQuest}>+ Quest</button><button onClick={addEvent}>+ Event</button></div>
+    <details><summary>JSON direkt bearbeiten/importieren</summary><textarea value={jsonDraft} onChange={e => setJsonDraft(e.target.value)} spellCheck={false}/><button onClick={applyJson}>JSON übernehmen</button></details>
+    <ol className="route-node-list">{region.nodes.map((node, idx) => <li key={node.id}><b>{idx+1}. {node.name}</b><small>x {node.x} · y {node.y} · {node.km} km</small></li>)}</ol>
+  </aside>;
 }
 
 createRoot(document.getElementById('root')!).render(<App />);

@@ -13,91 +13,46 @@
   "nodes": [
     {
       "id": "drachenpass-wp-00",
-      "name": "Drachenpass Wegstein 1",
+      "name": "Drachenpass Route 1",
       "type": "waypoint",
-      "x": 7.5,
-      "y": 40,
+      "x": 20,
+      "y": 70,
       "km": 1550,
       "visibleAtKm": 1550
     },
     {
       "id": "drachenpass-wp-01",
-      "name": "Drachenpass Wegstein 2",
+      "name": "Drachenpass Route 2",
       "type": "waypoint",
-      "x": 17.4,
-      "y": 57.6,
-      "km": 1592.22,
-      "visibleAtKm": 1592.22
+      "x": 31,
+      "y": 58,
+      "km": 1645,
+      "visibleAtKm": 1645
     },
     {
       "id": "drachenpass-wp-02",
-      "name": "Drachenpass Wegstein 3",
+      "name": "Drachenpass Route 3",
       "type": "waypoint",
-      "x": 25.9,
-      "y": 71.5,
-      "km": 1634.44,
-      "visibleAtKm": 1634.44
+      "x": 42,
+      "y": 47,
+      "km": 1740,
+      "visibleAtKm": 1740
     },
     {
       "id": "drachenpass-wp-03",
-      "name": "Drachenpass Wegstein 4",
+      "name": "Drachenpass Route 4",
       "type": "waypoint",
-      "x": 36,
-      "y": 68.2,
-      "km": 1676.67,
-      "visibleAtKm": 1676.67
+      "x": 53,
+      "y": 36,
+      "km": 1835,
+      "visibleAtKm": 1835
     },
     {
       "id": "drachenpass-wp-04",
-      "name": "Drachenpass Wegstein 5",
+      "name": "Drachenpass Route 5",
       "type": "waypoint",
-      "x": 46.3,
-      "y": 52.7,
-      "km": 1718.89,
-      "visibleAtKm": 1718.89
-    },
-    {
-      "id": "drachenpass-wp-05",
-      "name": "Drachenpass Wegstein 6",
-      "type": "waypoint",
-      "x": 50.8,
-      "y": 41.2,
-      "km": 1761.11,
-      "visibleAtKm": 1761.11
-    },
-    {
-      "id": "drachenpass-wp-06",
-      "name": "Drachenpass Wegstein 7",
-      "type": "waypoint",
-      "x": 64.4,
-      "y": 37,
-      "km": 1803.33,
-      "visibleAtKm": 1803.33
-    },
-    {
-      "id": "drachenpass-wp-07",
-      "name": "Drachenpass Wegstein 8",
-      "type": "waypoint",
-      "x": 72.6,
-      "y": 40.8,
-      "km": 1845.56,
-      "visibleAtKm": 1845.56
-    },
-    {
-      "id": "drachenpass-wp-08",
-      "name": "Drachenpass Wegstein 9",
-      "type": "waypoint",
-      "x": 78.5,
-      "y": 59.2,
-      "km": 1887.78,
-      "visibleAtKm": 1887.78
-    },
-    {
-      "id": "drachenpass-wp-09",
-      "name": "Drachenpass Wegstein 10",
-      "type": "waypoint",
-      "x": 87.7,
-      "y": 70.3,
+      "x": 63,
+      "y": 24,
       "km": 1930,
       "visibleAtKm": 1930
     }
@@ -107,8 +62,8 @@
       "id": "drachenpass-village-0",
       "name": "Drachenpass Grenzdorf",
       "type": "village",
-      "x": 5,
-      "y": 36.1,
+      "x": 20,
+      "y": 58.6,
       "km": 1584.55,
       "visibleAtKm": 1584.55,
       "description": "Grenzdorf in Drachenpass: Gefährliche Wege."
@@ -117,8 +72,8 @@
       "id": "drachenpass-bridge-1",
       "name": "Drachenpass Alte Brücke",
       "type": "bridge",
-      "x": 13.2,
-      "y": 67.4,
+      "x": 32,
+      "y": 66.3,
       "km": 1619.09,
       "visibleAtKm": 1619.09,
       "description": "Alte Brücke in Drachenpass: Gefährliche Wege."
@@ -127,8 +82,8 @@
       "id": "drachenpass-ruin-2",
       "name": "Drachenpass Verfallene Ruine",
       "type": "ruin",
-      "x": 33.9,
-      "y": 59.8,
+      "x": 27,
+      "y": 59,
       "km": 1653.64,
       "visibleAtKm": 1653.64,
       "description": "Verfallene Ruine in Drachenpass: Gefährliche Wege."
@@ -137,8 +92,8 @@
       "id": "drachenpass-cave-3",
       "name": "Drachenpass Versteckte Höhle",
       "type": "cave",
-      "x": 36.5,
-      "y": 75.6,
+      "x": 41,
+      "y": 47,
       "km": 1688.18,
       "visibleAtKm": 1688.18,
       "description": "Versteckte Höhle in Drachenpass: Gefährliche Wege."
@@ -147,8 +102,8 @@
       "id": "drachenpass-temple-4",
       "name": "Drachenpass Mondtempel",
       "type": "temple",
-      "x": 35.1,
-      "y": 66.9,
+      "x": 38,
+      "y": 39,
       "km": 1722.73,
       "visibleAtKm": 1722.73,
       "description": "Mondtempel in Drachenpass: Gefährliche Wege."
@@ -157,8 +112,8 @@
       "id": "drachenpass-lookout-5",
       "name": "Drachenpass Aussichtspunkt",
       "type": "lookout",
-      "x": 52.4,
-      "y": 39.5,
+      "x": 51,
+      "y": 46,
       "km": 1757.27,
       "visibleAtKm": 1757.27,
       "description": "Aussichtspunkt in Drachenpass: Gefährliche Wege."
@@ -167,8 +122,8 @@
       "id": "drachenpass-camp-6",
       "name": "Drachenpass Jägerlager",
       "type": "camp",
-      "x": 62.1,
-      "y": 49.9,
+      "x": 41,
+      "y": 48,
       "km": 1791.82,
       "visibleAtKm": 1791.82,
       "description": "Jägerlager in Drachenpass: Gefährliche Wege."
@@ -177,8 +132,8 @@
       "id": "drachenpass-shrine-7",
       "name": "Drachenpass Wegschrein",
       "type": "shrine",
-      "x": 73.3,
-      "y": 38.9,
+      "x": 56,
+      "y": 47,
       "km": 1826.36,
       "visibleAtKm": 1826.36,
       "description": "Wegschrein in Drachenpass: Gefährliche Wege."
@@ -187,8 +142,8 @@
       "id": "drachenpass-dungeon-8",
       "name": "Drachenpass Tiefer Dungeon",
       "type": "dungeon",
-      "x": 89.4,
-      "y": 49.1,
+      "x": 63.7,
+      "y": 28.7,
       "km": 1860.91,
       "visibleAtKm": 1860.91,
       "description": "Tiefer Dungeon in Drachenpass: Gefährliche Wege."
@@ -197,8 +152,8 @@
       "id": "drachenpass-boss-9",
       "name": "Drachenpass Gebietswächter",
       "type": "boss",
-      "x": 86.8,
-      "y": 83.9,
+      "x": 51.4,
+      "y": 26.4,
       "km": 1895.45,
       "visibleAtKm": 1895.45,
       "description": "Gebietswächter in Drachenpass: Gefährliche Wege."
@@ -208,157 +163,40 @@
     {
       "from": "drachenpass-wp-00",
       "to": "drachenpass-wp-01",
-      "type": "forest-path",
-      "distanceKm": 42.22
+      "type": "main-road",
+      "distanceKm": 95
     },
     {
       "from": "drachenpass-wp-01",
       "to": "drachenpass-wp-02",
       "type": "main-road",
-      "distanceKm": 42.22
+      "distanceKm": 95
     },
     {
       "from": "drachenpass-wp-02",
       "to": "drachenpass-wp-03",
       "type": "main-road",
-      "distanceKm": 42.22
+      "distanceKm": 95
     },
     {
       "from": "drachenpass-wp-03",
       "to": "drachenpass-wp-04",
-      "type": "forest-path",
-      "distanceKm": 42.22
-    },
-    {
-      "from": "drachenpass-wp-04",
-      "to": "drachenpass-wp-05",
       "type": "main-road",
-      "distanceKm": 42.22
-    },
-    {
-      "from": "drachenpass-wp-05",
-      "to": "drachenpass-wp-06",
-      "type": "main-road",
-      "distanceKm": 42.22
-    },
-    {
-      "from": "drachenpass-wp-06",
-      "to": "drachenpass-wp-07",
-      "type": "forest-path",
-      "distanceKm": 42.22
-    },
-    {
-      "from": "drachenpass-wp-07",
-      "to": "drachenpass-wp-08",
-      "type": "main-road",
-      "distanceKm": 42.22
-    },
-    {
-      "from": "drachenpass-wp-08",
-      "to": "drachenpass-wp-09",
-      "type": "main-road",
-      "distanceKm": 42.22
-    },
-    {
-      "from": "drachenpass-wp-00",
-      "to": "drachenpass-village-0",
-      "type": "side-road",
-      "distanceKm": 3.28,
-      "optional": true,
-      "secret": false
+      "distanceKm": 95
     },
     {
       "from": "drachenpass-wp-01",
-      "to": "drachenpass-bridge-1",
-      "type": "hidden-path",
-      "distanceKm": 3.09,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "drachenpass-bridge-1",
       "to": "drachenpass-wp-03",
-      "type": "shortcut",
-      "distanceKm": 3.98,
+      "type": "optional-trail",
+      "distanceKm": 83.6,
       "optional": true
     },
     {
       "from": "drachenpass-wp-02",
-      "to": "drachenpass-ruin-2",
-      "type": "mountain-trail",
-      "distanceKm": 1.07,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "drachenpass-wp-03",
-      "to": "drachenpass-cave-3",
-      "type": "river-crossing",
-      "distanceKm": 2.75,
-      "optional": false,
-      "secret": true
-    },
-    {
-      "from": "drachenpass-wp-04",
-      "to": "drachenpass-temple-4",
-      "type": "side-road",
-      "distanceKm": 2.22,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "drachenpass-temple-4",
-      "to": "drachenpass-wp-06",
-      "type": "shortcut",
-      "distanceKm": 4.49,
-      "optional": true
-    },
-    {
-      "from": "drachenpass-wp-05",
-      "to": "drachenpass-lookout-5",
+      "to": "drachenpass-wp-03",
       "type": "hidden-path",
-      "distanceKm": 3.72,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "drachenpass-wp-06",
-      "to": "drachenpass-camp-6",
-      "type": "mountain-trail",
-      "distanceKm": 1.86,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "drachenpass-wp-07",
-      "to": "drachenpass-shrine-7",
-      "type": "river-crossing",
-      "distanceKm": 3.19,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "drachenpass-shrine-7",
-      "to": "drachenpass-wp-09",
-      "type": "shortcut",
-      "distanceKm": 2.27,
-      "optional": true
-    },
-    {
-      "from": "drachenpass-wp-08",
-      "to": "drachenpass-dungeon-8",
-      "type": "side-road",
-      "distanceKm": 1.9,
-      "optional": true,
+      "distanceKm": 68.4,
       "secret": true
-    },
-    {
-      "from": "drachenpass-wp-08",
-      "to": "drachenpass-boss-9",
-      "type": "hidden-path",
-      "distanceKm": 2.9,
-      "optional": false,
-      "secret": false
     }
   ],
   "quests": [
@@ -383,8 +221,8 @@
     {
       "id": "drachenpass-quest-3",
       "title": "Erkunde die Gegend um Drachenpass Mondtempel.",
-      "targetPlaceId": "drachenpass-temple-4",
-      "targetKm": 1722.73,
+      "targetPlaceId": "drachenpass-cave-3",
+      "targetKm": 1688.18,
       "xpReward": 430,
       "type": "npc",
       "description": "Regionsquest in Drachenpass: Gefährliche Wege."
@@ -392,8 +230,8 @@
     {
       "id": "drachenpass-quest-4",
       "title": "Suche den Einsiedler nahe Drachenpass Jägerlager.",
-      "targetPlaceId": "drachenpass-camp-6",
-      "targetKm": 1791.82,
+      "targetPlaceId": "drachenpass-lookout-5",
+      "targetKm": 1757.27,
       "xpReward": 445,
       "type": "boss",
       "description": "Regionsquest in Drachenpass: Gefährliche Wege."
@@ -401,8 +239,8 @@
     {
       "id": "drachenpass-quest-5",
       "title": "Besiege den Wächter bei Drachenpass Tiefer Dungeon.",
-      "targetPlaceId": "drachenpass-dungeon-8",
-      "targetKm": 1860.91,
+      "targetPlaceId": "drachenpass-camp-6",
+      "targetKm": 1791.82,
       "xpReward": 460,
       "type": "collect",
       "description": "Regionsquest in Drachenpass: Gefährliche Wege."
@@ -410,8 +248,8 @@
     {
       "id": "drachenpass-quest-6",
       "title": "Hole das Artefakt aus Drachenpass Grenzdorf.",
-      "targetPlaceId": "drachenpass-village-0",
-      "targetKm": 1584.55,
+      "targetPlaceId": "drachenpass-dungeon-8",
+      "targetKm": 1860.91,
       "xpReward": 475,
       "type": "travel",
       "description": "Regionsquest in Drachenpass: Gefährliche Wege."
@@ -422,29 +260,29 @@
       "id": "drachenpass-npc-1",
       "name": "Mira",
       "role": "Händlerin",
-      "placeId": "drachenpass-cave-3",
-      "visibleAtKm": 1688.18
+      "placeId": "drachenpass-village-0",
+      "visibleAtKm": 1584.55
     },
     {
       "id": "drachenpass-npc-2",
       "name": "Torven",
       "role": "Wanderer",
-      "placeId": "drachenpass-camp-6",
-      "visibleAtKm": 1791.82
+      "placeId": "drachenpass-bridge-1",
+      "visibleAtKm": 1619.09
     },
     {
       "id": "drachenpass-npc-3",
       "name": "Elyra",
       "role": "Questgeberin",
-      "placeId": "drachenpass-boss-9",
-      "visibleAtKm": 1895.45
+      "placeId": "drachenpass-ruin-2",
+      "visibleAtKm": 1653.64
     },
     {
       "id": "drachenpass-npc-4",
       "name": "Brann",
       "role": "Schmied",
-      "placeId": "drachenpass-ruin-2",
-      "visibleAtKm": 1653.64
+      "placeId": "drachenpass-cave-3",
+      "visibleAtKm": 1688.18
     }
   ],
   "collectibles": [
@@ -452,41 +290,41 @@
       "id": "drachenpass-collect-1",
       "name": "Kräuterbund",
       "type": "herb",
-      "x": 82.2,
-      "y": 69.5,
-      "visibleAtKm": 1650.27
+      "x": 37,
+      "y": 66,
+      "visibleAtKm": 1613.33
     },
     {
       "id": "drachenpass-collect-2",
       "name": "Alte Schriftrolle",
       "type": "scroll",
-      "x": 13.5,
-      "y": 81.7,
-      "visibleAtKm": 1761.5
+      "x": 36,
+      "y": 56,
+      "visibleAtKm": 1676.67
     },
     {
       "id": "drachenpass-collect-3",
       "name": "Kristallsplitter",
       "type": "crystal",
-      "x": 56.6,
-      "y": 63.4,
-      "visibleAtKm": 1892.63
+      "x": 61,
+      "y": 28,
+      "visibleAtKm": 1740
     },
     {
       "id": "drachenpass-collect-4",
       "name": "Reliktfragment",
       "type": "relic",
-      "x": 69.1,
-      "y": 56.8,
-      "visibleAtKm": 1735.07
+      "x": 55,
+      "y": 17,
+      "visibleAtKm": 1803.33
     },
     {
       "id": "drachenpass-collect-5",
       "name": "Goldversteck",
       "type": "gold",
-      "x": 65.9,
-      "y": 65.8,
-      "visibleAtKm": 1770.53
+      "x": 26,
+      "y": 78,
+      "visibleAtKm": 1866.67
     }
   ],
   "dynamicEvents": [

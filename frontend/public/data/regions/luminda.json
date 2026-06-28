@@ -13,91 +13,46 @@
   "nodes": [
     {
       "id": "luminda-wp-00",
-      "name": "Luminda Wegstein 1",
+      "name": "Luminda Route 1",
       "type": "waypoint",
-      "x": 6.7,
-      "y": 59.2,
+      "x": 37,
+      "y": 71,
       "km": 1930,
       "visibleAtKm": 1930
     },
     {
       "id": "luminda-wp-01",
-      "name": "Luminda Wegstein 2",
+      "name": "Luminda Route 2",
       "type": "waypoint",
-      "x": 15.9,
-      "y": 76,
-      "km": 1980,
-      "visibleAtKm": 1980
+      "x": 43,
+      "y": 60,
+      "km": 2042.5,
+      "visibleAtKm": 2042.5
     },
     {
       "id": "luminda-wp-02",
-      "name": "Luminda Wegstein 3",
+      "name": "Luminda Route 3",
       "type": "waypoint",
-      "x": 24.7,
-      "y": 71.9,
-      "km": 2030,
-      "visibleAtKm": 2030
+      "x": 50,
+      "y": 51,
+      "km": 2155,
+      "visibleAtKm": 2155
     },
     {
       "id": "luminda-wp-03",
-      "name": "Luminda Wegstein 4",
+      "name": "Luminda Route 4",
       "type": "waypoint",
-      "x": 34.3,
-      "y": 53.8,
-      "km": 2080,
-      "visibleAtKm": 2080
+      "x": 58,
+      "y": 44,
+      "km": 2267.5,
+      "visibleAtKm": 2267.5
     },
     {
       "id": "luminda-wp-04",
-      "name": "Luminda Wegstein 5",
+      "name": "Luminda Route 5",
       "type": "waypoint",
-      "x": 45,
-      "y": 35,
-      "km": 2130,
-      "visibleAtKm": 2130
-    },
-    {
-      "id": "luminda-wp-05",
-      "name": "Luminda Wegstein 6",
-      "type": "waypoint",
-      "x": 54.8,
-      "y": 35.5,
-      "km": 2180,
-      "visibleAtKm": 2180
-    },
-    {
-      "id": "luminda-wp-06",
-      "name": "Luminda Wegstein 7",
-      "type": "waypoint",
-      "x": 60.8,
-      "y": 42.7,
-      "km": 2230,
-      "visibleAtKm": 2230
-    },
-    {
-      "id": "luminda-wp-07",
-      "name": "Luminda Wegstein 8",
-      "type": "waypoint",
-      "x": 71,
-      "y": 65.2,
-      "km": 2280,
-      "visibleAtKm": 2280
-    },
-    {
-      "id": "luminda-wp-08",
-      "name": "Luminda Wegstein 9",
-      "type": "waypoint",
-      "x": 82.1,
-      "y": 70.2,
-      "km": 2330,
-      "visibleAtKm": 2330
-    },
-    {
-      "id": "luminda-wp-09",
-      "name": "Luminda Wegstein 10",
-      "type": "waypoint",
-      "x": 88.2,
-      "y": 73,
+      "x": 66,
+      "y": 36,
       "km": 2380,
       "visibleAtKm": 2380
     }
@@ -107,8 +62,8 @@
       "id": "luminda-village-0",
       "name": "Luminda Grenzdorf",
       "type": "village",
-      "x": 5,
-      "y": 67.3,
+      "x": 35.2,
+      "y": 60,
       "km": 1970.91,
       "visibleAtKm": 1970.91,
       "description": "Grenzdorf in Luminda: Stadt der Gelehrten."
@@ -117,8 +72,8 @@
       "id": "luminda-bridge-1",
       "name": "Luminda Alte Brücke",
       "type": "bridge",
-      "x": 18.7,
-      "y": 82.2,
+      "x": 45.4,
+      "y": 68,
       "km": 2011.82,
       "visibleAtKm": 2011.82,
       "description": "Alte Brücke in Luminda: Stadt der Gelehrten."
@@ -127,8 +82,8 @@
       "id": "luminda-ruin-2",
       "name": "Luminda Verfallene Ruine",
       "type": "ruin",
-      "x": 28.5,
-      "y": 59.4,
+      "x": 38.6,
+      "y": 61.2,
       "km": 2052.73,
       "visibleAtKm": 2052.73,
       "description": "Verfallene Ruine in Luminda: Stadt der Gelehrten."
@@ -137,8 +92,8 @@
       "id": "luminda-cave-3",
       "name": "Luminda Versteckte Höhle",
       "type": "cave",
-      "x": 46,
-      "y": 63.2,
+      "x": 51.2,
+      "y": 49.9,
       "km": 2093.64,
       "visibleAtKm": 2093.64,
       "description": "Versteckte Höhle in Luminda: Stadt der Gelehrten."
@@ -147,8 +102,8 @@
       "id": "luminda-temple-4",
       "name": "Luminda Mondtempel",
       "type": "temple",
-      "x": 53.6,
-      "y": 41,
+      "x": 46.7,
+      "y": 42.6,
       "km": 2134.55,
       "visibleAtKm": 2134.55,
       "description": "Mondtempel in Luminda: Stadt der Gelehrten."
@@ -157,8 +112,8 @@
       "id": "luminda-lookout-5",
       "name": "Luminda Aussichtspunkt",
       "type": "lookout",
-      "x": 64.4,
-      "y": 36.2,
+      "x": 58.5,
+      "y": 50.7,
       "km": 2175.45,
       "visibleAtKm": 2175.45,
       "description": "Aussichtspunkt in Luminda: Stadt der Gelehrten."
@@ -167,8 +122,8 @@
       "id": "luminda-camp-6",
       "name": "Luminda Jägerlager",
       "type": "camp",
-      "x": 51,
-      "y": 36.1,
+      "x": 47.4,
+      "y": 54.2,
       "km": 2216.36,
       "visibleAtKm": 2216.36,
       "description": "Jägerlager in Luminda: Stadt der Gelehrten."
@@ -177,8 +132,8 @@
       "id": "luminda-shrine-7",
       "name": "Luminda Wegschrein",
       "type": "shrine",
-      "x": 65.5,
-      "y": 80.5,
+      "x": 61.3,
+      "y": 54.6,
       "km": 2257.27,
       "visibleAtKm": 2257.27,
       "description": "Wegschrein in Luminda: Stadt der Gelehrten."
@@ -187,8 +142,8 @@
       "id": "luminda-dungeon-8",
       "name": "Luminda Tiefer Dungeon",
       "type": "dungeon",
-      "x": 75.2,
-      "y": 55.5,
+      "x": 68.2,
+      "y": 37.8,
       "km": 2298.18,
       "visibleAtKm": 2298.18,
       "description": "Tiefer Dungeon in Luminda: Stadt der Gelehrten."
@@ -197,8 +152,8 @@
       "id": "luminda-boss-9",
       "name": "Luminda Gebietswächter",
       "type": "boss",
-      "x": 95,
-      "y": 82.8,
+      "x": 55.1,
+      "y": 36.9,
       "km": 2339.09,
       "visibleAtKm": 2339.09,
       "description": "Gebietswächter in Luminda: Stadt der Gelehrten."
@@ -208,157 +163,40 @@
     {
       "from": "luminda-wp-00",
       "to": "luminda-wp-01",
-      "type": "forest-path",
-      "distanceKm": 50
+      "type": "main-road",
+      "distanceKm": 112.5
     },
     {
       "from": "luminda-wp-01",
       "to": "luminda-wp-02",
       "type": "main-road",
-      "distanceKm": 50
+      "distanceKm": 112.5
     },
     {
       "from": "luminda-wp-02",
       "to": "luminda-wp-03",
       "type": "main-road",
-      "distanceKm": 50
+      "distanceKm": 112.5
     },
     {
       "from": "luminda-wp-03",
       "to": "luminda-wp-04",
-      "type": "forest-path",
-      "distanceKm": 50
-    },
-    {
-      "from": "luminda-wp-04",
-      "to": "luminda-wp-05",
       "type": "main-road",
-      "distanceKm": 50
-    },
-    {
-      "from": "luminda-wp-05",
-      "to": "luminda-wp-06",
-      "type": "main-road",
-      "distanceKm": 50
-    },
-    {
-      "from": "luminda-wp-06",
-      "to": "luminda-wp-07",
-      "type": "forest-path",
-      "distanceKm": 50
-    },
-    {
-      "from": "luminda-wp-07",
-      "to": "luminda-wp-08",
-      "type": "main-road",
-      "distanceKm": 50
-    },
-    {
-      "from": "luminda-wp-08",
-      "to": "luminda-wp-09",
-      "type": "main-road",
-      "distanceKm": 50
-    },
-    {
-      "from": "luminda-wp-00",
-      "to": "luminda-village-0",
-      "type": "side-road",
-      "distanceKm": 2.51,
-      "optional": true,
-      "secret": false
+      "distanceKm": 112.5
     },
     {
       "from": "luminda-wp-01",
-      "to": "luminda-bridge-1",
-      "type": "hidden-path",
-      "distanceKm": 1.82,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "luminda-bridge-1",
       "to": "luminda-wp-03",
-      "type": "shortcut",
-      "distanceKm": 1.64,
+      "type": "optional-trail",
+      "distanceKm": 99,
       "optional": true
     },
     {
       "from": "luminda-wp-02",
-      "to": "luminda-ruin-2",
-      "type": "mountain-trail",
-      "distanceKm": 2.27,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "luminda-wp-03",
-      "to": "luminda-cave-3",
-      "type": "river-crossing",
-      "distanceKm": 3.06,
-      "optional": false,
-      "secret": true
-    },
-    {
-      "from": "luminda-wp-04",
-      "to": "luminda-temple-4",
-      "type": "side-road",
-      "distanceKm": 3.23,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "luminda-temple-4",
-      "to": "luminda-wp-06",
-      "type": "shortcut",
-      "distanceKm": 1.25,
-      "optional": true
-    },
-    {
-      "from": "luminda-wp-05",
-      "to": "luminda-lookout-5",
+      "to": "luminda-wp-03",
       "type": "hidden-path",
-      "distanceKm": 2.23,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "luminda-wp-06",
-      "to": "luminda-camp-6",
-      "type": "mountain-trail",
-      "distanceKm": 0.68,
-      "optional": true,
-      "secret": false
-    },
-    {
-      "from": "luminda-wp-07",
-      "to": "luminda-shrine-7",
-      "type": "river-crossing",
-      "distanceKm": 3.61,
-      "optional": false,
-      "secret": false
-    },
-    {
-      "from": "luminda-shrine-7",
-      "to": "luminda-wp-09",
-      "type": "shortcut",
-      "distanceKm": 3.62,
-      "optional": true
-    },
-    {
-      "from": "luminda-wp-08",
-      "to": "luminda-dungeon-8",
-      "type": "side-road",
-      "distanceKm": 0.77,
-      "optional": true,
+      "distanceKm": 81,
       "secret": true
-    },
-    {
-      "from": "luminda-wp-08",
-      "to": "luminda-boss-9",
-      "type": "hidden-path",
-      "distanceKm": 3.68,
-      "optional": false,
-      "secret": false
     }
   ],
   "quests": [
@@ -383,8 +221,8 @@
     {
       "id": "luminda-quest-3",
       "title": "Erkunde die Gegend um Luminda Mondtempel.",
-      "targetPlaceId": "luminda-temple-4",
-      "targetKm": 2134.55,
+      "targetPlaceId": "luminda-cave-3",
+      "targetKm": 2093.64,
       "xpReward": 455,
       "type": "npc",
       "description": "Regionsquest in Luminda: Stadt der Gelehrten."
@@ -392,8 +230,8 @@
     {
       "id": "luminda-quest-4",
       "title": "Suche den Einsiedler nahe Luminda Jägerlager.",
-      "targetPlaceId": "luminda-camp-6",
-      "targetKm": 2216.36,
+      "targetPlaceId": "luminda-lookout-5",
+      "targetKm": 2175.45,
       "xpReward": 470,
       "type": "boss",
       "description": "Regionsquest in Luminda: Stadt der Gelehrten."
@@ -401,8 +239,8 @@
     {
       "id": "luminda-quest-5",
       "title": "Besiege den Wächter bei Luminda Tiefer Dungeon.",
-      "targetPlaceId": "luminda-dungeon-8",
-      "targetKm": 2298.18,
+      "targetPlaceId": "luminda-camp-6",
+      "targetKm": 2216.36,
       "xpReward": 485,
       "type": "collect",
       "description": "Regionsquest in Luminda: Stadt der Gelehrten."
@@ -410,8 +248,8 @@
     {
       "id": "luminda-quest-6",
       "title": "Hole das Artefakt aus Luminda Grenzdorf.",
-      "targetPlaceId": "luminda-village-0",
-      "targetKm": 1970.91,
+      "targetPlaceId": "luminda-dungeon-8",
+      "targetKm": 2298.18,
       "xpReward": 500,
       "type": "travel",
       "description": "Regionsquest in Luminda: Stadt der Gelehrten."
@@ -422,29 +260,29 @@
       "id": "luminda-npc-1",
       "name": "Mira",
       "role": "Händlerin",
-      "placeId": "luminda-cave-3",
-      "visibleAtKm": 2093.64
+      "placeId": "luminda-village-0",
+      "visibleAtKm": 1970.91
     },
     {
       "id": "luminda-npc-2",
       "name": "Torven",
       "role": "Wanderer",
-      "placeId": "luminda-camp-6",
-      "visibleAtKm": 2216.36
+      "placeId": "luminda-bridge-1",
+      "visibleAtKm": 2011.82
     },
     {
       "id": "luminda-npc-3",
       "name": "Elyra",
       "role": "Questgeberin",
-      "placeId": "luminda-boss-9",
-      "visibleAtKm": 2339.09
+      "placeId": "luminda-ruin-2",
+      "visibleAtKm": 2052.73
     },
     {
       "id": "luminda-npc-4",
       "name": "Brann",
       "role": "Schmied",
-      "placeId": "luminda-ruin-2",
-      "visibleAtKm": 2052.73
+      "placeId": "luminda-cave-3",
+      "visibleAtKm": 2093.64
     }
   ],
   "collectibles": [
@@ -452,41 +290,41 @@
       "id": "luminda-collect-1",
       "name": "Kräuterbund",
       "type": "herb",
-      "x": 23.6,
-      "y": 58.3,
-      "visibleAtKm": 2111.34
+      "x": 49,
+      "y": 68,
+      "visibleAtKm": 2005
     },
     {
       "id": "luminda-collect-2",
       "name": "Alte Schriftrolle",
       "type": "scroll",
-      "x": 13.3,
-      "y": 59.7,
-      "visibleAtKm": 2269.87
+      "x": 44,
+      "y": 60,
+      "visibleAtKm": 2080
     },
     {
       "id": "luminda-collect-3",
       "name": "Kristallsplitter",
       "type": "crystal",
-      "x": 21.6,
-      "y": 80.1,
-      "visibleAtKm": 2164.7
+      "x": 66,
+      "y": 36,
+      "visibleAtKm": 2155
     },
     {
       "id": "luminda-collect-4",
       "name": "Reliktfragment",
       "type": "relic",
-      "x": 10.4,
-      "y": 23.3,
-      "visibleAtKm": 1979.11
+      "x": 58,
+      "y": 29,
+      "visibleAtKm": 2230
     },
     {
       "id": "luminda-collect-5",
       "name": "Goldversteck",
       "type": "gold",
-      "x": 88.3,
-      "y": 38.9,
-      "visibleAtKm": 2049.84
+      "x": 43,
+      "y": 79,
+      "visibleAtKm": 2305
     }
   ],
   "dynamicEvents": [
