@@ -17,8 +17,8 @@
       "type": "waypoint",
       "x": 7.3,
       "y": 33.8,
-      "km": 1230.0,
-      "visibleAtKm": 1230.0
+      "km": 1230,
+      "visibleAtKm": 1230
     },
     {
       "id": "schattenmoor-wp-01",
@@ -43,7 +43,7 @@
       "name": "Schattenmoor Wegstein 4",
       "type": "waypoint",
       "x": 33.7,
-      "y": 74.0,
+      "y": 74,
       "km": 1336.67,
       "visibleAtKm": 1336.67
     },
@@ -98,8 +98,8 @@
       "type": "waypoint",
       "x": 88.7,
       "y": 62.4,
-      "km": 1550.0,
-      "visibleAtKm": 1550.0
+      "km": 1550,
+      "visibleAtKm": 1550
     }
   ],
   "places": [
@@ -137,7 +137,7 @@
       "id": "schattenmoor-cave-3",
       "name": "Schattenmoor Versteckte Höhle",
       "type": "cave",
-      "x": 42.0,
+      "x": 42,
       "y": 78.6,
       "km": 1346.36,
       "visibleAtKm": 1346.36,
@@ -198,7 +198,7 @@
       "name": "Schattenmoor Gebietswächter",
       "type": "boss",
       "x": 93.8,
-      "y": 76.0,
+      "y": 76,
       "km": 1520.91,
       "visibleAtKm": 1520.91,
       "description": "Gebietswächter in Schattenmoor: Sümpfe und Geheimnisse."
@@ -508,7 +508,7 @@
       "id": "schattenmoor-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 1390.0,
+      "minKm": 1390,
       "description": "Dynamisches Ereignis in Schattenmoor."
     },
     {
@@ -526,5 +526,7 @@
       "description": "Dynamisches Ereignis in Schattenmoor."
     }
   ],
-  "nextRegion": "drachenpass"
+  "nextRegion": "drachenpass",
+  "mapWidth": 1600,
+  "mapHeight": 1190
 }

@@ -17,14 +17,14 @@
       "type": "waypoint",
       "x": 6.5,
       "y": 35.7,
-      "km": 200.0,
-      "visibleAtKm": 200.0
+      "km": 200,
+      "visibleAtKm": 200
     },
     {
       "id": "silberhuegel-wp-01",
       "name": "Silberhügel Wegstein 2",
       "type": "waypoint",
-      "x": 15.0,
+      "x": 15,
       "y": 49.8,
       "km": 211.11,
       "visibleAtKm": 211.11
@@ -43,7 +43,7 @@
       "name": "Silberhügel Wegstein 4",
       "type": "waypoint",
       "x": 36.4,
-      "y": 77.0,
+      "y": 77,
       "km": 233.33,
       "visibleAtKm": 233.33
     },
@@ -98,8 +98,8 @@
       "type": "waypoint",
       "x": 89.3,
       "y": 63.6,
-      "km": 300.0,
-      "visibleAtKm": 300.0
+      "km": 300,
+      "visibleAtKm": 300
     }
   ],
   "places": [
@@ -127,7 +127,7 @@
       "id": "silberhuegel-ruin-2",
       "name": "Silberhügel Verfallene Ruine",
       "type": "ruin",
-      "x": 28.0,
+      "x": 28,
       "y": 54.7,
       "km": 227.27,
       "visibleAtKm": 227.27,
@@ -177,7 +177,7 @@
       "id": "silberhuegel-shrine-7",
       "name": "Silberhügel Wegschrein",
       "type": "shrine",
-      "x": 65.0,
+      "x": 65,
       "y": 48.8,
       "km": 272.73,
       "visibleAtKm": 272.73,
@@ -468,7 +468,7 @@
       "id": "silberhuegel-collect-3",
       "name": "Kristallsplitter",
       "type": "crystal",
-      "x": 37.0,
+      "x": 37,
       "y": 82.6,
       "visibleAtKm": 275.8
     },
@@ -508,7 +508,7 @@
       "id": "silberhuegel-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 250.0,
+      "minKm": 250,
       "description": "Dynamisches Ereignis in Silberhügel."
     },
     {
@@ -526,5 +526,7 @@
       "description": "Dynamisches Ereignis in Silberhügel."
     }
   ],
-  "nextRegion": "grunward"
+  "nextRegion": "grunward",
+  "mapWidth": 1600,
+  "mapHeight": 993
 }

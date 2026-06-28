@@ -233,8 +233,8 @@ function RegionMap({region, progressKm}:{region:RegionMapData; progressKm:number
 
   useEffect(() => {
     if (!elRef.current) return;
-    const width = 1200;
-    const height = 700;
+    const width = region.mapWidth ?? 1200;
+    const height = region.mapHeight ?? 700;
     const bounds: L.LatLngBoundsExpression = [[0, 0], [height, width]];
     const map = L.map(elRef.current, {
       crs: L.CRS.Simple,
@@ -256,7 +256,7 @@ function RegionMap({region, progressKm}:{region:RegionMapData; progressKm:number
       const b = byId[connection.to];
       if (!a || !b) continue;
       const discovered = progressKm >= Math.min(a.visibleAtKm ?? a.km, b.visibleAtKm ?? b.km);
-      L.polyline([toLatLng(a.x, a.y), toLatLng(b.x, b.y)], {
+      L.polyline([toLatLng(a.x, a.y, width, height), toLatLng(b.x, b.y, width, height)], {
         color: connection.secret ? '#ba8cff' : connection.optional ? '#bbef9d' : connection.type.includes('river') ? '#7ee2ff' : '#f5d27d',
         weight: connection.type.includes('main') ? 5 : 3,
         opacity: discovered ? 0.86 : 0.22,
@@ -278,7 +278,7 @@ function RegionMap({region, progressKm}:{region:RegionMapData; progressKm:number
     for (const marker of markers) {
       const visible = progressKm >= marker.visibleAtKm || marker.kind === 'hero';
       const displayMarker = visible ? marker : { ...marker, kind: 'fog' as const, title: 'Verborgen im Fog of War', description: 'Dieser Ort wird sichtbar, sobald du ihn auf deiner Laufreise erreichst.', icon: '🌫️' };
-      const leafletMarker = L.marker(toLatLng(marker.x, marker.y), {
+      const leafletMarker = L.marker(toLatLng(marker.x, marker.y, width, height), {
         icon: L.divIcon({
           className: `region-div-marker ${displayMarker.kind} ${visible ? 'visible' : 'locked'}`,
           html: `<span>${displayMarker.icon}</span>`,
@@ -302,7 +302,7 @@ function RegionMap({region, progressKm}:{region:RegionMapData; progressKm:number
     };
     L.control.layers(undefined, overlays, { collapsed: false, position: 'topright' }).addTo(map);
     map.fitBounds(bounds, { padding: [10, 10] });
-    if (heroNode) map.panTo(toLatLng(heroNode.x, heroNode.y), { animate: false });
+    if (heroNode) map.panTo(toLatLng(heroNode.x, heroNode.y, width, height), { animate: false });
     setSelected(markers.find(m => m.kind === 'hero') ?? markers[0] ?? null);
     return () => { map.remove(); mapRef.current = null; };
   }, [region, progressKm, markers, heroNode]);
@@ -318,7 +318,7 @@ function RegionMap({region, progressKm}:{region:RegionMapData; progressKm:number
   </div>
 }
 
-function toLatLng(x: number, y: number): [number, number] { return [y * 7, x * 12]; }
+function toLatLng(x: number, y: number, width = 1200, height = 700): [number, number] { return [height * y / 100, width * x / 100]; }
 
 function nearestRoutePoint(region: RegionMapData, absoluteKm: number) {
   const all = [...region.nodes, ...region.places];

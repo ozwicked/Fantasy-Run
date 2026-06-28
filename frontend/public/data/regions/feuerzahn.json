@@ -17,8 +17,8 @@
       "type": "waypoint",
       "x": 5.8,
       "y": 68.1,
-      "km": 2930.0,
-      "visibleAtKm": 2930.0
+      "km": 2930,
+      "visibleAtKm": 2930
     },
     {
       "id": "feuerzahn-wp-01",
@@ -60,7 +60,7 @@
       "id": "feuerzahn-wp-05",
       "name": "Feuerzahn Wegstein 6",
       "type": "waypoint",
-      "x": 52.0,
+      "x": 52,
       "y": 65.7,
       "km": 3485.56,
       "visibleAtKm": 3485.56
@@ -97,9 +97,9 @@
       "name": "Feuerzahn Wegstein 10",
       "type": "waypoint",
       "x": 90.7,
-      "y": 39.0,
-      "km": 3930.0,
-      "visibleAtKm": 3930.0
+      "y": 39,
+      "km": 3930,
+      "visibleAtKm": 3930
     }
   ],
   "places": [
@@ -127,7 +127,7 @@
       "id": "feuerzahn-ruin-2",
       "name": "Feuerzahn Verfallene Ruine",
       "type": "ruin",
-      "x": 20.0,
+      "x": 20,
       "y": 27.9,
       "km": 3202.73,
       "visibleAtKm": 3202.73,
@@ -138,7 +138,7 @@
       "name": "Feuerzahn Versteckte Höhle",
       "type": "cave",
       "x": 35.3,
-      "y": 33.0,
+      "y": 33,
       "km": 3293.64,
       "visibleAtKm": 3293.64,
       "description": "Versteckte Höhle in Feuerzahn: Vulkane und Asche."
@@ -508,7 +508,7 @@
       "id": "feuerzahn-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 3430.0,
+      "minKm": 3430,
       "description": "Dynamisches Ereignis in Feuerzahn."
     },
     {
@@ -526,5 +526,7 @@
       "description": "Dynamisches Ereignis in Feuerzahn."
     }
   ],
-  "nextRegion": null
+  "nextRegion": null,
+  "mapWidth": 1600,
+  "mapHeight": 1373
 }

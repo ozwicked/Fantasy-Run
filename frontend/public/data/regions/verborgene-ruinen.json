@@ -17,8 +17,8 @@
       "type": "waypoint",
       "x": 9.4,
       "y": 46.4,
-      "km": 970.0,
-      "visibleAtKm": 970.0
+      "km": 970,
+      "visibleAtKm": 970
     },
     {
       "id": "verborgene-ruinen-wp-01",
@@ -43,7 +43,7 @@
       "name": "Verborgene Ruinen Wegstein 4",
       "type": "waypoint",
       "x": 33.1,
-      "y": 59.0,
+      "y": 59,
       "km": 1056.67,
       "visibleAtKm": 1056.67
     },
@@ -60,7 +60,7 @@
       "id": "verborgene-ruinen-wp-05",
       "name": "Verborgene Ruinen Wegstein 6",
       "type": "waypoint",
-      "x": 52.0,
+      "x": 52,
       "y": 72.7,
       "km": 1114.44,
       "visibleAtKm": 1114.44
@@ -98,8 +98,8 @@
       "type": "waypoint",
       "x": 88.8,
       "y": 37.8,
-      "km": 1230.0,
-      "visibleAtKm": 1230.0
+      "km": 1230,
+      "visibleAtKm": 1230
     }
   ],
   "places": [
@@ -117,7 +117,7 @@
       "id": "verborgene-ruinen-bridge-1",
       "name": "Verborgene Ruinen Alte Brücke",
       "type": "bridge",
-      "x": 16.0,
+      "x": 16,
       "y": 17.1,
       "km": 1017.27,
       "visibleAtKm": 1017.27,
@@ -178,7 +178,7 @@
       "name": "Verborgene Ruinen Wegschrein",
       "type": "shrine",
       "x": 79.9,
-      "y": 32.0,
+      "y": 32,
       "km": 1159.09,
       "visibleAtKm": 1159.09,
       "description": "Wegschrein in Verborgene Ruinen: Schätze der Alten."
@@ -452,7 +452,7 @@
       "id": "verborgene-ruinen-collect-1",
       "name": "Kräuterbund",
       "type": "herb",
-      "x": 68.0,
+      "x": 68,
       "y": 14.9,
       "visibleAtKm": 1150.62
     },
@@ -485,7 +485,7 @@
       "name": "Goldversteck",
       "type": "gold",
       "x": 65.2,
-      "y": 18.0,
+      "y": 18,
       "visibleAtKm": 1044.15
     }
   ],
@@ -508,7 +508,7 @@
       "id": "verborgene-ruinen-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 1100.0,
+      "minKm": 1100,
       "description": "Dynamisches Ereignis in Verborgene Ruinen."
     },
     {
@@ -526,5 +526,7 @@
       "description": "Dynamisches Ereignis in Verborgene Ruinen."
     }
   ],
-  "nextRegion": "schattenmoor"
+  "nextRegion": "schattenmoor",
+  "mapWidth": 1600,
+  "mapHeight": 871
 }

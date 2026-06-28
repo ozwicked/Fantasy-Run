@@ -16,9 +16,9 @@
       "name": "Silberküste Wegstein 1",
       "type": "waypoint",
       "x": 8.4,
-      "y": 74.0,
-      "km": 570.0,
-      "visibleAtKm": 570.0
+      "y": 74,
+      "km": 570,
+      "visibleAtKm": 570
     },
     {
       "id": "silberkueste-wp-01",
@@ -26,8 +26,8 @@
       "type": "waypoint",
       "x": 16.7,
       "y": 66.1,
-      "km": 590.0,
-      "visibleAtKm": 590.0
+      "km": 590,
+      "visibleAtKm": 590
     },
     {
       "id": "silberkueste-wp-02",
@@ -35,8 +35,8 @@
       "type": "waypoint",
       "x": 25.6,
       "y": 43.8,
-      "km": 610.0,
-      "visibleAtKm": 610.0
+      "km": 610,
+      "visibleAtKm": 610
     },
     {
       "id": "silberkueste-wp-03",
@@ -44,8 +44,8 @@
       "type": "waypoint",
       "x": 35.7,
       "y": 31.2,
-      "km": 630.0,
-      "visibleAtKm": 630.0
+      "km": 630,
+      "visibleAtKm": 630
     },
     {
       "id": "silberkueste-wp-04",
@@ -53,8 +53,8 @@
       "type": "waypoint",
       "x": 46.5,
       "y": 39.2,
-      "km": 650.0,
-      "visibleAtKm": 650.0
+      "km": 650,
+      "visibleAtKm": 650
     },
     {
       "id": "silberkueste-wp-05",
@@ -62,8 +62,8 @@
       "type": "waypoint",
       "x": 50.8,
       "y": 50.2,
-      "km": 670.0,
-      "visibleAtKm": 670.0
+      "km": 670,
+      "visibleAtKm": 670
     },
     {
       "id": "silberkueste-wp-06",
@@ -71,26 +71,26 @@
       "type": "waypoint",
       "x": 64.3,
       "y": 71.1,
-      "km": 690.0,
-      "visibleAtKm": 690.0
+      "km": 690,
+      "visibleAtKm": 690
     },
     {
       "id": "silberkueste-wp-07",
       "name": "Silberküste Wegstein 8",
       "type": "waypoint",
       "x": 71.6,
-      "y": 73.0,
-      "km": 710.0,
-      "visibleAtKm": 710.0
+      "y": 73,
+      "km": 710,
+      "visibleAtKm": 710
     },
     {
       "id": "silberkueste-wp-08",
       "name": "Silberküste Wegstein 9",
       "type": "waypoint",
       "x": 81.6,
-      "y": 66.0,
-      "km": 730.0,
-      "visibleAtKm": 730.0
+      "y": 66,
+      "km": 730,
+      "visibleAtKm": 730
     },
     {
       "id": "silberkueste-wp-09",
@@ -98,8 +98,8 @@
       "type": "waypoint",
       "x": 86.9,
       "y": 48.5,
-      "km": 750.0,
-      "visibleAtKm": 750.0
+      "km": 750,
+      "visibleAtKm": 750
     }
   ],
   "places": [
@@ -168,7 +168,7 @@
       "name": "Silberküste Jägerlager",
       "type": "camp",
       "x": 70.2,
-      "y": 81.0,
+      "y": 81,
       "km": 684.55,
       "visibleAtKm": 684.55,
       "description": "Jägerlager in Silberküste: Handel und Wohlstand."
@@ -209,55 +209,55 @@
       "from": "silberkueste-wp-00",
       "to": "silberkueste-wp-01",
       "type": "forest-path",
-      "distanceKm": 20.0
+      "distanceKm": 20
     },
     {
       "from": "silberkueste-wp-01",
       "to": "silberkueste-wp-02",
       "type": "main-road",
-      "distanceKm": 20.0
+      "distanceKm": 20
     },
     {
       "from": "silberkueste-wp-02",
       "to": "silberkueste-wp-03",
       "type": "main-road",
-      "distanceKm": 20.0
+      "distanceKm": 20
     },
     {
       "from": "silberkueste-wp-03",
       "to": "silberkueste-wp-04",
       "type": "forest-path",
-      "distanceKm": 20.0
+      "distanceKm": 20
     },
     {
       "from": "silberkueste-wp-04",
       "to": "silberkueste-wp-05",
       "type": "main-road",
-      "distanceKm": 20.0
+      "distanceKm": 20
     },
     {
       "from": "silberkueste-wp-05",
       "to": "silberkueste-wp-06",
       "type": "main-road",
-      "distanceKm": 20.0
+      "distanceKm": 20
     },
     {
       "from": "silberkueste-wp-06",
       "to": "silberkueste-wp-07",
       "type": "forest-path",
-      "distanceKm": 20.0
+      "distanceKm": 20
     },
     {
       "from": "silberkueste-wp-07",
       "to": "silberkueste-wp-08",
       "type": "main-road",
-      "distanceKm": 20.0
+      "distanceKm": 20
     },
     {
       "from": "silberkueste-wp-08",
       "to": "silberkueste-wp-09",
       "type": "main-road",
-      "distanceKm": 20.0
+      "distanceKm": 20
     },
     {
       "from": "silberkueste-wp-00",
@@ -452,7 +452,7 @@
       "id": "silberkueste-collect-1",
       "name": "Kräuterbund",
       "type": "herb",
-      "x": 61.0,
+      "x": 61,
       "y": 24.8,
       "visibleAtKm": 734.3
     },
@@ -494,37 +494,39 @@
       "id": "silberkueste-event-1",
       "kind": "merchant",
       "title": "Ein Händler taucht auf",
-      "minKm": 600.0,
+      "minKm": 600,
       "description": "Dynamisches Ereignis in Silberküste."
     },
     {
       "id": "silberkueste-event-2",
       "kind": "wanderer",
       "title": "Ein Wanderer bittet um Hilfe",
-      "minKm": 630.0,
+      "minKm": 630,
       "description": "Dynamisches Ereignis in Silberküste."
     },
     {
       "id": "silberkueste-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 660.0,
+      "minKm": 660,
       "description": "Dynamisches Ereignis in Silberküste."
     },
     {
       "id": "silberkueste-event-4",
       "kind": "weather",
       "title": "Das Wetter schlägt um",
-      "minKm": 690.0,
+      "minKm": 690,
       "description": "Dynamisches Ereignis in Silberküste."
     },
     {
       "id": "silberkueste-event-5",
       "kind": "treasure",
       "title": "Eine Schatztruhe funkelt",
-      "minKm": 720.0,
+      "minKm": 720,
       "description": "Dynamisches Ereignis in Silberküste."
     }
   ],
-  "nextRegion": "goldwueste"
+  "nextRegion": "goldwueste",
+  "mapWidth": 1600,
+  "mapHeight": 979
 }

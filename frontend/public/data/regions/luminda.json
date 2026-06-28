@@ -17,17 +17,17 @@
       "type": "waypoint",
       "x": 6.7,
       "y": 59.2,
-      "km": 1930.0,
-      "visibleAtKm": 1930.0
+      "km": 1930,
+      "visibleAtKm": 1930
     },
     {
       "id": "luminda-wp-01",
       "name": "Luminda Wegstein 2",
       "type": "waypoint",
       "x": 15.9,
-      "y": 76.0,
-      "km": 1980.0,
-      "visibleAtKm": 1980.0
+      "y": 76,
+      "km": 1980,
+      "visibleAtKm": 1980
     },
     {
       "id": "luminda-wp-02",
@@ -35,8 +35,8 @@
       "type": "waypoint",
       "x": 24.7,
       "y": 71.9,
-      "km": 2030.0,
-      "visibleAtKm": 2030.0
+      "km": 2030,
+      "visibleAtKm": 2030
     },
     {
       "id": "luminda-wp-03",
@@ -44,17 +44,17 @@
       "type": "waypoint",
       "x": 34.3,
       "y": 53.8,
-      "km": 2080.0,
-      "visibleAtKm": 2080.0
+      "km": 2080,
+      "visibleAtKm": 2080
     },
     {
       "id": "luminda-wp-04",
       "name": "Luminda Wegstein 5",
       "type": "waypoint",
-      "x": 45.0,
-      "y": 35.0,
-      "km": 2130.0,
-      "visibleAtKm": 2130.0
+      "x": 45,
+      "y": 35,
+      "km": 2130,
+      "visibleAtKm": 2130
     },
     {
       "id": "luminda-wp-05",
@@ -62,8 +62,8 @@
       "type": "waypoint",
       "x": 54.8,
       "y": 35.5,
-      "km": 2180.0,
-      "visibleAtKm": 2180.0
+      "km": 2180,
+      "visibleAtKm": 2180
     },
     {
       "id": "luminda-wp-06",
@@ -71,17 +71,17 @@
       "type": "waypoint",
       "x": 60.8,
       "y": 42.7,
-      "km": 2230.0,
-      "visibleAtKm": 2230.0
+      "km": 2230,
+      "visibleAtKm": 2230
     },
     {
       "id": "luminda-wp-07",
       "name": "Luminda Wegstein 8",
       "type": "waypoint",
-      "x": 71.0,
+      "x": 71,
       "y": 65.2,
-      "km": 2280.0,
-      "visibleAtKm": 2280.0
+      "km": 2280,
+      "visibleAtKm": 2280
     },
     {
       "id": "luminda-wp-08",
@@ -89,17 +89,17 @@
       "type": "waypoint",
       "x": 82.1,
       "y": 70.2,
-      "km": 2330.0,
-      "visibleAtKm": 2330.0
+      "km": 2330,
+      "visibleAtKm": 2330
     },
     {
       "id": "luminda-wp-09",
       "name": "Luminda Wegstein 10",
       "type": "waypoint",
       "x": 88.2,
-      "y": 73.0,
-      "km": 2380.0,
-      "visibleAtKm": 2380.0
+      "y": 73,
+      "km": 2380,
+      "visibleAtKm": 2380
     }
   ],
   "places": [
@@ -137,7 +137,7 @@
       "id": "luminda-cave-3",
       "name": "Luminda Versteckte Höhle",
       "type": "cave",
-      "x": 46.0,
+      "x": 46,
       "y": 63.2,
       "km": 2093.64,
       "visibleAtKm": 2093.64,
@@ -148,7 +148,7 @@
       "name": "Luminda Mondtempel",
       "type": "temple",
       "x": 53.6,
-      "y": 41.0,
+      "y": 41,
       "km": 2134.55,
       "visibleAtKm": 2134.55,
       "description": "Mondtempel in Luminda: Stadt der Gelehrten."
@@ -167,7 +167,7 @@
       "id": "luminda-camp-6",
       "name": "Luminda Jägerlager",
       "type": "camp",
-      "x": 51.0,
+      "x": 51,
       "y": 36.1,
       "km": 2216.36,
       "visibleAtKm": 2216.36,
@@ -209,55 +209,55 @@
       "from": "luminda-wp-00",
       "to": "luminda-wp-01",
       "type": "forest-path",
-      "distanceKm": 50.0
+      "distanceKm": 50
     },
     {
       "from": "luminda-wp-01",
       "to": "luminda-wp-02",
       "type": "main-road",
-      "distanceKm": 50.0
+      "distanceKm": 50
     },
     {
       "from": "luminda-wp-02",
       "to": "luminda-wp-03",
       "type": "main-road",
-      "distanceKm": 50.0
+      "distanceKm": 50
     },
     {
       "from": "luminda-wp-03",
       "to": "luminda-wp-04",
       "type": "forest-path",
-      "distanceKm": 50.0
+      "distanceKm": 50
     },
     {
       "from": "luminda-wp-04",
       "to": "luminda-wp-05",
       "type": "main-road",
-      "distanceKm": 50.0
+      "distanceKm": 50
     },
     {
       "from": "luminda-wp-05",
       "to": "luminda-wp-06",
       "type": "main-road",
-      "distanceKm": 50.0
+      "distanceKm": 50
     },
     {
       "from": "luminda-wp-06",
       "to": "luminda-wp-07",
       "type": "forest-path",
-      "distanceKm": 50.0
+      "distanceKm": 50
     },
     {
       "from": "luminda-wp-07",
       "to": "luminda-wp-08",
       "type": "main-road",
-      "distanceKm": 50.0
+      "distanceKm": 50
     },
     {
       "from": "luminda-wp-08",
       "to": "luminda-wp-09",
       "type": "main-road",
-      "distanceKm": 50.0
+      "distanceKm": 50
     },
     {
       "from": "luminda-wp-00",
@@ -494,37 +494,39 @@
       "id": "luminda-event-1",
       "kind": "merchant",
       "title": "Ein Händler taucht auf",
-      "minKm": 2005.0,
+      "minKm": 2005,
       "description": "Dynamisches Ereignis in Luminda."
     },
     {
       "id": "luminda-event-2",
       "kind": "wanderer",
       "title": "Ein Wanderer bittet um Hilfe",
-      "minKm": 2080.0,
+      "minKm": 2080,
       "description": "Dynamisches Ereignis in Luminda."
     },
     {
       "id": "luminda-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 2155.0,
+      "minKm": 2155,
       "description": "Dynamisches Ereignis in Luminda."
     },
     {
       "id": "luminda-event-4",
       "kind": "weather",
       "title": "Das Wetter schlägt um",
-      "minKm": 2230.0,
+      "minKm": 2230,
       "description": "Dynamisches Ereignis in Luminda."
     },
     {
       "id": "luminda-event-5",
       "kind": "treasure",
       "title": "Eine Schatztruhe funkelt",
-      "minKm": 2305.0,
+      "minKm": 2305,
       "description": "Dynamisches Ereignis in Luminda."
     }
   ],
-  "nextRegion": "smaragdinseln"
+  "nextRegion": "smaragdinseln",
+  "mapWidth": 1600,
+  "mapHeight": 815
 }

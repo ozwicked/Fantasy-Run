@@ -17,8 +17,8 @@
       "type": "waypoint",
       "x": 6.2,
       "y": 49.3,
-      "km": 300.0,
-      "visibleAtKm": 300.0
+      "km": 300,
+      "visibleAtKm": 300
     },
     {
       "id": "grunward-wp-01",
@@ -34,7 +34,7 @@
       "name": "Grunward Wegstein 3",
       "type": "waypoint",
       "x": 26.5,
-      "y": 73.0,
+      "y": 73,
       "km": 326.67,
       "visibleAtKm": 326.67
     },
@@ -44,8 +44,8 @@
       "type": "waypoint",
       "x": 35.6,
       "y": 67.8,
-      "km": 340.0,
-      "visibleAtKm": 340.0
+      "km": 340,
+      "visibleAtKm": 340
     },
     {
       "id": "grunward-wp-04",
@@ -71,8 +71,8 @@
       "type": "waypoint",
       "x": 63.9,
       "y": 37.5,
-      "km": 380.0,
-      "visibleAtKm": 380.0
+      "km": 380,
+      "visibleAtKm": 380
     },
     {
       "id": "grunward-wp-07",
@@ -98,8 +98,8 @@
       "type": "waypoint",
       "x": 89.9,
       "y": 74.9,
-      "km": 420.0,
-      "visibleAtKm": 420.0
+      "km": 420,
+      "visibleAtKm": 420
     }
   ],
   "places": [
@@ -127,7 +127,7 @@
       "id": "grunward-ruin-2",
       "name": "Grunward Verfallene Ruine",
       "type": "ruin",
-      "x": 18.0,
+      "x": 18,
       "y": 76.9,
       "km": 332.73,
       "visibleAtKm": 332.73,
@@ -469,7 +469,7 @@
       "name": "Kristallsplitter",
       "type": "crystal",
       "x": 52.8,
-      "y": 84.0,
+      "y": 84,
       "visibleAtKm": 365.82
     },
     {
@@ -494,37 +494,39 @@
       "id": "grunward-event-1",
       "kind": "merchant",
       "title": "Ein Händler taucht auf",
-      "minKm": 320.0,
+      "minKm": 320,
       "description": "Dynamisches Ereignis in Grunward."
     },
     {
       "id": "grunward-event-2",
       "kind": "wanderer",
       "title": "Ein Wanderer bittet um Hilfe",
-      "minKm": 340.0,
+      "minKm": 340,
       "description": "Dynamisches Ereignis in Grunward."
     },
     {
       "id": "grunward-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 360.0,
+      "minKm": 360,
       "description": "Dynamisches Ereignis in Grunward."
     },
     {
       "id": "grunward-event-4",
       "kind": "weather",
       "title": "Das Wetter schlägt um",
-      "minKm": 380.0,
+      "minKm": 380,
       "description": "Dynamisches Ereignis in Grunward."
     },
     {
       "id": "grunward-event-5",
       "kind": "treasure",
       "title": "Eine Schatztruhe funkelt",
-      "minKm": 400.0,
+      "minKm": 400,
       "description": "Dynamisches Ereignis in Grunward."
     }
   ],
-  "nextRegion": "wolfsholz"
+  "nextRegion": "wolfsholz",
+  "mapWidth": 1600,
+  "mapHeight": 995
 }
