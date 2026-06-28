@@ -12,7 +12,7 @@ export type ActivityInput = { mode: 'outdoor' | 'indoor' | 'manual'; distanceMet
 export type ActivityResult = { activity: Activity; hero: Hero; completedQuests: Quest[]; newEvents: GameEvent[]; newAchievements: Achievement[]; progress: ProgressSummary };
 
 export type RegionIndex = { worldName: string; mapImage: string; totalKm: number; regions: RegionMeta[] };
-export type RegionMeta = { slug: string; name: string; subtitle: string; order: number; biome: string; icon: string; recommendedKm: number; startKm: number; endKm: number; mapImage: string; dataUrl: string };
+export type RegionMeta = { slug: string; name: string; subtitle: string; order: number; biome: string; icon: string; recommendedKm: number; startKm: number; endKm: number; mapImage: string; dataUrl: string; worldX: number; worldY: number; hotspotRadius?: number };
 export type RegionNode = { id: string; name: string; type: string; x: number; y: number; km: number; visibleAtKm: number };
 export type RegionPlace = RegionNode & { description: string };
 export type RegionConnection = { from: string; to: string; type: string; distanceKm: number; optional?: boolean; secret?: boolean };

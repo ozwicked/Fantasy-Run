@@ -14,7 +14,10 @@
       "startKm": 0,
       "endKm": 20,
       "mapImage": "/maps/regions/sylvaris.webp",
-      "dataUrl": "/data/regions/sylvaris.json"
+      "dataUrl": "/data/regions/sylvaris.json",
+      "worldX": 27,
+      "worldY": 41,
+      "hotspotRadius": 5
     },
     {
       "slug": "sonnenmark",
@@ -27,7 +30,10 @@
       "startKm": 20,
       "endKm": 60,
       "mapImage": "/maps/regions/sonnenmark.webp",
-      "dataUrl": "/data/regions/sonnenmark.json"
+      "dataUrl": "/data/regions/sonnenmark.json",
+      "worldX": 36,
+      "worldY": 48,
+      "hotspotRadius": 5
     },
     {
       "slug": "steinhallen",
@@ -40,7 +46,10 @@
       "startKm": 60,
       "endKm": 120,
       "mapImage": "/maps/regions/steinhallen.webp",
-      "dataUrl": "/data/regions/steinhallen.json"
+      "dataUrl": "/data/regions/steinhallen.json",
+      "worldX": 43,
+      "worldY": 37,
+      "hotspotRadius": 5
     },
     {
       "slug": "schneeklaue",
@@ -53,7 +62,10 @@
       "startKm": 120,
       "endKm": 200,
       "mapImage": "/maps/regions/schneeklaue.webp",
-      "dataUrl": "/data/regions/schneeklaue.json"
+      "dataUrl": "/data/regions/schneeklaue.json",
+      "worldX": 48,
+      "worldY": 19,
+      "hotspotRadius": 5
     },
     {
       "slug": "silberhuegel",
@@ -66,7 +78,10 @@
       "startKm": 200,
       "endKm": 300,
       "mapImage": "/maps/regions/silberhuegel.webp",
-      "dataUrl": "/data/regions/silberhuegel.json"
+      "dataUrl": "/data/regions/silberhuegel.json",
+      "worldX": 51,
+      "worldY": 45,
+      "hotspotRadius": 5
     },
     {
       "slug": "grunward",
@@ -79,7 +94,10 @@
       "startKm": 300,
       "endKm": 420,
       "mapImage": "/maps/regions/grunward.webp",
-      "dataUrl": "/data/regions/grunward.json"
+      "dataUrl": "/data/regions/grunward.json",
+      "worldX": 55,
+      "worldY": 52,
+      "hotspotRadius": 5
     },
     {
       "slug": "wolfsholz",
@@ -92,7 +110,10 @@
       "startKm": 420,
       "endKm": 570,
       "mapImage": "/maps/regions/wolfsholz.webp",
-      "dataUrl": "/data/regions/wolfsholz.json"
+      "dataUrl": "/data/regions/wolfsholz.json",
+      "worldX": 62,
+      "worldY": 44,
+      "hotspotRadius": 5
     },
     {
       "slug": "silberkueste",
@@ -105,7 +126,10 @@
       "startKm": 570,
       "endKm": 750,
       "mapImage": "/maps/regions/silberkueste.webp",
-      "dataUrl": "/data/regions/silberkueste.json"
+      "dataUrl": "/data/regions/silberkueste.json",
+      "worldX": 70,
+      "worldY": 55,
+      "hotspotRadius": 5
     },
     {
       "slug": "goldwueste",
@@ -118,7 +142,10 @@
       "startKm": 750,
       "endKm": 970,
       "mapImage": "/maps/regions/goldwueste.webp",
-      "dataUrl": "/data/regions/goldwueste.json"
+      "dataUrl": "/data/regions/goldwueste.json",
+      "worldX": 34,
+      "worldY": 65,
+      "hotspotRadius": 5
     },
     {
       "slug": "verborgene-ruinen",
@@ -131,7 +158,10 @@
       "startKm": 970,
       "endKm": 1230,
       "mapImage": "/maps/regions/verborgene-ruinen.webp",
-      "dataUrl": "/data/regions/verborgene-ruinen.json"
+      "dataUrl": "/data/regions/verborgene-ruinen.json",
+      "worldX": 47,
+      "worldY": 63,
+      "hotspotRadius": 5
     },
     {
       "slug": "schattenmoor",
@@ -144,7 +174,10 @@
       "startKm": 1230,
       "endKm": 1550,
       "mapImage": "/maps/regions/schattenmoor.webp",
-      "dataUrl": "/data/regions/schattenmoor.json"
+      "dataUrl": "/data/regions/schattenmoor.json",
+      "worldX": 58,
+      "worldY": 68,
+      "hotspotRadius": 5
     },
     {
       "slug": "drachenpass",
@@ -157,7 +190,10 @@
       "startKm": 1550,
       "endKm": 1930,
       "mapImage": "/maps/regions/drachenpass.webp",
-      "dataUrl": "/data/regions/drachenpass.json"
+      "dataUrl": "/data/regions/drachenpass.json",
+      "worldX": 66,
+      "worldY": 34,
+      "hotspotRadius": 5
     },
     {
       "slug": "luminda",
@@ -170,7 +206,10 @@
       "startKm": 1930,
       "endKm": 2380,
       "mapImage": "/maps/regions/luminda.webp",
-      "dataUrl": "/data/regions/luminda.json"
+      "dataUrl": "/data/regions/luminda.json",
+      "worldX": 72,
+      "worldY": 43,
+      "hotspotRadius": 5
     },
     {
       "slug": "smaragdinseln",
@@ -183,7 +222,10 @@
       "startKm": 2380,
       "endKm": 2930,
       "mapImage": "/maps/regions/smaragdinseln.webp",
-      "dataUrl": "/data/regions/smaragdinseln.json"
+      "dataUrl": "/data/regions/smaragdinseln.json",
+      "worldX": 76,
+      "worldY": 76,
+      "hotspotRadius": 5
     },
     {
       "slug": "feuerzahn",
@@ -196,7 +238,10 @@
       "startKm": 2930,
       "endKm": 3930,
       "mapImage": "/maps/regions/feuerzahn.webp",
-      "dataUrl": "/data/regions/feuerzahn.json"
+      "dataUrl": "/data/regions/feuerzahn.json",
+      "worldX": 83,
+      "worldY": 28,
+      "hotspotRadius": 7
     }
   ]
 }
