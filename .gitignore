@@ -8,3 +8,6 @@ dist/
 .vscode/
 .DS_Store
 postgres-data/
+
+# TypeScript build cache
+frontend/tsconfig.tsbuildinfo

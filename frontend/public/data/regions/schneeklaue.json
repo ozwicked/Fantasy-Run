@@ -1,0 +1,530 @@
+{
+  "slug": "schneeklaue",
+  "name": "Die Schneeklaue",
+  "subtitle": "Frostwinde und alte Schreine",
+  "order": 4,
+  "biome": "snow",
+  "icon": "❄️",
+  "recommendedKm": 80,
+  "startKm": 120,
+  "endKm": 200,
+  "mapImage": "/maps/regions/schneeklaue.webp",
+  "description": "Die Schneeklaue ist Gebiet 4 der Reise durch Eldria. Frostwinde und alte Schreine. Es enthält verzweigte Wege, optionale Routen, geheime Pfade, Sackgassen und mehrere Entdeckungen.",
+  "nodes": [
+    {
+      "id": "schneeklaue-wp-00",
+      "name": "Die Schneeklaue Wegstein 1",
+      "type": "waypoint",
+      "x": 9.2,
+      "y": 42.4,
+      "km": 120.0,
+      "visibleAtKm": 120.0
+    },
+    {
+      "id": "schneeklaue-wp-01",
+      "name": "Die Schneeklaue Wegstein 2",
+      "type": "waypoint",
+      "x": 18.2,
+      "y": 37.6,
+      "km": 128.89,
+      "visibleAtKm": 128.89
+    },
+    {
+      "id": "schneeklaue-wp-02",
+      "name": "Die Schneeklaue Wegstein 3",
+      "type": "waypoint",
+      "x": 24.1,
+      "y": 45.3,
+      "km": 137.78,
+      "visibleAtKm": 137.78
+    },
+    {
+      "id": "schneeklaue-wp-03",
+      "name": "Die Schneeklaue Wegstein 4",
+      "type": "waypoint",
+      "x": 34.7,
+      "y": 60.2,
+      "km": 146.67,
+      "visibleAtKm": 146.67
+    },
+    {
+      "id": "schneeklaue-wp-04",
+      "name": "Die Schneeklaue Wegstein 5",
+      "type": "waypoint",
+      "x": 45.8,
+      "y": 72.0,
+      "km": 155.56,
+      "visibleAtKm": 155.56
+    },
+    {
+      "id": "schneeklaue-wp-05",
+      "name": "Die Schneeklaue Wegstein 6",
+      "type": "waypoint",
+      "x": 55.4,
+      "y": 68.9,
+      "km": 164.44,
+      "visibleAtKm": 164.44
+    },
+    {
+      "id": "schneeklaue-wp-06",
+      "name": "Die Schneeklaue Wegstein 7",
+      "type": "waypoint",
+      "x": 62.3,
+      "y": 56.7,
+      "km": 173.33,
+      "visibleAtKm": 173.33
+    },
+    {
+      "id": "schneeklaue-wp-07",
+      "name": "Die Schneeklaue Wegstein 8",
+      "type": "waypoint",
+      "x": 72.4,
+      "y": 35.0,
+      "km": 182.22,
+      "visibleAtKm": 182.22
+    },
+    {
+      "id": "schneeklaue-wp-08",
+      "name": "Die Schneeklaue Wegstein 9",
+      "type": "waypoint",
+      "x": 81.2,
+      "y": 31.3,
+      "km": 191.11,
+      "visibleAtKm": 191.11
+    },
+    {
+      "id": "schneeklaue-wp-09",
+      "name": "Die Schneeklaue Wegstein 10",
+      "type": "waypoint",
+      "x": 88.2,
+      "y": 41.8,
+      "km": 200.0,
+      "visibleAtKm": 200.0
+    }
+  ],
+  "places": [
+    {
+      "id": "schneeklaue-village-0",
+      "name": "Die Schneeklaue Grenzdorf",
+      "type": "village",
+      "x": 11.7,
+      "y": 32.6,
+      "km": 127.27,
+      "visibleAtKm": 127.27,
+      "description": "Grenzdorf in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-bridge-1",
+      "name": "Die Schneeklaue Alte Brücke",
+      "type": "bridge",
+      "x": 10.8,
+      "y": 38.5,
+      "km": 134.55,
+      "visibleAtKm": 134.55,
+      "description": "Alte Brücke in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-ruin-2",
+      "name": "Die Schneeklaue Verfallene Ruine",
+      "type": "ruin",
+      "x": 22.3,
+      "y": 46.4,
+      "km": 141.82,
+      "visibleAtKm": 141.82,
+      "description": "Verfallene Ruine in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-cave-3",
+      "name": "Die Schneeklaue Versteckte Höhle",
+      "type": "cave",
+      "x": 35.3,
+      "y": 66.6,
+      "km": 149.09,
+      "visibleAtKm": 149.09,
+      "description": "Versteckte Höhle in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-temple-4",
+      "name": "Die Schneeklaue Mondtempel",
+      "type": "temple",
+      "x": 55.4,
+      "y": 87.0,
+      "km": 156.36,
+      "visibleAtKm": 156.36,
+      "description": "Mondtempel in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-lookout-5",
+      "name": "Die Schneeklaue Aussichtspunkt",
+      "type": "lookout",
+      "x": 57.5,
+      "y": 72.9,
+      "km": 163.64,
+      "visibleAtKm": 163.64,
+      "description": "Aussichtspunkt in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-camp-6",
+      "name": "Die Schneeklaue Jägerlager",
+      "type": "camp",
+      "x": 64.5,
+      "y": 51.8,
+      "km": 170.91,
+      "visibleAtKm": 170.91,
+      "description": "Jägerlager in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-shrine-7",
+      "name": "Die Schneeklaue Wegschrein",
+      "type": "shrine",
+      "x": 79.2,
+      "y": 23.0,
+      "km": 178.18,
+      "visibleAtKm": 178.18,
+      "description": "Wegschrein in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-dungeon-8",
+      "name": "Die Schneeklaue Tiefer Dungeon",
+      "type": "dungeon",
+      "x": 91.7,
+      "y": 30.6,
+      "km": 185.45,
+      "visibleAtKm": 185.45,
+      "description": "Tiefer Dungeon in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-boss-9",
+      "name": "Die Schneeklaue Gebietswächter",
+      "type": "boss",
+      "x": 94.2,
+      "y": 48.0,
+      "km": 192.73,
+      "visibleAtKm": 192.73,
+      "description": "Gebietswächter in Die Schneeklaue: Frostwinde und alte Schreine."
+    }
+  ],
+  "connections": [
+    {
+      "from": "schneeklaue-wp-00",
+      "to": "schneeklaue-wp-01",
+      "type": "forest-path",
+      "distanceKm": 8.89
+    },
+    {
+      "from": "schneeklaue-wp-01",
+      "to": "schneeklaue-wp-02",
+      "type": "main-road",
+      "distanceKm": 8.89
+    },
+    {
+      "from": "schneeklaue-wp-02",
+      "to": "schneeklaue-wp-03",
+      "type": "main-road",
+      "distanceKm": 8.89
+    },
+    {
+      "from": "schneeklaue-wp-03",
+      "to": "schneeklaue-wp-04",
+      "type": "forest-path",
+      "distanceKm": 8.89
+    },
+    {
+      "from": "schneeklaue-wp-04",
+      "to": "schneeklaue-wp-05",
+      "type": "main-road",
+      "distanceKm": 8.89
+    },
+    {
+      "from": "schneeklaue-wp-05",
+      "to": "schneeklaue-wp-06",
+      "type": "main-road",
+      "distanceKm": 8.89
+    },
+    {
+      "from": "schneeklaue-wp-06",
+      "to": "schneeklaue-wp-07",
+      "type": "forest-path",
+      "distanceKm": 8.89
+    },
+    {
+      "from": "schneeklaue-wp-07",
+      "to": "schneeklaue-wp-08",
+      "type": "main-road",
+      "distanceKm": 8.89
+    },
+    {
+      "from": "schneeklaue-wp-08",
+      "to": "schneeklaue-wp-09",
+      "type": "main-road",
+      "distanceKm": 8.89
+    },
+    {
+      "from": "schneeklaue-wp-00",
+      "to": "schneeklaue-village-0",
+      "type": "side-road",
+      "distanceKm": 0.86,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "schneeklaue-wp-01",
+      "to": "schneeklaue-bridge-1",
+      "type": "hidden-path",
+      "distanceKm": 1.95,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "schneeklaue-bridge-1",
+      "to": "schneeklaue-wp-03",
+      "type": "shortcut",
+      "distanceKm": 2.34,
+      "optional": true
+    },
+    {
+      "from": "schneeklaue-wp-02",
+      "to": "schneeklaue-ruin-2",
+      "type": "mountain-trail",
+      "distanceKm": 0.99,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "schneeklaue-wp-03",
+      "to": "schneeklaue-cave-3",
+      "type": "river-crossing",
+      "distanceKm": 2.97,
+      "optional": false,
+      "secret": true
+    },
+    {
+      "from": "schneeklaue-wp-04",
+      "to": "schneeklaue-temple-4",
+      "type": "side-road",
+      "distanceKm": 1.93,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "schneeklaue-temple-4",
+      "to": "schneeklaue-wp-06",
+      "type": "shortcut",
+      "distanceKm": 3.31,
+      "optional": true
+    },
+    {
+      "from": "schneeklaue-wp-05",
+      "to": "schneeklaue-lookout-5",
+      "type": "hidden-path",
+      "distanceKm": 0.73,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "schneeklaue-wp-06",
+      "to": "schneeklaue-camp-6",
+      "type": "mountain-trail",
+      "distanceKm": 3.6,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "schneeklaue-wp-07",
+      "to": "schneeklaue-shrine-7",
+      "type": "river-crossing",
+      "distanceKm": 1.91,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "schneeklaue-shrine-7",
+      "to": "schneeklaue-wp-09",
+      "type": "shortcut",
+      "distanceKm": 3.92,
+      "optional": true
+    },
+    {
+      "from": "schneeklaue-wp-08",
+      "to": "schneeklaue-dungeon-8",
+      "type": "side-road",
+      "distanceKm": 3.04,
+      "optional": true,
+      "secret": true
+    },
+    {
+      "from": "schneeklaue-wp-08",
+      "to": "schneeklaue-boss-9",
+      "type": "hidden-path",
+      "distanceKm": 0.89,
+      "optional": false,
+      "secret": false
+    }
+  ],
+  "quests": [
+    {
+      "id": "schneeklaue-quest-1",
+      "title": "Laufe zu Die Schneeklaue Grenzdorf.",
+      "targetPlaceId": "schneeklaue-village-0",
+      "targetKm": 127.27,
+      "xpReward": 200,
+      "type": "travel",
+      "description": "Regionsquest in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-quest-2",
+      "title": "Erreiche Die Schneeklaue Verfallene Ruine.",
+      "targetPlaceId": "schneeklaue-ruin-2",
+      "targetKm": 141.82,
+      "xpReward": 215,
+      "type": "explore",
+      "description": "Regionsquest in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-quest-3",
+      "title": "Erkunde die Gegend um Die Schneeklaue Mondtempel.",
+      "targetPlaceId": "schneeklaue-temple-4",
+      "targetKm": 156.36,
+      "xpReward": 230,
+      "type": "npc",
+      "description": "Regionsquest in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-quest-4",
+      "title": "Suche den Einsiedler nahe Die Schneeklaue Jägerlager.",
+      "targetPlaceId": "schneeklaue-camp-6",
+      "targetKm": 170.91,
+      "xpReward": 245,
+      "type": "boss",
+      "description": "Regionsquest in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-quest-5",
+      "title": "Besiege den Wächter bei Die Schneeklaue Tiefer Dungeon.",
+      "targetPlaceId": "schneeklaue-dungeon-8",
+      "targetKm": 185.45,
+      "xpReward": 260,
+      "type": "collect",
+      "description": "Regionsquest in Die Schneeklaue: Frostwinde und alte Schreine."
+    },
+    {
+      "id": "schneeklaue-quest-6",
+      "title": "Hole das Artefakt aus Die Schneeklaue Grenzdorf.",
+      "targetPlaceId": "schneeklaue-village-0",
+      "targetKm": 127.27,
+      "xpReward": 275,
+      "type": "travel",
+      "description": "Regionsquest in Die Schneeklaue: Frostwinde und alte Schreine."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "schneeklaue-npc-1",
+      "name": "Mira",
+      "role": "Händlerin",
+      "placeId": "schneeklaue-cave-3",
+      "visibleAtKm": 149.09
+    },
+    {
+      "id": "schneeklaue-npc-2",
+      "name": "Torven",
+      "role": "Wanderer",
+      "placeId": "schneeklaue-camp-6",
+      "visibleAtKm": 170.91
+    },
+    {
+      "id": "schneeklaue-npc-3",
+      "name": "Elyra",
+      "role": "Questgeberin",
+      "placeId": "schneeklaue-boss-9",
+      "visibleAtKm": 192.73
+    },
+    {
+      "id": "schneeklaue-npc-4",
+      "name": "Brann",
+      "role": "Schmied",
+      "placeId": "schneeklaue-ruin-2",
+      "visibleAtKm": 141.82
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "schneeklaue-collect-1",
+      "name": "Kräuterbund",
+      "type": "herb",
+      "x": 71.0,
+      "y": 64.0,
+      "visibleAtKm": 182.67
+    },
+    {
+      "id": "schneeklaue-collect-2",
+      "name": "Alte Schriftrolle",
+      "type": "scroll",
+      "x": 73.6,
+      "y": 29.8,
+      "visibleAtKm": 168.16
+    },
+    {
+      "id": "schneeklaue-collect-3",
+      "name": "Kristallsplitter",
+      "type": "crystal",
+      "x": 89.3,
+      "y": 28.4,
+      "visibleAtKm": 153.53
+    },
+    {
+      "id": "schneeklaue-collect-4",
+      "name": "Reliktfragment",
+      "type": "relic",
+      "x": 46.5,
+      "y": 52.3,
+      "visibleAtKm": 179.63
+    },
+    {
+      "id": "schneeklaue-collect-5",
+      "name": "Goldversteck",
+      "type": "gold",
+      "x": 39.9,
+      "y": 58.3,
+      "visibleAtKm": 185.63
+    }
+  ],
+  "dynamicEvents": [
+    {
+      "id": "schneeklaue-event-1",
+      "kind": "merchant",
+      "title": "Ein Händler taucht auf",
+      "minKm": 133.33,
+      "description": "Dynamisches Ereignis in Die Schneeklaue."
+    },
+    {
+      "id": "schneeklaue-event-2",
+      "kind": "wanderer",
+      "title": "Ein Wanderer bittet um Hilfe",
+      "minKm": 146.67,
+      "description": "Dynamisches Ereignis in Die Schneeklaue."
+    },
+    {
+      "id": "schneeklaue-event-3",
+      "kind": "monster",
+      "title": "Ein Hinterhalt im Nebel",
+      "minKm": 160.0,
+      "description": "Dynamisches Ereignis in Die Schneeklaue."
+    },
+    {
+      "id": "schneeklaue-event-4",
+      "kind": "weather",
+      "title": "Das Wetter schlägt um",
+      "minKm": 173.33,
+      "description": "Dynamisches Ereignis in Die Schneeklaue."
+    },
+    {
+      "id": "schneeklaue-event-5",
+      "kind": "treasure",
+      "title": "Eine Schatztruhe funkelt",
+      "minKm": 186.67,
+      "description": "Dynamisches Ereignis in Die Schneeklaue."
+    }
+  ],
+  "nextRegion": "silberhuegel"
+}

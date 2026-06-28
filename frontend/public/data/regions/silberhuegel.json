@@ -1,0 +1,530 @@
+{
+  "slug": "silberhuegel",
+  "name": "Silberhügel",
+  "subtitle": "Heilige Quellen",
+  "order": 5,
+  "biome": "hills",
+  "icon": "💧",
+  "recommendedKm": 100,
+  "startKm": 200,
+  "endKm": 300,
+  "mapImage": "/maps/regions/silberhuegel.webp",
+  "description": "Silberhügel ist Gebiet 5 der Reise durch Eldria. Heilige Quellen. Es enthält verzweigte Wege, optionale Routen, geheime Pfade, Sackgassen und mehrere Entdeckungen.",
+  "nodes": [
+    {
+      "id": "silberhuegel-wp-00",
+      "name": "Silberhügel Wegstein 1",
+      "type": "waypoint",
+      "x": 6.5,
+      "y": 35.7,
+      "km": 200.0,
+      "visibleAtKm": 200.0
+    },
+    {
+      "id": "silberhuegel-wp-01",
+      "name": "Silberhügel Wegstein 2",
+      "type": "waypoint",
+      "x": 15.0,
+      "y": 49.8,
+      "km": 211.11,
+      "visibleAtKm": 211.11
+    },
+    {
+      "id": "silberhuegel-wp-02",
+      "name": "Silberhügel Wegstein 3",
+      "type": "waypoint",
+      "x": 24.5,
+      "y": 63.6,
+      "km": 222.22,
+      "visibleAtKm": 222.22
+    },
+    {
+      "id": "silberhuegel-wp-03",
+      "name": "Silberhügel Wegstein 4",
+      "type": "waypoint",
+      "x": 36.4,
+      "y": 77.0,
+      "km": 233.33,
+      "visibleAtKm": 233.33
+    },
+    {
+      "id": "silberhuegel-wp-04",
+      "name": "Silberhügel Wegstein 5",
+      "type": "waypoint",
+      "x": 44.4,
+      "y": 70.1,
+      "km": 244.44,
+      "visibleAtKm": 244.44
+    },
+    {
+      "id": "silberhuegel-wp-05",
+      "name": "Silberhügel Wegstein 6",
+      "type": "waypoint",
+      "x": 53.2,
+      "y": 55.3,
+      "km": 255.56,
+      "visibleAtKm": 255.56
+    },
+    {
+      "id": "silberhuegel-wp-06",
+      "name": "Silberhügel Wegstein 7",
+      "type": "waypoint",
+      "x": 60.6,
+      "y": 38.9,
+      "km": 266.67,
+      "visibleAtKm": 266.67
+    },
+    {
+      "id": "silberhuegel-wp-07",
+      "name": "Silberhügel Wegstein 8",
+      "type": "waypoint",
+      "x": 71.5,
+      "y": 34.6,
+      "km": 277.78,
+      "visibleAtKm": 277.78
+    },
+    {
+      "id": "silberhuegel-wp-08",
+      "name": "Silberhügel Wegstein 9",
+      "type": "waypoint",
+      "x": 79.7,
+      "y": 42.9,
+      "km": 288.89,
+      "visibleAtKm": 288.89
+    },
+    {
+      "id": "silberhuegel-wp-09",
+      "name": "Silberhügel Wegstein 10",
+      "type": "waypoint",
+      "x": 89.3,
+      "y": 63.6,
+      "km": 300.0,
+      "visibleAtKm": 300.0
+    }
+  ],
+  "places": [
+    {
+      "id": "silberhuegel-village-0",
+      "name": "Silberhügel Grenzdorf",
+      "type": "village",
+      "x": 9.4,
+      "y": 34.2,
+      "km": 209.09,
+      "visibleAtKm": 209.09,
+      "description": "Grenzdorf in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-bridge-1",
+      "name": "Silberhügel Alte Brücke",
+      "type": "bridge",
+      "x": 25.2,
+      "y": 55.7,
+      "km": 218.18,
+      "visibleAtKm": 218.18,
+      "description": "Alte Brücke in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-ruin-2",
+      "name": "Silberhügel Verfallene Ruine",
+      "type": "ruin",
+      "x": 28.0,
+      "y": 54.7,
+      "km": 227.27,
+      "visibleAtKm": 227.27,
+      "description": "Verfallene Ruine in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-cave-3",
+      "name": "Silberhügel Versteckte Höhle",
+      "type": "cave",
+      "x": 34.4,
+      "y": 88,
+      "km": 236.36,
+      "visibleAtKm": 236.36,
+      "description": "Versteckte Höhle in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-temple-4",
+      "name": "Silberhügel Mondtempel",
+      "type": "temple",
+      "x": 40.8,
+      "y": 59.3,
+      "km": 245.45,
+      "visibleAtKm": 245.45,
+      "description": "Mondtempel in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-lookout-5",
+      "name": "Silberhügel Aussichtspunkt",
+      "type": "lookout",
+      "x": 50.4,
+      "y": 43.9,
+      "km": 254.55,
+      "visibleAtKm": 254.55,
+      "description": "Aussichtspunkt in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-camp-6",
+      "name": "Silberhügel Jägerlager",
+      "type": "camp",
+      "x": 68.5,
+      "y": 44.4,
+      "km": 263.64,
+      "visibleAtKm": 263.64,
+      "description": "Jägerlager in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-shrine-7",
+      "name": "Silberhügel Wegschrein",
+      "type": "shrine",
+      "x": 65.0,
+      "y": 48.8,
+      "km": 272.73,
+      "visibleAtKm": 272.73,
+      "description": "Wegschrein in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-dungeon-8",
+      "name": "Silberhügel Tiefer Dungeon",
+      "type": "dungeon",
+      "x": 78.7,
+      "y": 37.6,
+      "km": 281.82,
+      "visibleAtKm": 281.82,
+      "description": "Tiefer Dungeon in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-boss-9",
+      "name": "Silberhügel Gebietswächter",
+      "type": "boss",
+      "x": 95,
+      "y": 52.7,
+      "km": 290.91,
+      "visibleAtKm": 290.91,
+      "description": "Gebietswächter in Silberhügel: Heilige Quellen."
+    }
+  ],
+  "connections": [
+    {
+      "from": "silberhuegel-wp-00",
+      "to": "silberhuegel-wp-01",
+      "type": "forest-path",
+      "distanceKm": 11.11
+    },
+    {
+      "from": "silberhuegel-wp-01",
+      "to": "silberhuegel-wp-02",
+      "type": "main-road",
+      "distanceKm": 11.11
+    },
+    {
+      "from": "silberhuegel-wp-02",
+      "to": "silberhuegel-wp-03",
+      "type": "main-road",
+      "distanceKm": 11.11
+    },
+    {
+      "from": "silberhuegel-wp-03",
+      "to": "silberhuegel-wp-04",
+      "type": "forest-path",
+      "distanceKm": 11.11
+    },
+    {
+      "from": "silberhuegel-wp-04",
+      "to": "silberhuegel-wp-05",
+      "type": "main-road",
+      "distanceKm": 11.11
+    },
+    {
+      "from": "silberhuegel-wp-05",
+      "to": "silberhuegel-wp-06",
+      "type": "main-road",
+      "distanceKm": 11.11
+    },
+    {
+      "from": "silberhuegel-wp-06",
+      "to": "silberhuegel-wp-07",
+      "type": "forest-path",
+      "distanceKm": 11.11
+    },
+    {
+      "from": "silberhuegel-wp-07",
+      "to": "silberhuegel-wp-08",
+      "type": "main-road",
+      "distanceKm": 11.11
+    },
+    {
+      "from": "silberhuegel-wp-08",
+      "to": "silberhuegel-wp-09",
+      "type": "main-road",
+      "distanceKm": 11.11
+    },
+    {
+      "from": "silberhuegel-wp-00",
+      "to": "silberhuegel-village-0",
+      "type": "side-road",
+      "distanceKm": 1.44,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "silberhuegel-wp-01",
+      "to": "silberhuegel-bridge-1",
+      "type": "hidden-path",
+      "distanceKm": 1.93,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "silberhuegel-bridge-1",
+      "to": "silberhuegel-wp-03",
+      "type": "shortcut",
+      "distanceKm": 4.02,
+      "optional": true
+    },
+    {
+      "from": "silberhuegel-wp-02",
+      "to": "silberhuegel-ruin-2",
+      "type": "mountain-trail",
+      "distanceKm": 1.76,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "silberhuegel-wp-03",
+      "to": "silberhuegel-cave-3",
+      "type": "river-crossing",
+      "distanceKm": 2.38,
+      "optional": false,
+      "secret": true
+    },
+    {
+      "from": "silberhuegel-wp-04",
+      "to": "silberhuegel-temple-4",
+      "type": "side-road",
+      "distanceKm": 1.14,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "silberhuegel-temple-4",
+      "to": "silberhuegel-wp-06",
+      "type": "shortcut",
+      "distanceKm": 1.87,
+      "optional": true
+    },
+    {
+      "from": "silberhuegel-wp-05",
+      "to": "silberhuegel-lookout-5",
+      "type": "hidden-path",
+      "distanceKm": 1.76,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "silberhuegel-wp-06",
+      "to": "silberhuegel-camp-6",
+      "type": "mountain-trail",
+      "distanceKm": 2.89,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "silberhuegel-wp-07",
+      "to": "silberhuegel-shrine-7",
+      "type": "river-crossing",
+      "distanceKm": 3.21,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "silberhuegel-shrine-7",
+      "to": "silberhuegel-wp-09",
+      "type": "shortcut",
+      "distanceKm": 3.72,
+      "optional": true
+    },
+    {
+      "from": "silberhuegel-wp-08",
+      "to": "silberhuegel-dungeon-8",
+      "type": "side-road",
+      "distanceKm": 1.07,
+      "optional": true,
+      "secret": true
+    },
+    {
+      "from": "silberhuegel-wp-08",
+      "to": "silberhuegel-boss-9",
+      "type": "hidden-path",
+      "distanceKm": 2.04,
+      "optional": false,
+      "secret": false
+    }
+  ],
+  "quests": [
+    {
+      "id": "silberhuegel-quest-1",
+      "title": "Laufe zu Silberhügel Grenzdorf.",
+      "targetPlaceId": "silberhuegel-village-0",
+      "targetKm": 209.09,
+      "xpReward": 225,
+      "type": "travel",
+      "description": "Regionsquest in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-quest-2",
+      "title": "Erreiche Silberhügel Verfallene Ruine.",
+      "targetPlaceId": "silberhuegel-ruin-2",
+      "targetKm": 227.27,
+      "xpReward": 240,
+      "type": "explore",
+      "description": "Regionsquest in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-quest-3",
+      "title": "Erkunde die Gegend um Silberhügel Mondtempel.",
+      "targetPlaceId": "silberhuegel-temple-4",
+      "targetKm": 245.45,
+      "xpReward": 255,
+      "type": "npc",
+      "description": "Regionsquest in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-quest-4",
+      "title": "Suche den Einsiedler nahe Silberhügel Jägerlager.",
+      "targetPlaceId": "silberhuegel-camp-6",
+      "targetKm": 263.64,
+      "xpReward": 270,
+      "type": "boss",
+      "description": "Regionsquest in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-quest-5",
+      "title": "Besiege den Wächter bei Silberhügel Tiefer Dungeon.",
+      "targetPlaceId": "silberhuegel-dungeon-8",
+      "targetKm": 281.82,
+      "xpReward": 285,
+      "type": "collect",
+      "description": "Regionsquest in Silberhügel: Heilige Quellen."
+    },
+    {
+      "id": "silberhuegel-quest-6",
+      "title": "Hole das Artefakt aus Silberhügel Grenzdorf.",
+      "targetPlaceId": "silberhuegel-village-0",
+      "targetKm": 209.09,
+      "xpReward": 300,
+      "type": "travel",
+      "description": "Regionsquest in Silberhügel: Heilige Quellen."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "silberhuegel-npc-1",
+      "name": "Mira",
+      "role": "Händlerin",
+      "placeId": "silberhuegel-cave-3",
+      "visibleAtKm": 236.36
+    },
+    {
+      "id": "silberhuegel-npc-2",
+      "name": "Torven",
+      "role": "Wanderer",
+      "placeId": "silberhuegel-camp-6",
+      "visibleAtKm": 263.64
+    },
+    {
+      "id": "silberhuegel-npc-3",
+      "name": "Elyra",
+      "role": "Questgeberin",
+      "placeId": "silberhuegel-boss-9",
+      "visibleAtKm": 290.91
+    },
+    {
+      "id": "silberhuegel-npc-4",
+      "name": "Brann",
+      "role": "Schmied",
+      "placeId": "silberhuegel-ruin-2",
+      "visibleAtKm": 227.27
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "silberhuegel-collect-1",
+      "name": "Kräuterbund",
+      "type": "herb",
+      "x": 21.3,
+      "y": 66.1,
+      "visibleAtKm": 236.78
+    },
+    {
+      "id": "silberhuegel-collect-2",
+      "name": "Alte Schriftrolle",
+      "type": "scroll",
+      "x": 89.5,
+      "y": 72.7,
+      "visibleAtKm": 285.03
+    },
+    {
+      "id": "silberhuegel-collect-3",
+      "name": "Kristallsplitter",
+      "type": "crystal",
+      "x": 37.0,
+      "y": 82.6,
+      "visibleAtKm": 275.8
+    },
+    {
+      "id": "silberhuegel-collect-4",
+      "name": "Reliktfragment",
+      "type": "relic",
+      "x": 19.5,
+      "y": 83.4,
+      "visibleAtKm": 220.95
+    },
+    {
+      "id": "silberhuegel-collect-5",
+      "name": "Goldversteck",
+      "type": "gold",
+      "x": 91.3,
+      "y": 32.5,
+      "visibleAtKm": 232.23
+    }
+  ],
+  "dynamicEvents": [
+    {
+      "id": "silberhuegel-event-1",
+      "kind": "merchant",
+      "title": "Ein Händler taucht auf",
+      "minKm": 216.67,
+      "description": "Dynamisches Ereignis in Silberhügel."
+    },
+    {
+      "id": "silberhuegel-event-2",
+      "kind": "wanderer",
+      "title": "Ein Wanderer bittet um Hilfe",
+      "minKm": 233.33,
+      "description": "Dynamisches Ereignis in Silberhügel."
+    },
+    {
+      "id": "silberhuegel-event-3",
+      "kind": "monster",
+      "title": "Ein Hinterhalt im Nebel",
+      "minKm": 250.0,
+      "description": "Dynamisches Ereignis in Silberhügel."
+    },
+    {
+      "id": "silberhuegel-event-4",
+      "kind": "weather",
+      "title": "Das Wetter schlägt um",
+      "minKm": 266.67,
+      "description": "Dynamisches Ereignis in Silberhügel."
+    },
+    {
+      "id": "silberhuegel-event-5",
+      "kind": "treasure",
+      "title": "Eine Schatztruhe funkelt",
+      "minKm": 283.33,
+      "description": "Dynamisches Ereignis in Silberhügel."
+    }
+  ],
+  "nextRegion": "grunward"
+}

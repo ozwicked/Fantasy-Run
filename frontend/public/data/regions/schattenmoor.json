@@ -1,0 +1,530 @@
+{
+  "slug": "schattenmoor",
+  "name": "Schattenmoor",
+  "subtitle": "Sümpfe und Geheimnisse",
+  "order": 11,
+  "biome": "swamp",
+  "icon": "🌫️",
+  "recommendedKm": 320,
+  "startKm": 1230,
+  "endKm": 1550,
+  "mapImage": "/maps/regions/schattenmoor.webp",
+  "description": "Schattenmoor ist Gebiet 11 der Reise durch Eldria. Sümpfe und Geheimnisse. Es enthält verzweigte Wege, optionale Routen, geheime Pfade, Sackgassen und mehrere Entdeckungen.",
+  "nodes": [
+    {
+      "id": "schattenmoor-wp-00",
+      "name": "Schattenmoor Wegstein 1",
+      "type": "waypoint",
+      "x": 7.3,
+      "y": 33.8,
+      "km": 1230.0,
+      "visibleAtKm": 1230.0
+    },
+    {
+      "id": "schattenmoor-wp-01",
+      "name": "Schattenmoor Wegstein 2",
+      "type": "waypoint",
+      "x": 17.5,
+      "y": 42.3,
+      "km": 1265.56,
+      "visibleAtKm": 1265.56
+    },
+    {
+      "id": "schattenmoor-wp-02",
+      "name": "Schattenmoor Wegstein 3",
+      "type": "waypoint",
+      "x": 23.6,
+      "y": 59.3,
+      "km": 1301.11,
+      "visibleAtKm": 1301.11
+    },
+    {
+      "id": "schattenmoor-wp-03",
+      "name": "Schattenmoor Wegstein 4",
+      "type": "waypoint",
+      "x": 33.7,
+      "y": 74.0,
+      "km": 1336.67,
+      "visibleAtKm": 1336.67
+    },
+    {
+      "id": "schattenmoor-wp-04",
+      "name": "Schattenmoor Wegstein 5",
+      "type": "waypoint",
+      "x": 46.5,
+      "y": 73.9,
+      "km": 1372.22,
+      "visibleAtKm": 1372.22
+    },
+    {
+      "id": "schattenmoor-wp-05",
+      "name": "Schattenmoor Wegstein 6",
+      "type": "waypoint",
+      "x": 51.3,
+      "y": 57.7,
+      "km": 1407.78,
+      "visibleAtKm": 1407.78
+    },
+    {
+      "id": "schattenmoor-wp-06",
+      "name": "Schattenmoor Wegstein 7",
+      "type": "waypoint",
+      "x": 60.6,
+      "y": 39.9,
+      "km": 1443.33,
+      "visibleAtKm": 1443.33
+    },
+    {
+      "id": "schattenmoor-wp-07",
+      "name": "Schattenmoor Wegstein 8",
+      "type": "waypoint",
+      "x": 69.8,
+      "y": 36.9,
+      "km": 1478.89,
+      "visibleAtKm": 1478.89
+    },
+    {
+      "id": "schattenmoor-wp-08",
+      "name": "Schattenmoor Wegstein 9",
+      "type": "waypoint",
+      "x": 81.1,
+      "y": 43.2,
+      "km": 1514.44,
+      "visibleAtKm": 1514.44
+    },
+    {
+      "id": "schattenmoor-wp-09",
+      "name": "Schattenmoor Wegstein 10",
+      "type": "waypoint",
+      "x": 88.7,
+      "y": 62.4,
+      "km": 1550.0,
+      "visibleAtKm": 1550.0
+    }
+  ],
+  "places": [
+    {
+      "id": "schattenmoor-village-0",
+      "name": "Schattenmoor Grenzdorf",
+      "type": "village",
+      "x": 17.8,
+      "y": 39.3,
+      "km": 1259.09,
+      "visibleAtKm": 1259.09,
+      "description": "Grenzdorf in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-bridge-1",
+      "name": "Schattenmoor Alte Brücke",
+      "type": "bridge",
+      "x": 17.9,
+      "y": 38.8,
+      "km": 1288.18,
+      "visibleAtKm": 1288.18,
+      "description": "Alte Brücke in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-ruin-2",
+      "name": "Schattenmoor Verfallene Ruine",
+      "type": "ruin",
+      "x": 25.9,
+      "y": 48.4,
+      "km": 1317.27,
+      "visibleAtKm": 1317.27,
+      "description": "Verfallene Ruine in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-cave-3",
+      "name": "Schattenmoor Versteckte Höhle",
+      "type": "cave",
+      "x": 42.0,
+      "y": 78.6,
+      "km": 1346.36,
+      "visibleAtKm": 1346.36,
+      "description": "Versteckte Höhle in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-temple-4",
+      "name": "Schattenmoor Mondtempel",
+      "type": "temple",
+      "x": 51.5,
+      "y": 88,
+      "km": 1375.45,
+      "visibleAtKm": 1375.45,
+      "description": "Mondtempel in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-lookout-5",
+      "name": "Schattenmoor Aussichtspunkt",
+      "type": "lookout",
+      "x": 50.9,
+      "y": 60.2,
+      "km": 1404.55,
+      "visibleAtKm": 1404.55,
+      "description": "Aussichtspunkt in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-camp-6",
+      "name": "Schattenmoor Jägerlager",
+      "type": "camp",
+      "x": 71.8,
+      "y": 35.7,
+      "km": 1433.64,
+      "visibleAtKm": 1433.64,
+      "description": "Jägerlager in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-shrine-7",
+      "name": "Schattenmoor Wegschrein",
+      "type": "shrine",
+      "x": 72.6,
+      "y": 30.2,
+      "km": 1462.73,
+      "visibleAtKm": 1462.73,
+      "description": "Wegschrein in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-dungeon-8",
+      "name": "Schattenmoor Tiefer Dungeon",
+      "type": "dungeon",
+      "x": 71.1,
+      "y": 31.4,
+      "km": 1491.82,
+      "visibleAtKm": 1491.82,
+      "description": "Tiefer Dungeon in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-boss-9",
+      "name": "Schattenmoor Gebietswächter",
+      "type": "boss",
+      "x": 93.8,
+      "y": 76.0,
+      "km": 1520.91,
+      "visibleAtKm": 1520.91,
+      "description": "Gebietswächter in Schattenmoor: Sümpfe und Geheimnisse."
+    }
+  ],
+  "connections": [
+    {
+      "from": "schattenmoor-wp-00",
+      "to": "schattenmoor-wp-01",
+      "type": "forest-path",
+      "distanceKm": 35.56
+    },
+    {
+      "from": "schattenmoor-wp-01",
+      "to": "schattenmoor-wp-02",
+      "type": "main-road",
+      "distanceKm": 35.56
+    },
+    {
+      "from": "schattenmoor-wp-02",
+      "to": "schattenmoor-wp-03",
+      "type": "main-road",
+      "distanceKm": 35.56
+    },
+    {
+      "from": "schattenmoor-wp-03",
+      "to": "schattenmoor-wp-04",
+      "type": "forest-path",
+      "distanceKm": 35.56
+    },
+    {
+      "from": "schattenmoor-wp-04",
+      "to": "schattenmoor-wp-05",
+      "type": "main-road",
+      "distanceKm": 35.56
+    },
+    {
+      "from": "schattenmoor-wp-05",
+      "to": "schattenmoor-wp-06",
+      "type": "main-road",
+      "distanceKm": 35.56
+    },
+    {
+      "from": "schattenmoor-wp-06",
+      "to": "schattenmoor-wp-07",
+      "type": "forest-path",
+      "distanceKm": 35.56
+    },
+    {
+      "from": "schattenmoor-wp-07",
+      "to": "schattenmoor-wp-08",
+      "type": "main-road",
+      "distanceKm": 35.56
+    },
+    {
+      "from": "schattenmoor-wp-08",
+      "to": "schattenmoor-wp-09",
+      "type": "main-road",
+      "distanceKm": 35.56
+    },
+    {
+      "from": "schattenmoor-wp-00",
+      "to": "schattenmoor-village-0",
+      "type": "side-road",
+      "distanceKm": 2.26,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "schattenmoor-wp-01",
+      "to": "schattenmoor-bridge-1",
+      "type": "hidden-path",
+      "distanceKm": 0.93,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "schattenmoor-bridge-1",
+      "to": "schattenmoor-wp-03",
+      "type": "shortcut",
+      "distanceKm": 2.01,
+      "optional": true
+    },
+    {
+      "from": "schattenmoor-wp-02",
+      "to": "schattenmoor-ruin-2",
+      "type": "mountain-trail",
+      "distanceKm": 1.94,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "schattenmoor-wp-03",
+      "to": "schattenmoor-cave-3",
+      "type": "river-crossing",
+      "distanceKm": 3.24,
+      "optional": false,
+      "secret": true
+    },
+    {
+      "from": "schattenmoor-wp-04",
+      "to": "schattenmoor-temple-4",
+      "type": "side-road",
+      "distanceKm": 2.87,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "schattenmoor-temple-4",
+      "to": "schattenmoor-wp-06",
+      "type": "shortcut",
+      "distanceKm": 3.92,
+      "optional": true
+    },
+    {
+      "from": "schattenmoor-wp-05",
+      "to": "schattenmoor-lookout-5",
+      "type": "hidden-path",
+      "distanceKm": 1.12,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "schattenmoor-wp-06",
+      "to": "schattenmoor-camp-6",
+      "type": "mountain-trail",
+      "distanceKm": 3.6,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "schattenmoor-wp-07",
+      "to": "schattenmoor-shrine-7",
+      "type": "river-crossing",
+      "distanceKm": 1.44,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "schattenmoor-shrine-7",
+      "to": "schattenmoor-wp-09",
+      "type": "shortcut",
+      "distanceKm": 2.99,
+      "optional": true
+    },
+    {
+      "from": "schattenmoor-wp-08",
+      "to": "schattenmoor-dungeon-8",
+      "type": "side-road",
+      "distanceKm": 3.66,
+      "optional": true,
+      "secret": true
+    },
+    {
+      "from": "schattenmoor-wp-08",
+      "to": "schattenmoor-boss-9",
+      "type": "hidden-path",
+      "distanceKm": 2.98,
+      "optional": false,
+      "secret": false
+    }
+  ],
+  "quests": [
+    {
+      "id": "schattenmoor-quest-1",
+      "title": "Laufe zu Schattenmoor Grenzdorf.",
+      "targetPlaceId": "schattenmoor-village-0",
+      "targetKm": 1259.09,
+      "xpReward": 375,
+      "type": "travel",
+      "description": "Regionsquest in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-quest-2",
+      "title": "Erreiche Schattenmoor Verfallene Ruine.",
+      "targetPlaceId": "schattenmoor-ruin-2",
+      "targetKm": 1317.27,
+      "xpReward": 390,
+      "type": "explore",
+      "description": "Regionsquest in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-quest-3",
+      "title": "Erkunde die Gegend um Schattenmoor Mondtempel.",
+      "targetPlaceId": "schattenmoor-temple-4",
+      "targetKm": 1375.45,
+      "xpReward": 405,
+      "type": "npc",
+      "description": "Regionsquest in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-quest-4",
+      "title": "Suche den Einsiedler nahe Schattenmoor Jägerlager.",
+      "targetPlaceId": "schattenmoor-camp-6",
+      "targetKm": 1433.64,
+      "xpReward": 420,
+      "type": "boss",
+      "description": "Regionsquest in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-quest-5",
+      "title": "Besiege den Wächter bei Schattenmoor Tiefer Dungeon.",
+      "targetPlaceId": "schattenmoor-dungeon-8",
+      "targetKm": 1491.82,
+      "xpReward": 435,
+      "type": "collect",
+      "description": "Regionsquest in Schattenmoor: Sümpfe und Geheimnisse."
+    },
+    {
+      "id": "schattenmoor-quest-6",
+      "title": "Hole das Artefakt aus Schattenmoor Grenzdorf.",
+      "targetPlaceId": "schattenmoor-village-0",
+      "targetKm": 1259.09,
+      "xpReward": 450,
+      "type": "travel",
+      "description": "Regionsquest in Schattenmoor: Sümpfe und Geheimnisse."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "schattenmoor-npc-1",
+      "name": "Mira",
+      "role": "Händlerin",
+      "placeId": "schattenmoor-cave-3",
+      "visibleAtKm": 1346.36
+    },
+    {
+      "id": "schattenmoor-npc-2",
+      "name": "Torven",
+      "role": "Wanderer",
+      "placeId": "schattenmoor-camp-6",
+      "visibleAtKm": 1433.64
+    },
+    {
+      "id": "schattenmoor-npc-3",
+      "name": "Elyra",
+      "role": "Questgeberin",
+      "placeId": "schattenmoor-boss-9",
+      "visibleAtKm": 1520.91
+    },
+    {
+      "id": "schattenmoor-npc-4",
+      "name": "Brann",
+      "role": "Schmied",
+      "placeId": "schattenmoor-ruin-2",
+      "visibleAtKm": 1317.27
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "schattenmoor-collect-1",
+      "name": "Kräuterbund",
+      "type": "herb",
+      "x": 47.4,
+      "y": 14.3,
+      "visibleAtKm": 1492.86
+    },
+    {
+      "id": "schattenmoor-collect-2",
+      "name": "Alte Schriftrolle",
+      "type": "scroll",
+      "x": 67.8,
+      "y": 42.2,
+      "visibleAtKm": 1490.35
+    },
+    {
+      "id": "schattenmoor-collect-3",
+      "name": "Kristallsplitter",
+      "type": "crystal",
+      "x": 57.3,
+      "y": 27.1,
+      "visibleAtKm": 1362.61
+    },
+    {
+      "id": "schattenmoor-collect-4",
+      "name": "Reliktfragment",
+      "type": "relic",
+      "x": 17.6,
+      "y": 13.2,
+      "visibleAtKm": 1417.32
+    },
+    {
+      "id": "schattenmoor-collect-5",
+      "name": "Goldversteck",
+      "type": "gold",
+      "x": 15.3,
+      "y": 56.8,
+      "visibleAtKm": 1276.03
+    }
+  ],
+  "dynamicEvents": [
+    {
+      "id": "schattenmoor-event-1",
+      "kind": "merchant",
+      "title": "Ein Händler taucht auf",
+      "minKm": 1283.33,
+      "description": "Dynamisches Ereignis in Schattenmoor."
+    },
+    {
+      "id": "schattenmoor-event-2",
+      "kind": "wanderer",
+      "title": "Ein Wanderer bittet um Hilfe",
+      "minKm": 1336.67,
+      "description": "Dynamisches Ereignis in Schattenmoor."
+    },
+    {
+      "id": "schattenmoor-event-3",
+      "kind": "monster",
+      "title": "Ein Hinterhalt im Nebel",
+      "minKm": 1390.0,
+      "description": "Dynamisches Ereignis in Schattenmoor."
+    },
+    {
+      "id": "schattenmoor-event-4",
+      "kind": "weather",
+      "title": "Das Wetter schlägt um",
+      "minKm": 1443.33,
+      "description": "Dynamisches Ereignis in Schattenmoor."
+    },
+    {
+      "id": "schattenmoor-event-5",
+      "kind": "treasure",
+      "title": "Eine Schatztruhe funkelt",
+      "minKm": 1496.67,
+      "description": "Dynamisches Ereignis in Schattenmoor."
+    }
+  ],
+  "nextRegion": "drachenpass"
+}

@@ -1,0 +1,530 @@
+{
+  "slug": "sylvaris",
+  "name": "Sylvaris",
+  "subtitle": "Wälder der Uralten",
+  "order": 1,
+  "biome": "forest",
+  "icon": "🌲",
+  "recommendedKm": 20,
+  "startKm": 0,
+  "endKm": 20,
+  "mapImage": "/maps/regions/sylvaris.webp",
+  "description": "Sylvaris ist Gebiet 1 der Reise durch Eldria. Wälder der Uralten. Es enthält verzweigte Wege, optionale Routen, geheime Pfade, Sackgassen und mehrere Entdeckungen.",
+  "nodes": [
+    {
+      "id": "sylvaris-wp-00",
+      "name": "Sylvaris Wegstein 1",
+      "type": "waypoint",
+      "x": 8.1,
+      "y": 73.3,
+      "km": 0.0,
+      "visibleAtKm": 0.0
+    },
+    {
+      "id": "sylvaris-wp-01",
+      "name": "Sylvaris Wegstein 2",
+      "type": "waypoint",
+      "x": 19.3,
+      "y": 71.2,
+      "km": 2.22,
+      "visibleAtKm": 2.22
+    },
+    {
+      "id": "sylvaris-wp-02",
+      "name": "Sylvaris Wegstein 3",
+      "type": "waypoint",
+      "x": 27.3,
+      "y": 62.3,
+      "km": 4.44,
+      "visibleAtKm": 4.44
+    },
+    {
+      "id": "sylvaris-wp-03",
+      "name": "Sylvaris Wegstein 4",
+      "type": "waypoint",
+      "x": 35.8,
+      "y": 40.3,
+      "km": 6.67,
+      "visibleAtKm": 6.67
+    },
+    {
+      "id": "sylvaris-wp-04",
+      "name": "Sylvaris Wegstein 5",
+      "type": "waypoint",
+      "x": 41.6,
+      "y": 33.2,
+      "km": 8.89,
+      "visibleAtKm": 8.89
+    },
+    {
+      "id": "sylvaris-wp-05",
+      "name": "Sylvaris Wegstein 6",
+      "type": "waypoint",
+      "x": 54.2,
+      "y": 37.9,
+      "km": 11.11,
+      "visibleAtKm": 11.11
+    },
+    {
+      "id": "sylvaris-wp-06",
+      "name": "Sylvaris Wegstein 7",
+      "type": "waypoint",
+      "x": 62.0,
+      "y": 54.9,
+      "km": 13.33,
+      "visibleAtKm": 13.33
+    },
+    {
+      "id": "sylvaris-wp-07",
+      "name": "Sylvaris Wegstein 8",
+      "type": "waypoint",
+      "x": 72.7,
+      "y": 74.6,
+      "km": 15.56,
+      "visibleAtKm": 15.56
+    },
+    {
+      "id": "sylvaris-wp-08",
+      "name": "Sylvaris Wegstein 9",
+      "type": "waypoint",
+      "x": 79.5,
+      "y": 76.8,
+      "km": 17.78,
+      "visibleAtKm": 17.78
+    },
+    {
+      "id": "sylvaris-wp-09",
+      "name": "Sylvaris Wegstein 10",
+      "type": "waypoint",
+      "x": 86.8,
+      "y": 62.9,
+      "km": 20.0,
+      "visibleAtKm": 20.0
+    }
+  ],
+  "places": [
+    {
+      "id": "sylvaris-village-0",
+      "name": "Sylvaris Grenzdorf",
+      "type": "village",
+      "x": 17.1,
+      "y": 62.1,
+      "km": 1.82,
+      "visibleAtKm": 1.82,
+      "description": "Grenzdorf in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-bridge-1",
+      "name": "Sylvaris Alte Brücke",
+      "type": "bridge",
+      "x": 24.2,
+      "y": 73.1,
+      "km": 3.64,
+      "visibleAtKm": 3.64,
+      "description": "Alte Brücke in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-ruin-2",
+      "name": "Sylvaris Verfallene Ruine",
+      "type": "ruin",
+      "x": 38.2,
+      "y": 53.0,
+      "km": 5.45,
+      "visibleAtKm": 5.45,
+      "description": "Verfallene Ruine in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-cave-3",
+      "name": "Sylvaris Versteckte Höhle",
+      "type": "cave",
+      "x": 36.8,
+      "y": 52.5,
+      "km": 7.27,
+      "visibleAtKm": 7.27,
+      "description": "Versteckte Höhle in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-temple-4",
+      "name": "Sylvaris Mondtempel",
+      "type": "temple",
+      "x": 44.9,
+      "y": 27.1,
+      "km": 9.09,
+      "visibleAtKm": 9.09,
+      "description": "Mondtempel in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-lookout-5",
+      "name": "Sylvaris Aussichtspunkt",
+      "type": "lookout",
+      "x": 44.2,
+      "y": 52.0,
+      "km": 10.91,
+      "visibleAtKm": 10.91,
+      "description": "Aussichtspunkt in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-camp-6",
+      "name": "Sylvaris Jägerlager",
+      "type": "camp",
+      "x": 61.4,
+      "y": 70.8,
+      "km": 12.73,
+      "visibleAtKm": 12.73,
+      "description": "Jägerlager in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-shrine-7",
+      "name": "Sylvaris Wegschrein",
+      "type": "shrine",
+      "x": 64.1,
+      "y": 84.6,
+      "km": 14.55,
+      "visibleAtKm": 14.55,
+      "description": "Wegschrein in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-dungeon-8",
+      "name": "Sylvaris Tiefer Dungeon",
+      "type": "dungeon",
+      "x": 87.0,
+      "y": 88,
+      "km": 16.36,
+      "visibleAtKm": 16.36,
+      "description": "Tiefer Dungeon in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-boss-9",
+      "name": "Sylvaris Gebietswächter",
+      "type": "boss",
+      "x": 75.2,
+      "y": 58.8,
+      "km": 18.18,
+      "visibleAtKm": 18.18,
+      "description": "Gebietswächter in Sylvaris: Wälder der Uralten."
+    }
+  ],
+  "connections": [
+    {
+      "from": "sylvaris-wp-00",
+      "to": "sylvaris-wp-01",
+      "type": "forest-path",
+      "distanceKm": 2.22
+    },
+    {
+      "from": "sylvaris-wp-01",
+      "to": "sylvaris-wp-02",
+      "type": "main-road",
+      "distanceKm": 2.22
+    },
+    {
+      "from": "sylvaris-wp-02",
+      "to": "sylvaris-wp-03",
+      "type": "main-road",
+      "distanceKm": 2.22
+    },
+    {
+      "from": "sylvaris-wp-03",
+      "to": "sylvaris-wp-04",
+      "type": "forest-path",
+      "distanceKm": 2.22
+    },
+    {
+      "from": "sylvaris-wp-04",
+      "to": "sylvaris-wp-05",
+      "type": "main-road",
+      "distanceKm": 2.22
+    },
+    {
+      "from": "sylvaris-wp-05",
+      "to": "sylvaris-wp-06",
+      "type": "main-road",
+      "distanceKm": 2.22
+    },
+    {
+      "from": "sylvaris-wp-06",
+      "to": "sylvaris-wp-07",
+      "type": "forest-path",
+      "distanceKm": 2.22
+    },
+    {
+      "from": "sylvaris-wp-07",
+      "to": "sylvaris-wp-08",
+      "type": "main-road",
+      "distanceKm": 2.22
+    },
+    {
+      "from": "sylvaris-wp-08",
+      "to": "sylvaris-wp-09",
+      "type": "main-road",
+      "distanceKm": 2.22
+    },
+    {
+      "from": "sylvaris-wp-00",
+      "to": "sylvaris-village-0",
+      "type": "side-road",
+      "distanceKm": 0.77,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "sylvaris-wp-01",
+      "to": "sylvaris-bridge-1",
+      "type": "hidden-path",
+      "distanceKm": 3.01,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "sylvaris-bridge-1",
+      "to": "sylvaris-wp-03",
+      "type": "shortcut",
+      "distanceKm": 2.24,
+      "optional": true
+    },
+    {
+      "from": "sylvaris-wp-02",
+      "to": "sylvaris-ruin-2",
+      "type": "mountain-trail",
+      "distanceKm": 3.67,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "sylvaris-wp-03",
+      "to": "sylvaris-cave-3",
+      "type": "river-crossing",
+      "distanceKm": 1.8,
+      "optional": false,
+      "secret": true
+    },
+    {
+      "from": "sylvaris-wp-04",
+      "to": "sylvaris-temple-4",
+      "type": "side-road",
+      "distanceKm": 3.08,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "sylvaris-temple-4",
+      "to": "sylvaris-wp-06",
+      "type": "shortcut",
+      "distanceKm": 4.04,
+      "optional": true
+    },
+    {
+      "from": "sylvaris-wp-05",
+      "to": "sylvaris-lookout-5",
+      "type": "hidden-path",
+      "distanceKm": 1.36,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "sylvaris-wp-06",
+      "to": "sylvaris-camp-6",
+      "type": "mountain-trail",
+      "distanceKm": 2.38,
+      "optional": true,
+      "secret": false
+    },
+    {
+      "from": "sylvaris-wp-07",
+      "to": "sylvaris-shrine-7",
+      "type": "river-crossing",
+      "distanceKm": 3.66,
+      "optional": false,
+      "secret": false
+    },
+    {
+      "from": "sylvaris-shrine-7",
+      "to": "sylvaris-wp-09",
+      "type": "shortcut",
+      "distanceKm": 2.84,
+      "optional": true
+    },
+    {
+      "from": "sylvaris-wp-08",
+      "to": "sylvaris-dungeon-8",
+      "type": "side-road",
+      "distanceKm": 1.75,
+      "optional": true,
+      "secret": true
+    },
+    {
+      "from": "sylvaris-wp-08",
+      "to": "sylvaris-boss-9",
+      "type": "hidden-path",
+      "distanceKm": 1.46,
+      "optional": false,
+      "secret": false
+    }
+  ],
+  "quests": [
+    {
+      "id": "sylvaris-quest-1",
+      "title": "Laufe zu Sylvaris Grenzdorf.",
+      "targetPlaceId": "sylvaris-village-0",
+      "targetKm": 1.82,
+      "xpReward": 125,
+      "type": "travel",
+      "description": "Regionsquest in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-quest-2",
+      "title": "Erreiche Sylvaris Verfallene Ruine.",
+      "targetPlaceId": "sylvaris-ruin-2",
+      "targetKm": 5.45,
+      "xpReward": 140,
+      "type": "explore",
+      "description": "Regionsquest in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-quest-3",
+      "title": "Erkunde die Gegend um Sylvaris Mondtempel.",
+      "targetPlaceId": "sylvaris-temple-4",
+      "targetKm": 9.09,
+      "xpReward": 155,
+      "type": "npc",
+      "description": "Regionsquest in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-quest-4",
+      "title": "Suche den Einsiedler nahe Sylvaris Jägerlager.",
+      "targetPlaceId": "sylvaris-camp-6",
+      "targetKm": 12.73,
+      "xpReward": 170,
+      "type": "boss",
+      "description": "Regionsquest in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-quest-5",
+      "title": "Besiege den Wächter bei Sylvaris Tiefer Dungeon.",
+      "targetPlaceId": "sylvaris-dungeon-8",
+      "targetKm": 16.36,
+      "xpReward": 185,
+      "type": "collect",
+      "description": "Regionsquest in Sylvaris: Wälder der Uralten."
+    },
+    {
+      "id": "sylvaris-quest-6",
+      "title": "Hole das Artefakt aus Sylvaris Grenzdorf.",
+      "targetPlaceId": "sylvaris-village-0",
+      "targetKm": 1.82,
+      "xpReward": 200,
+      "type": "travel",
+      "description": "Regionsquest in Sylvaris: Wälder der Uralten."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "sylvaris-npc-1",
+      "name": "Mira",
+      "role": "Händlerin",
+      "placeId": "sylvaris-cave-3",
+      "visibleAtKm": 7.27
+    },
+    {
+      "id": "sylvaris-npc-2",
+      "name": "Torven",
+      "role": "Wanderer",
+      "placeId": "sylvaris-camp-6",
+      "visibleAtKm": 12.73
+    },
+    {
+      "id": "sylvaris-npc-3",
+      "name": "Elyra",
+      "role": "Questgeberin",
+      "placeId": "sylvaris-boss-9",
+      "visibleAtKm": 18.18
+    },
+    {
+      "id": "sylvaris-npc-4",
+      "name": "Brann",
+      "role": "Schmied",
+      "placeId": "sylvaris-ruin-2",
+      "visibleAtKm": 5.45
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "sylvaris-collect-1",
+      "name": "Kräuterbund",
+      "type": "herb",
+      "x": 74.1,
+      "y": 24.6,
+      "visibleAtKm": 12.27
+    },
+    {
+      "id": "sylvaris-collect-2",
+      "name": "Alte Schriftrolle",
+      "type": "scroll",
+      "x": 54.7,
+      "y": 52.1,
+      "visibleAtKm": 4.2
+    },
+    {
+      "id": "sylvaris-collect-3",
+      "name": "Kristallsplitter",
+      "type": "crystal",
+      "x": 63.3,
+      "y": 79.7,
+      "visibleAtKm": 7.42
+    },
+    {
+      "id": "sylvaris-collect-4",
+      "name": "Reliktfragment",
+      "type": "relic",
+      "x": 35.9,
+      "y": 79.1,
+      "visibleAtKm": 11.83
+    },
+    {
+      "id": "sylvaris-collect-5",
+      "name": "Goldversteck",
+      "type": "gold",
+      "x": 30.9,
+      "y": 10.7,
+      "visibleAtKm": 14.81
+    }
+  ],
+  "dynamicEvents": [
+    {
+      "id": "sylvaris-event-1",
+      "kind": "merchant",
+      "title": "Ein Händler taucht auf",
+      "minKm": 3.33,
+      "description": "Dynamisches Ereignis in Sylvaris."
+    },
+    {
+      "id": "sylvaris-event-2",
+      "kind": "wanderer",
+      "title": "Ein Wanderer bittet um Hilfe",
+      "minKm": 6.67,
+      "description": "Dynamisches Ereignis in Sylvaris."
+    },
+    {
+      "id": "sylvaris-event-3",
+      "kind": "monster",
+      "title": "Ein Hinterhalt im Nebel",
+      "minKm": 10.0,
+      "description": "Dynamisches Ereignis in Sylvaris."
+    },
+    {
+      "id": "sylvaris-event-4",
+      "kind": "weather",
+      "title": "Das Wetter schlägt um",
+      "minKm": 13.33,
+      "description": "Dynamisches Ereignis in Sylvaris."
+    },
+    {
+      "id": "sylvaris-event-5",
+      "kind": "treasure",
+      "title": "Eine Schatztruhe funkelt",
+      "minKm": 16.67,
+      "description": "Dynamisches Ereignis in Sylvaris."
+    }
+  ],
+  "nextRegion": "sonnenmark"
+}

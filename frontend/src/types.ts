@@ -10,3 +10,14 @@ export type ProgressSummary = { totalKm: number; exploredPercent: number; places
 export type WorldState = { hero: Hero; regions: Region[]; places: Place[]; quests: Quest[]; activities: Activity[]; events: GameEvent[]; achievements: Achievement[]; weather: FantasyWeather; progress: ProgressSummary };
 export type ActivityInput = { mode: 'outdoor' | 'indoor' | 'manual'; distanceMeters?: number; durationSeconds?: number; elevationMeters?: number; steps?: number; stepLengthMeters?: number; notes?: string };
 export type ActivityResult = { activity: Activity; hero: Hero; completedQuests: Quest[]; newEvents: GameEvent[]; newAchievements: Achievement[]; progress: ProgressSummary };
+
+export type RegionIndex = { worldName: string; mapImage: string; totalKm: number; regions: RegionMeta[] };
+export type RegionMeta = { slug: string; name: string; subtitle: string; order: number; biome: string; icon: string; recommendedKm: number; startKm: number; endKm: number; mapImage: string; dataUrl: string };
+export type RegionNode = { id: string; name: string; type: string; x: number; y: number; km: number; visibleAtKm: number };
+export type RegionPlace = RegionNode & { description: string };
+export type RegionConnection = { from: string; to: string; type: string; distanceKm: number; optional?: boolean; secret?: boolean };
+export type RegionQuest = { id: string; title: string; targetPlaceId: string; targetKm: number; xpReward: number; type: string; description: string };
+export type RegionNpc = { id: string; name: string; role: string; placeId: string; visibleAtKm: number };
+export type RegionCollectible = { id: string; name: string; type: string; x: number; y: number; visibleAtKm: number };
+export type RegionDynamicEvent = { id: string; kind: string; title: string; minKm: number; description: string };
+export type RegionMapData = { slug: string; name: string; subtitle: string; order: number; biome: string; icon: string; recommendedKm: number; startKm: number; endKm: number; mapImage: string; description: string; nodes: RegionNode[]; places: RegionPlace[]; connections: RegionConnection[]; quests: RegionQuest[]; npcs: RegionNpc[]; collectibles: RegionCollectible[]; dynamicEvents: RegionDynamicEvent[]; nextRegion?: string | null };
