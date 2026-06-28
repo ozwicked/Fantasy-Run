@@ -17,8 +17,8 @@
       "type": "waypoint",
       "x": 6.7,
       "y": 56.8,
-      "km": 60.0,
-      "visibleAtKm": 60.0
+      "km": 60,
+      "visibleAtKm": 60
     },
     {
       "id": "steinhallen-wp-01",
@@ -44,8 +44,8 @@
       "type": "waypoint",
       "x": 37.1,
       "y": 42.2,
-      "km": 80.0,
-      "visibleAtKm": 80.0
+      "km": 80,
+      "visibleAtKm": 80
     },
     {
       "id": "steinhallen-wp-04",
@@ -70,9 +70,9 @@
       "name": "Steinhallen Wegstein 7",
       "type": "waypoint",
       "x": 62.4,
-      "y": 70.0,
-      "km": 100.0,
-      "visibleAtKm": 100.0
+      "y": 70,
+      "km": 100,
+      "visibleAtKm": 100
     },
     {
       "id": "steinhallen-wp-07",
@@ -98,8 +98,8 @@
       "type": "waypoint",
       "x": 86.6,
       "y": 32.2,
-      "km": 120.0,
-      "visibleAtKm": 120.0
+      "km": 120,
+      "visibleAtKm": 120
     }
   ],
   "places": [
@@ -168,7 +168,7 @@
       "name": "Steinhallen Jägerlager",
       "type": "camp",
       "x": 61.7,
-      "y": 83.0,
+      "y": 83,
       "km": 98.18,
       "visibleAtKm": 98.18,
       "description": "Jägerlager in Steinhallen: Zwerge und Schmiede."
@@ -188,7 +188,7 @@
       "name": "Steinhallen Tiefer Dungeon",
       "type": "dungeon",
       "x": 90.2,
-      "y": 53.0,
+      "y": 53,
       "km": 109.09,
       "visibleAtKm": 109.09,
       "description": "Tiefer Dungeon in Steinhallen: Zwerge und Schmiede."
@@ -453,7 +453,7 @@
       "name": "Kräuterbund",
       "type": "herb",
       "x": 17.9,
-      "y": 68.0,
+      "y": 68,
       "visibleAtKm": 99.23
     },
     {
@@ -494,37 +494,39 @@
       "id": "steinhallen-event-1",
       "kind": "merchant",
       "title": "Ein Händler taucht auf",
-      "minKm": 70.0,
+      "minKm": 70,
       "description": "Dynamisches Ereignis in Steinhallen."
     },
     {
       "id": "steinhallen-event-2",
       "kind": "wanderer",
       "title": "Ein Wanderer bittet um Hilfe",
-      "minKm": 80.0,
+      "minKm": 80,
       "description": "Dynamisches Ereignis in Steinhallen."
     },
     {
       "id": "steinhallen-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 90.0,
+      "minKm": 90,
       "description": "Dynamisches Ereignis in Steinhallen."
     },
     {
       "id": "steinhallen-event-4",
       "kind": "weather",
       "title": "Das Wetter schlägt um",
-      "minKm": 100.0,
+      "minKm": 100,
       "description": "Dynamisches Ereignis in Steinhallen."
     },
     {
       "id": "steinhallen-event-5",
       "kind": "treasure",
       "title": "Eine Schatztruhe funkelt",
-      "minKm": 110.0,
+      "minKm": 110,
       "description": "Dynamisches Ereignis in Steinhallen."
     }
   ],
-  "nextRegion": "schneeklaue"
+  "nextRegion": "schneeklaue",
+  "mapWidth": 1600,
+  "mapHeight": 1030
 }

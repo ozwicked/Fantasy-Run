@@ -17,15 +17,15 @@
       "type": "waypoint",
       "x": 8.1,
       "y": 72.9,
-      "km": 20.0,
-      "visibleAtKm": 20.0
+      "km": 20,
+      "visibleAtKm": 20
     },
     {
       "id": "sonnenmark-wp-01",
       "name": "Sonnenmark Wegstein 2",
       "type": "waypoint",
       "x": 18.7,
-      "y": 62.0,
+      "y": 62,
       "km": 24.44,
       "visibleAtKm": 24.44
     },
@@ -51,7 +51,7 @@
       "id": "sonnenmark-wp-04",
       "name": "Sonnenmark Wegstein 5",
       "type": "waypoint",
-      "x": 43.0,
+      "x": 43,
       "y": 38.1,
       "km": 37.78,
       "visibleAtKm": 37.78
@@ -98,8 +98,8 @@
       "type": "waypoint",
       "x": 87.8,
       "y": 41.9,
-      "km": 60.0,
-      "visibleAtKm": 60.0
+      "km": 60,
+      "visibleAtKm": 60
     }
   ],
   "places": [
@@ -128,7 +128,7 @@
       "name": "Sonnenmark Verfallene Ruine",
       "type": "ruin",
       "x": 31.2,
-      "y": 34.0,
+      "y": 34,
       "km": 30.91,
       "visibleAtKm": 30.91,
       "description": "Verfallene Ruine in Sonnenmark: Fruchtbare Felder."
@@ -138,7 +138,7 @@
       "name": "Sonnenmark Versteckte Höhle",
       "type": "cave",
       "x": 32.7,
-      "y": 24.0,
+      "y": 24,
       "km": 34.55,
       "visibleAtKm": 34.55,
       "description": "Versteckte Höhle in Sonnenmark: Fruchtbare Felder."
@@ -158,7 +158,7 @@
       "name": "Sonnenmark Aussichtspunkt",
       "type": "lookout",
       "x": 54.9,
-      "y": 52.0,
+      "y": 52,
       "km": 41.82,
       "visibleAtKm": 41.82,
       "description": "Aussichtspunkt in Sonnenmark: Fruchtbare Felder."
@@ -177,7 +177,7 @@
       "id": "sonnenmark-shrine-7",
       "name": "Sonnenmark Wegschrein",
       "type": "shrine",
-      "x": 80.0,
+      "x": 80,
       "y": 76.7,
       "km": 49.09,
       "visibleAtKm": 49.09,
@@ -508,7 +508,7 @@
       "id": "sonnenmark-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 40.0,
+      "minKm": 40,
       "description": "Dynamisches Ereignis in Sonnenmark."
     },
     {
@@ -526,5 +526,7 @@
       "description": "Dynamisches Ereignis in Sonnenmark."
     }
   ],
-  "nextRegion": "steinhallen"
+  "nextRegion": "steinhallen",
+  "mapWidth": 1600,
+  "mapHeight": 1017
 }

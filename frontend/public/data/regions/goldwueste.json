@@ -17,8 +17,8 @@
       "type": "waypoint",
       "x": 10.5,
       "y": 58.8,
-      "km": 750.0,
-      "visibleAtKm": 750.0
+      "km": 750,
+      "visibleAtKm": 750
     },
     {
       "id": "goldwueste-wp-01",
@@ -33,7 +33,7 @@
       "id": "goldwueste-wp-02",
       "name": "Goldwüste Wegstein 3",
       "type": "waypoint",
-      "x": 28.0,
+      "x": 28,
       "y": 34.9,
       "km": 798.89,
       "visibleAtKm": 798.89
@@ -78,7 +78,7 @@
       "id": "goldwueste-wp-07",
       "name": "Goldwüste Wegstein 8",
       "type": "waypoint",
-      "x": 73.0,
+      "x": 73,
       "y": 64.1,
       "km": 921.11,
       "visibleAtKm": 921.11
@@ -88,7 +88,7 @@
       "name": "Goldwüste Wegstein 9",
       "type": "waypoint",
       "x": 81.7,
-      "y": 47.0,
+      "y": 47,
       "km": 945.56,
       "visibleAtKm": 945.56
     },
@@ -98,8 +98,8 @@
       "type": "waypoint",
       "x": 88.6,
       "y": 35.6,
-      "km": 970.0,
-      "visibleAtKm": 970.0
+      "km": 970,
+      "visibleAtKm": 970
     }
   ],
   "places": [
@@ -109,8 +109,8 @@
       "type": "village",
       "x": 12.1,
       "y": 63.8,
-      "km": 770.0,
-      "visibleAtKm": 770.0,
+      "km": 770,
+      "visibleAtKm": 770,
       "description": "Grenzdorf in Goldwüste: Sand, Wind und Ruinen."
     },
     {
@@ -119,8 +119,8 @@
       "type": "bridge",
       "x": 9.8,
       "y": 38.6,
-      "km": 790.0,
-      "visibleAtKm": 790.0,
+      "km": 790,
+      "visibleAtKm": 790,
       "description": "Alte Brücke in Goldwüste: Sand, Wind und Ruinen."
     },
     {
@@ -129,8 +129,8 @@
       "type": "ruin",
       "x": 24.3,
       "y": 45.7,
-      "km": 810.0,
-      "visibleAtKm": 810.0,
+      "km": 810,
+      "visibleAtKm": 810,
       "description": "Verfallene Ruine in Goldwüste: Sand, Wind und Ruinen."
     },
     {
@@ -138,9 +138,9 @@
       "name": "Goldwüste Versteckte Höhle",
       "type": "cave",
       "x": 30.6,
-      "y": 37.0,
-      "km": 830.0,
-      "visibleAtKm": 830.0,
+      "y": 37,
+      "km": 830,
+      "visibleAtKm": 830,
       "description": "Versteckte Höhle in Goldwüste: Sand, Wind und Ruinen."
     },
     {
@@ -148,9 +148,9 @@
       "name": "Goldwüste Mondtempel",
       "type": "temple",
       "x": 57.9,
-      "y": 55.0,
-      "km": 850.0,
-      "visibleAtKm": 850.0,
+      "y": 55,
+      "km": 850,
+      "visibleAtKm": 850,
       "description": "Mondtempel in Goldwüste: Sand, Wind und Ruinen."
     },
     {
@@ -159,8 +159,8 @@
       "type": "lookout",
       "x": 58.4,
       "y": 74.2,
-      "km": 870.0,
-      "visibleAtKm": 870.0,
+      "km": 870,
+      "visibleAtKm": 870,
       "description": "Aussichtspunkt in Goldwüste: Sand, Wind und Ruinen."
     },
     {
@@ -169,8 +169,8 @@
       "type": "camp",
       "x": 53.1,
       "y": 76.8,
-      "km": 890.0,
-      "visibleAtKm": 890.0,
+      "km": 890,
+      "visibleAtKm": 890,
       "description": "Jägerlager in Goldwüste: Sand, Wind und Ruinen."
     },
     {
@@ -179,8 +179,8 @@
       "type": "shrine",
       "x": 74.9,
       "y": 68.8,
-      "km": 910.0,
-      "visibleAtKm": 910.0,
+      "km": 910,
+      "visibleAtKm": 910,
       "description": "Wegschrein in Goldwüste: Sand, Wind und Ruinen."
     },
     {
@@ -189,8 +189,8 @@
       "type": "dungeon",
       "x": 80.5,
       "y": 51.2,
-      "km": 930.0,
-      "visibleAtKm": 930.0,
+      "km": 930,
+      "visibleAtKm": 930,
       "description": "Tiefer Dungeon in Goldwüste: Sand, Wind und Ruinen."
     },
     {
@@ -198,9 +198,9 @@
       "name": "Goldwüste Gebietswächter",
       "type": "boss",
       "x": 80.6,
-      "y": 47.0,
-      "km": 950.0,
-      "visibleAtKm": 950.0,
+      "y": 47,
+      "km": 950,
+      "visibleAtKm": 950,
       "description": "Gebietswächter in Goldwüste: Sand, Wind und Ruinen."
     }
   ],
@@ -356,7 +356,7 @@
       "from": "goldwueste-wp-08",
       "to": "goldwueste-boss-9",
       "type": "hidden-path",
-      "distanceKm": 2.0,
+      "distanceKm": 2,
       "optional": false,
       "secret": false
     }
@@ -366,7 +366,7 @@
       "id": "goldwueste-quest-1",
       "title": "Laufe zu Goldwüste Grenzdorf.",
       "targetPlaceId": "goldwueste-village-0",
-      "targetKm": 770.0,
+      "targetKm": 770,
       "xpReward": 325,
       "type": "travel",
       "description": "Regionsquest in Goldwüste: Sand, Wind und Ruinen."
@@ -375,7 +375,7 @@
       "id": "goldwueste-quest-2",
       "title": "Erreiche Goldwüste Verfallene Ruine.",
       "targetPlaceId": "goldwueste-ruin-2",
-      "targetKm": 810.0,
+      "targetKm": 810,
       "xpReward": 340,
       "type": "explore",
       "description": "Regionsquest in Goldwüste: Sand, Wind und Ruinen."
@@ -384,7 +384,7 @@
       "id": "goldwueste-quest-3",
       "title": "Erkunde die Gegend um Goldwüste Mondtempel.",
       "targetPlaceId": "goldwueste-temple-4",
-      "targetKm": 850.0,
+      "targetKm": 850,
       "xpReward": 355,
       "type": "npc",
       "description": "Regionsquest in Goldwüste: Sand, Wind und Ruinen."
@@ -393,7 +393,7 @@
       "id": "goldwueste-quest-4",
       "title": "Suche den Einsiedler nahe Goldwüste Jägerlager.",
       "targetPlaceId": "goldwueste-camp-6",
-      "targetKm": 890.0,
+      "targetKm": 890,
       "xpReward": 370,
       "type": "boss",
       "description": "Regionsquest in Goldwüste: Sand, Wind und Ruinen."
@@ -402,7 +402,7 @@
       "id": "goldwueste-quest-5",
       "title": "Besiege den Wächter bei Goldwüste Tiefer Dungeon.",
       "targetPlaceId": "goldwueste-dungeon-8",
-      "targetKm": 930.0,
+      "targetKm": 930,
       "xpReward": 385,
       "type": "collect",
       "description": "Regionsquest in Goldwüste: Sand, Wind und Ruinen."
@@ -411,7 +411,7 @@
       "id": "goldwueste-quest-6",
       "title": "Hole das Artefakt aus Goldwüste Grenzdorf.",
       "targetPlaceId": "goldwueste-village-0",
-      "targetKm": 770.0,
+      "targetKm": 770,
       "xpReward": 400,
       "type": "travel",
       "description": "Regionsquest in Goldwüste: Sand, Wind und Ruinen."
@@ -423,28 +423,28 @@
       "name": "Mira",
       "role": "Händlerin",
       "placeId": "goldwueste-cave-3",
-      "visibleAtKm": 830.0
+      "visibleAtKm": 830
     },
     {
       "id": "goldwueste-npc-2",
       "name": "Torven",
       "role": "Wanderer",
       "placeId": "goldwueste-camp-6",
-      "visibleAtKm": 890.0
+      "visibleAtKm": 890
     },
     {
       "id": "goldwueste-npc-3",
       "name": "Elyra",
       "role": "Questgeberin",
       "placeId": "goldwueste-boss-9",
-      "visibleAtKm": 950.0
+      "visibleAtKm": 950
     },
     {
       "id": "goldwueste-npc-4",
       "name": "Brann",
       "role": "Schmied",
       "placeId": "goldwueste-ruin-2",
-      "visibleAtKm": 810.0
+      "visibleAtKm": 810
     }
   ],
   "collectibles": [
@@ -477,7 +477,7 @@
       "name": "Reliktfragment",
       "type": "relic",
       "x": 59.3,
-      "y": 69.0,
+      "y": 69,
       "visibleAtKm": 794.24
     },
     {
@@ -508,7 +508,7 @@
       "id": "goldwueste-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 860.0,
+      "minKm": 860,
       "description": "Dynamisches Ereignis in Goldwüste."
     },
     {
@@ -526,5 +526,7 @@
       "description": "Dynamisches Ereignis in Goldwüste."
     }
   ],
-  "nextRegion": "verborgene-ruinen"
+  "nextRegion": "verborgene-ruinen",
+  "mapWidth": 1600,
+  "mapHeight": 868
 }

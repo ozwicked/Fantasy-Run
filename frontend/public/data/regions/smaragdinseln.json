@@ -17,15 +17,15 @@
       "type": "waypoint",
       "x": 9.5,
       "y": 70.5,
-      "km": 2380.0,
-      "visibleAtKm": 2380.0
+      "km": 2380,
+      "visibleAtKm": 2380
     },
     {
       "id": "smaragdinseln-wp-01",
       "name": "Smaragdinseln Wegstein 2",
       "type": "waypoint",
       "x": 18.1,
-      "y": 65.0,
+      "y": 65,
       "km": 2441.11,
       "visibleAtKm": 2441.11
     },
@@ -98,8 +98,8 @@
       "type": "waypoint",
       "x": 88.6,
       "y": 49.8,
-      "km": 2930.0,
-      "visibleAtKm": 2930.0
+      "km": 2930,
+      "visibleAtKm": 2930
     }
   ],
   "places": [
@@ -107,10 +107,10 @@
       "id": "smaragdinseln-village-0",
       "name": "Smaragdinseln Grenzdorf",
       "type": "village",
-      "x": 20.0,
+      "x": 20,
       "y": 82.4,
-      "km": 2430.0,
-      "visibleAtKm": 2430.0,
+      "km": 2430,
+      "visibleAtKm": 2430,
       "description": "Grenzdorf in Smaragdinseln: Tropen und Geheimnisse."
     },
     {
@@ -119,8 +119,8 @@
       "type": "bridge",
       "x": 21.8,
       "y": 70.3,
-      "km": 2480.0,
-      "visibleAtKm": 2480.0,
+      "km": 2480,
+      "visibleAtKm": 2480,
       "description": "Alte Brücke in Smaragdinseln: Tropen und Geheimnisse."
     },
     {
@@ -129,8 +129,8 @@
       "type": "ruin",
       "x": 32.5,
       "y": 70.1,
-      "km": 2530.0,
-      "visibleAtKm": 2530.0,
+      "km": 2530,
+      "visibleAtKm": 2530,
       "description": "Verfallene Ruine in Smaragdinseln: Tropen und Geheimnisse."
     },
     {
@@ -138,9 +138,9 @@
       "name": "Smaragdinseln Versteckte Höhle",
       "type": "cave",
       "x": 41.5,
-      "y": 44.0,
-      "km": 2580.0,
-      "visibleAtKm": 2580.0,
+      "y": 44,
+      "km": 2580,
+      "visibleAtKm": 2580,
       "description": "Versteckte Höhle in Smaragdinseln: Tropen und Geheimnisse."
     },
     {
@@ -149,8 +149,8 @@
       "type": "temple",
       "x": 34.4,
       "y": 26.7,
-      "km": 2630.0,
-      "visibleAtKm": 2630.0,
+      "km": 2630,
+      "visibleAtKm": 2630,
       "description": "Mondtempel in Smaragdinseln: Tropen und Geheimnisse."
     },
     {
@@ -159,8 +159,8 @@
       "type": "lookout",
       "x": 42.2,
       "y": 41.2,
-      "km": 2680.0,
-      "visibleAtKm": 2680.0,
+      "km": 2680,
+      "visibleAtKm": 2680,
       "description": "Aussichtspunkt in Smaragdinseln: Tropen und Geheimnisse."
     },
     {
@@ -169,8 +169,8 @@
       "type": "camp",
       "x": 62.1,
       "y": 55.9,
-      "km": 2730.0,
-      "visibleAtKm": 2730.0,
+      "km": 2730,
+      "visibleAtKm": 2730,
       "description": "Jägerlager in Smaragdinseln: Tropen und Geheimnisse."
     },
     {
@@ -179,8 +179,8 @@
       "type": "shrine",
       "x": 79.8,
       "y": 76.1,
-      "km": 2780.0,
-      "visibleAtKm": 2780.0,
+      "km": 2780,
+      "visibleAtKm": 2780,
       "description": "Wegschrein in Smaragdinseln: Tropen und Geheimnisse."
     },
     {
@@ -189,8 +189,8 @@
       "type": "dungeon",
       "x": 89.2,
       "y": 64.1,
-      "km": 2830.0,
-      "visibleAtKm": 2830.0,
+      "km": 2830,
+      "visibleAtKm": 2830,
       "description": "Tiefer Dungeon in Smaragdinseln: Tropen und Geheimnisse."
     },
     {
@@ -199,8 +199,8 @@
       "type": "boss",
       "x": 95,
       "y": 39.1,
-      "km": 2880.0,
-      "visibleAtKm": 2880.0,
+      "km": 2880,
+      "visibleAtKm": 2880,
       "description": "Gebietswächter in Smaragdinseln: Tropen und Geheimnisse."
     }
   ],
@@ -366,7 +366,7 @@
       "id": "smaragdinseln-quest-1",
       "title": "Laufe zu Smaragdinseln Grenzdorf.",
       "targetPlaceId": "smaragdinseln-village-0",
-      "targetKm": 2430.0,
+      "targetKm": 2430,
       "xpReward": 450,
       "type": "travel",
       "description": "Regionsquest in Smaragdinseln: Tropen und Geheimnisse."
@@ -375,7 +375,7 @@
       "id": "smaragdinseln-quest-2",
       "title": "Erreiche Smaragdinseln Verfallene Ruine.",
       "targetPlaceId": "smaragdinseln-ruin-2",
-      "targetKm": 2530.0,
+      "targetKm": 2530,
       "xpReward": 465,
       "type": "explore",
       "description": "Regionsquest in Smaragdinseln: Tropen und Geheimnisse."
@@ -384,7 +384,7 @@
       "id": "smaragdinseln-quest-3",
       "title": "Erkunde die Gegend um Smaragdinseln Mondtempel.",
       "targetPlaceId": "smaragdinseln-temple-4",
-      "targetKm": 2630.0,
+      "targetKm": 2630,
       "xpReward": 480,
       "type": "npc",
       "description": "Regionsquest in Smaragdinseln: Tropen und Geheimnisse."
@@ -393,7 +393,7 @@
       "id": "smaragdinseln-quest-4",
       "title": "Suche den Einsiedler nahe Smaragdinseln Jägerlager.",
       "targetPlaceId": "smaragdinseln-camp-6",
-      "targetKm": 2730.0,
+      "targetKm": 2730,
       "xpReward": 495,
       "type": "boss",
       "description": "Regionsquest in Smaragdinseln: Tropen und Geheimnisse."
@@ -402,7 +402,7 @@
       "id": "smaragdinseln-quest-5",
       "title": "Besiege den Wächter bei Smaragdinseln Tiefer Dungeon.",
       "targetPlaceId": "smaragdinseln-dungeon-8",
-      "targetKm": 2830.0,
+      "targetKm": 2830,
       "xpReward": 510,
       "type": "collect",
       "description": "Regionsquest in Smaragdinseln: Tropen und Geheimnisse."
@@ -411,7 +411,7 @@
       "id": "smaragdinseln-quest-6",
       "title": "Hole das Artefakt aus Smaragdinseln Grenzdorf.",
       "targetPlaceId": "smaragdinseln-village-0",
-      "targetKm": 2430.0,
+      "targetKm": 2430,
       "xpReward": 525,
       "type": "travel",
       "description": "Regionsquest in Smaragdinseln: Tropen und Geheimnisse."
@@ -423,28 +423,28 @@
       "name": "Mira",
       "role": "Händlerin",
       "placeId": "smaragdinseln-cave-3",
-      "visibleAtKm": 2580.0
+      "visibleAtKm": 2580
     },
     {
       "id": "smaragdinseln-npc-2",
       "name": "Torven",
       "role": "Wanderer",
       "placeId": "smaragdinseln-camp-6",
-      "visibleAtKm": 2730.0
+      "visibleAtKm": 2730
     },
     {
       "id": "smaragdinseln-npc-3",
       "name": "Elyra",
       "role": "Questgeberin",
       "placeId": "smaragdinseln-boss-9",
-      "visibleAtKm": 2880.0
+      "visibleAtKm": 2880
     },
     {
       "id": "smaragdinseln-npc-4",
       "name": "Brann",
       "role": "Schmied",
       "placeId": "smaragdinseln-ruin-2",
-      "visibleAtKm": 2530.0
+      "visibleAtKm": 2530
     }
   ],
   "collectibles": [
@@ -508,7 +508,7 @@
       "id": "smaragdinseln-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 2655.0,
+      "minKm": 2655,
       "description": "Dynamisches Ereignis in Smaragdinseln."
     },
     {
@@ -526,5 +526,7 @@
       "description": "Dynamisches Ereignis in Smaragdinseln."
     }
   ],
-  "nextRegion": "feuerzahn"
+  "nextRegion": "feuerzahn",
+  "mapWidth": 1600,
+  "mapHeight": 1114
 }

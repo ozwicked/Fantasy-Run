@@ -17,8 +17,8 @@
       "type": "waypoint",
       "x": 8.1,
       "y": 73.3,
-      "km": 0.0,
-      "visibleAtKm": 0.0
+      "km": 0,
+      "visibleAtKm": 0
     },
     {
       "id": "sylvaris-wp-01",
@@ -69,7 +69,7 @@
       "id": "sylvaris-wp-06",
       "name": "Sylvaris Wegstein 7",
       "type": "waypoint",
-      "x": 62.0,
+      "x": 62,
       "y": 54.9,
       "km": 13.33,
       "visibleAtKm": 13.33
@@ -98,8 +98,8 @@
       "type": "waypoint",
       "x": 86.8,
       "y": 62.9,
-      "km": 20.0,
-      "visibleAtKm": 20.0
+      "km": 20,
+      "visibleAtKm": 20
     }
   ],
   "places": [
@@ -128,7 +128,7 @@
       "name": "Sylvaris Verfallene Ruine",
       "type": "ruin",
       "x": 38.2,
-      "y": 53.0,
+      "y": 53,
       "km": 5.45,
       "visibleAtKm": 5.45,
       "description": "Verfallene Ruine in Sylvaris: Wälder der Uralten."
@@ -158,7 +158,7 @@
       "name": "Sylvaris Aussichtspunkt",
       "type": "lookout",
       "x": 44.2,
-      "y": 52.0,
+      "y": 52,
       "km": 10.91,
       "visibleAtKm": 10.91,
       "description": "Aussichtspunkt in Sylvaris: Wälder der Uralten."
@@ -187,7 +187,7 @@
       "id": "sylvaris-dungeon-8",
       "name": "Sylvaris Tiefer Dungeon",
       "type": "dungeon",
-      "x": 87.0,
+      "x": 87,
       "y": 88,
       "km": 16.36,
       "visibleAtKm": 16.36,
@@ -508,7 +508,7 @@
       "id": "sylvaris-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 10.0,
+      "minKm": 10,
       "description": "Dynamisches Ereignis in Sylvaris."
     },
     {
@@ -526,5 +526,7 @@
       "description": "Dynamisches Ereignis in Sylvaris."
     }
   ],
-  "nextRegion": "sonnenmark"
+  "nextRegion": "sonnenmark",
+  "mapWidth": 1600,
+  "mapHeight": 1014
 }

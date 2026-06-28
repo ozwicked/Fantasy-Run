@@ -16,9 +16,9 @@
       "name": "Drachenpass Wegstein 1",
       "type": "waypoint",
       "x": 7.5,
-      "y": 40.0,
-      "km": 1550.0,
-      "visibleAtKm": 1550.0
+      "y": 40,
+      "km": 1550,
+      "visibleAtKm": 1550
     },
     {
       "id": "drachenpass-wp-01",
@@ -42,7 +42,7 @@
       "id": "drachenpass-wp-03",
       "name": "Drachenpass Wegstein 4",
       "type": "waypoint",
-      "x": 36.0,
+      "x": 36,
       "y": 68.2,
       "km": 1676.67,
       "visibleAtKm": 1676.67
@@ -70,7 +70,7 @@
       "name": "Drachenpass Wegstein 7",
       "type": "waypoint",
       "x": 64.4,
-      "y": 37.0,
+      "y": 37,
       "km": 1803.33,
       "visibleAtKm": 1803.33
     },
@@ -98,8 +98,8 @@
       "type": "waypoint",
       "x": 87.7,
       "y": 70.3,
-      "km": 1930.0,
-      "visibleAtKm": 1930.0
+      "km": 1930,
+      "visibleAtKm": 1930
     }
   ],
   "places": [
@@ -508,7 +508,7 @@
       "id": "drachenpass-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 1740.0,
+      "minKm": 1740,
       "description": "Dynamisches Ereignis in Drachenpass."
     },
     {
@@ -526,5 +526,7 @@
       "description": "Dynamisches Ereignis in Drachenpass."
     }
   ],
-  "nextRegion": "luminda"
+  "nextRegion": "luminda",
+  "mapWidth": 1600,
+  "mapHeight": 813
 }

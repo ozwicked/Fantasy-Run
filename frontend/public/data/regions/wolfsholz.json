@@ -17,8 +17,8 @@
       "type": "waypoint",
       "x": 10.1,
       "y": 64.6,
-      "km": 420.0,
-      "visibleAtKm": 420.0
+      "km": 420,
+      "visibleAtKm": 420
     },
     {
       "id": "wolfsholz-wp-01",
@@ -44,8 +44,8 @@
       "type": "waypoint",
       "x": 34.7,
       "y": 45.2,
-      "km": 470.0,
-      "visibleAtKm": 470.0
+      "km": 470,
+      "visibleAtKm": 470
     },
     {
       "id": "wolfsholz-wp-04",
@@ -71,8 +71,8 @@
       "type": "waypoint",
       "x": 63.6,
       "y": 48.4,
-      "km": 520.0,
-      "visibleAtKm": 520.0
+      "km": 520,
+      "visibleAtKm": 520
     },
     {
       "id": "wolfsholz-wp-07",
@@ -98,8 +98,8 @@
       "type": "waypoint",
       "x": 90.2,
       "y": 66.8,
-      "km": 570.0,
-      "visibleAtKm": 570.0
+      "km": 570,
+      "visibleAtKm": 570
     }
   ],
   "places": [
@@ -485,7 +485,7 @@
       "name": "Goldversteck",
       "type": "gold",
       "x": 37.3,
-      "y": 52.0,
+      "y": 52,
       "visibleAtKm": 517.92
     }
   ],
@@ -494,37 +494,39 @@
       "id": "wolfsholz-event-1",
       "kind": "merchant",
       "title": "Ein Händler taucht auf",
-      "minKm": 445.0,
+      "minKm": 445,
       "description": "Dynamisches Ereignis in Wolfsholz."
     },
     {
       "id": "wolfsholz-event-2",
       "kind": "wanderer",
       "title": "Ein Wanderer bittet um Hilfe",
-      "minKm": 470.0,
+      "minKm": 470,
       "description": "Dynamisches Ereignis in Wolfsholz."
     },
     {
       "id": "wolfsholz-event-3",
       "kind": "monster",
       "title": "Ein Hinterhalt im Nebel",
-      "minKm": 495.0,
+      "minKm": 495,
       "description": "Dynamisches Ereignis in Wolfsholz."
     },
     {
       "id": "wolfsholz-event-4",
       "kind": "weather",
       "title": "Das Wetter schlägt um",
-      "minKm": 520.0,
+      "minKm": 520,
       "description": "Dynamisches Ereignis in Wolfsholz."
     },
     {
       "id": "wolfsholz-event-5",
       "kind": "treasure",
       "title": "Eine Schatztruhe funkelt",
-      "minKm": 545.0,
+      "minKm": 545,
       "description": "Dynamisches Ereignis in Wolfsholz."
     }
   ],
-  "nextRegion": "silberkueste"
+  "nextRegion": "silberkueste",
+  "mapWidth": 1600,
+  "mapHeight": 1009
 }
