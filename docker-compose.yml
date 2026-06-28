@@ -18,9 +18,7 @@ services:
       retries: 10
 
   fantasy-run-api:
-    build:
-      context: .
-      dockerfile: backend/Dockerfile
+    image: ghcr.io/ozwicked/fantasy-run-api:latest
     container_name: fantasy-run-api
     restart: unless-stopped
     depends_on:
@@ -31,12 +29,10 @@ services:
     ports:
       - "5191:8080"
     labels:
-      com.centurylinklabs.watchtower.enable: "false"
+      com.centurylinklabs.watchtower.enable: "true"
 
   fantasy-run-web:
-    build:
-      context: .
-      dockerfile: frontend/Dockerfile
+    image: ghcr.io/ozwicked/fantasy-run-web:latest
     container_name: fantasy-run-web
     restart: unless-stopped
     depends_on:
@@ -45,7 +41,7 @@ services:
     ports:
       - "5190:80"
     labels:
-      com.centurylinklabs.watchtower.enable: "false"
+      com.centurylinklabs.watchtower.enable: "true"
 
 volumes:
   fantasy-run-postgres:
