@@ -1,0 +1,51 @@
+services:
+  fantasy-run-db:
+    image: postgres:17-alpine
+    container_name: fantasy-run-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: fantasyrun
+      POSTGRES_USER: fantasyrun
+      POSTGRES_PASSWORD: fantasyrun
+    volumes:
+      - fantasy-run-postgres:/var/lib/postgresql/data
+    ports:
+      - "5434:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fantasyrun -d fantasyrun"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  fantasy-run-api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: fantasy-run-api
+    restart: unless-stopped
+    depends_on:
+      fantasy-run-db:
+        condition: service_healthy
+    environment:
+      ConnectionStrings__Default: Host=fantasy-run-db;Port=5432;Database=fantasyrun;Username=fantasyrun;Password=fantasyrun
+    ports:
+      - "5191:8080"
+    labels:
+      com.centurylinklabs.watchtower.enable: "false"
+
+  fantasy-run-web:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: fantasy-run-web
+    restart: unless-stopped
+    depends_on:
+      fantasy-run-api:
+        condition: service_healthy
+    ports:
+      - "5190:80"
+    labels:
+      com.centurylinklabs.watchtower.enable: "false"
+
+volumes:
+  fantasy-run-postgres:

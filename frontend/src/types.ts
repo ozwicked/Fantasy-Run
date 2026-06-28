@@ -1,0 +1,12 @@
+export type Hero = { id: number; name: string; avatar: string; class: string; level: number; xp: number; endurance: number; title: string; worldMeters: number; streakDays: number };
+export type Region = { id: number; name: string; biome: string; startKm: number; endKm: number; description: string; icon: string; mood: string; musicTheme: string; discovered: boolean };
+export type Place = { id: number; name: string; type: string; km: number; region: string; description: string; discovered: boolean };
+export type Quest = { id: number; title: string; description: string; targetKm: number; type: string; completed: boolean; xpReward: number };
+export type Activity = { id: number; mode: string; distanceMeters: number; durationSeconds: number; elevationMeters: number; steps: number; startedAt: string; fromMeter: number; toMeter: number; xpEarned: number; notes: string };
+export type GameEvent = { id: number; kind: string; title: string; description: string; atMeter: number; createdAt: string; resolved: boolean };
+export type Achievement = { id: number; code: string; title: string; description: string; unlocked: boolean; unlockedAt?: string | null };
+export type FantasyWeather = { condition: string; temperature: number; wind: string; timeOfDay: string; recommendation: string };
+export type ProgressSummary = { totalKm: number; exploredPercent: number; placesDiscovered: number; questsCompleted: number; achievementsUnlocked: number; currentRegion: string; nextDestination: string; metersToNextQuest: number };
+export type WorldState = { hero: Hero; regions: Region[]; places: Place[]; quests: Quest[]; activities: Activity[]; events: GameEvent[]; achievements: Achievement[]; weather: FantasyWeather; progress: ProgressSummary };
+export type ActivityInput = { mode: 'outdoor' | 'indoor' | 'manual'; distanceMeters?: number; durationSeconds?: number; elevationMeters?: number; steps?: number; stepLengthMeters?: number; notes?: string };
+export type ActivityResult = { activity: Activity; hero: Hero; completedQuests: Quest[]; newEvents: GameEvent[]; newAchievements: Achievement[]; progress: ProgressSummary };

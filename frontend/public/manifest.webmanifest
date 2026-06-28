@@ -1,0 +1,13 @@
+{
+  "name": "Fantasy Run – Die Welt erlaufen",
+  "short_name": "Fantasy Run",
+  "description": "Fitness trifft Fantasy-Rollenspiel: Outdoor-GPS, Indoor-Stepper, Quests, XP und Fog-of-War-Weltkarte.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0c1118",
+  "theme_color": "#20150d",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
